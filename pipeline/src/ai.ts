@@ -1,14 +1,95 @@
 import type { EditionDraft } from './editor';
 
 /**
- * Optional: let a free-tier model write the briefing. Set GROQ_API_KEY or
- * GEMINI_API_KEY. With neither, the rule-based briefing is used and the paper
- * still prints. Any failure here falls back the same way.
+ * Optional: let a free-tier model write the briefing. Set GEMINI_API_KEY,
+ * GROQ_API_KEY or both. Gemini is tried first and Groq second; if neither
+ * gives usable text, the rule-based briefing is used and the paper still
+ * prints. Every miss is logged with its reason so a silent fallback cannot
+ * go unnoticed.
  */
+interface Provider {
+  name: string;
+  model: string;
+  write(prompt: string): Promise<string>;
+}
+
+async function post(url: string, headers: Record<string, string>, body: unknown): Promise<any> {
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...headers },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(30_000),
+  });
+  const json: any = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`HTTP ${res.status}${json?.error?.message ? `: ${String(json.error.message).slice(0, 160)}` : ''}`);
+  return json;
+}
+
+function providers(): Provider[] {
+  const list: Provider[] = [];
+  const gemini = process.env.GEMINI_API_KEY;
+  const groq = process.env.GROQ_API_KEY;
+  if (gemini) {
+    const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+    list.push({
+      name: 'Gemini',
+      model,
+      async write(prompt) {
+        const json = await post(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+          { 'x-goog-api-key': gemini },
+          { contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, maxOutputTokens: 800 } },
+        );
+        const candidate = json.candidates?.[0];
+        const text = (candidate?.content?.parts ?? []).map((p: any) => p.text ?? '').join('');
+        if (!text) throw new Error(`no text (finish reason ${candidate?.finishReason ?? 'unknown'})`);
+        return text;
+      },
+    });
+  }
+  if (groq) {
+    const model = process.env.GROQ_MODEL || 'openai/gpt-oss-20b';
+    list.push({
+      name: 'Groq',
+      model,
+      async write(prompt) {
+        // gpt-oss models reason before they answer. With a small budget the reasoning used
+        // every token and the answer came back empty, so keep reasoning short and leave room.
+        const json = await post(
+          'https://api.groq.com/openai/v1/chat/completions',
+          { Authorization: `Bearer ${groq}` },
+          {
+            model,
+            temperature: 0.4,
+            max_completion_tokens: 1500,
+            ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
+            messages: [{ role: 'user', content: prompt }],
+          },
+        );
+        const choice = json.choices?.[0];
+        const text = choice?.message?.content ?? '';
+        if (!text) throw new Error(`no text (finish reason ${choice?.finish_reason ?? 'unknown'})`);
+        return text;
+      },
+    });
+  }
+  return list;
+}
+
+export function toParagraphs(text: string): string[] {
+  return text
+    .split(/\n\s*\n/)
+    .map((p) => p.replace(/[*_#`]/g, '').replace(/\s+/g, ' ').trim())
+    .filter((p) => p.length > 30)
+    .slice(0, 3);
+}
+
 export async function aiBriefing(e: EditionDraft): Promise<{ paragraphs: string[]; by: string } | null> {
-  const groqKey = process.env.GROQ_API_KEY;
-  const geminiKey = process.env.GEMINI_API_KEY;
-  if (!groqKey && !geminiKey) return null;
+  const list = providers();
+  if (!list.length) {
+    console.log('  · AI briefing off: no GEMINI_API_KEY or GROQ_API_KEY set.');
+    return null;
+  }
 
   const facts = {
     lead: { title: e.lead.title, source: e.lead.source, note: e.lead.blurb },
@@ -20,41 +101,22 @@ export async function aiBriefing(e: EditionDraft): Promise<{ paragraphs: string[
   const prompt =
     `You are the desk editor of a developer newspaper writing the ${e.slot} briefing. ` +
     'Write exactly three short paragraphs of plain text, about 110 words in total, in a calm newspaper voice. ' +
+    'Separate the paragraphs with a blank line. ' +
     'Use only the facts in the JSON below. Do not invent numbers, names, quotes or events. No markdown, no headings, no lists.\n\n' +
     JSON.stringify(facts);
 
-  try {
-    let text = '';
-    let by = '';
-    if (groqKey) {
-      by = process.env.GROQ_MODEL || 'openai/gpt-oss-20b';
-      const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${groqKey}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: by, temperature: 0.4, max_tokens: 400, messages: [{ role: 'user', content: prompt }] }),
-        signal: AbortSignal.timeout(30_000),
-      });
-      if (!res.ok) throw new Error(`Groq HTTP ${res.status}`);
-      text = ((await res.json()) as any).choices?.[0]?.message?.content ?? '';
-    } else {
-      by = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${by}:generateContent`, {
-        method: 'POST',
-        headers: { 'x-goog-api-key': geminiKey!, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, maxOutputTokens: 400 } }),
-        signal: AbortSignal.timeout(30_000),
-      });
-      if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
-      text = ((await res.json()) as any).candidates?.[0]?.content?.parts?.map((p: any) => p.text).join('') ?? '';
+  for (const p of list) {
+    try {
+      const paragraphs = toParagraphs(await p.write(prompt));
+      if (paragraphs.length) {
+        console.log(`  ✓ Briefing written by ${p.name} (${p.model}).`);
+        return { paragraphs, by: p.model };
+      }
+      console.warn(`  ✗ ${p.name} briefing unusable: the reply had no paragraph longer than 30 characters.`);
+    } catch (err) {
+      console.warn(`  ✗ ${p.name} briefing failed: ${err instanceof Error ? err.message : String(err)}`);
     }
-    const paragraphs = text
-      .split(/\n\s*\n/)
-      .map((p) => p.replace(/[*_#`]/g, '').replace(/\s+/g, ' ').trim())
-      .filter((p) => p.length > 30)
-      .slice(0, 3);
-    return paragraphs.length ? { paragraphs, by } : null;
-  } catch (err) {
-    console.warn(`  ✗ AI briefing skipped: ${err instanceof Error ? err.message : String(err)}`);
-    return null;
   }
+  console.warn('  · Falling back to the rule-based briefing.');
+  return null;
 }
