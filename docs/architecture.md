@@ -56,7 +56,7 @@ Plain TypeScript run with `tsx`. No runtime dependencies.
 | `src/sources/github.ts` | Rising repositories, reviewed security advisories |
 | `src/sources/jobs.ts` | 92 employer boards on Greenhouse, Lever and Ashby, SimplifyJobs lists, two remote boards |
 | `src/editor.ts` | Edition clock, scoring, dedupe, running order, rule-based briefing |
-| `src/ai.ts` | Optional briefing from Groq or Gemini free tiers |
+| `src/ai.ts` | Optional briefing from the Gemini or Groq free tier, Gemini first, each miss logged |
 | `src/store.ts` | Reads and writes `data/`, prunes old editions |
 | `src/publish.ts` | Sends the newest edition to the API |
 

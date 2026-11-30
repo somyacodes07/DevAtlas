@@ -193,3 +193,13 @@ test('feed titles lose their content-type prefix', () => {
   const xml = '<rss><channel><item><title>Article: Governed Autonomy</title><link>https://infoq.com/a</link></item></channel></rss>';
   assert.equal(parseFeed(xml, 'InfoQ')[0].title, 'Governed Autonomy');
 });
+
+test('toParagraphs keeps up to three real paragraphs and strips markdown', async () => {
+  const { toParagraphs } = await import('../src/ai');
+  const text = '**Lead** paragraph about the day in developer news.\n\nSecond paragraph on open source and stars.\n\nok\n\nThird paragraph about the jobs on the board today.\n\nA fourth paragraph that should be dropped.';
+  assert.deepEqual(toParagraphs(text), [
+    'Lead paragraph about the day in developer news.',
+    'Second paragraph on open source and stars.',
+    'Third paragraph about the jobs on the board today.',
+  ]);
+});
