@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { ImageResponse } from 'next/og';
 import type { ReactNode } from 'react';
 import type { Edition } from '@/lib/data';
@@ -6,8 +8,7 @@ import { SITE_URL, longDate, num, slotName } from '@/lib/format';
 /**
  * Link-preview cards, drawn as a newspaper front page at build time.
  * They render with satori (next/og), so only flexbox and a small CSS subset are
- * available. Fonts are fetched from Google Fonts subset to the exact text on
- * the card, which keeps each one a few kilobytes and the build fast.
+ * available.
  */
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_TYPE = 'image/png';
@@ -17,31 +18,28 @@ const SOFT = '#55524b';
 const SPOT = '#b4271f';
 const STOCK = { morning: '#e9e7e0', evening: '#dbe5d1' } as const;
 
+// The four faces are committed under assets/og-fonts (SIL Open Font License), so
+// building the cards needs no network. Fetching them from Google per card made
+// about 120 requests per build, and one refused request failed the whole build.
 const FACES = [
-  { name: 'Plate', family: 'Manufacturing+Consent', weight: 400, style: 'normal' },
-  { name: 'Serif', family: 'Newsreader:opsz,wght@72,800', weight: 800, style: 'normal' },
-  { name: 'Serif', family: 'Newsreader:ital,opsz,wght@1,72,500', weight: 500, style: 'italic' },
-  { name: 'Cond', family: 'Barlow+Condensed:wght@600', weight: 600, style: 'normal' },
+  { name: 'Plate', file: 'plate-400.ttf', weight: 400, style: 'normal' },
+  { name: 'Serif', file: 'serif-800.ttf', weight: 800, style: 'normal' },
+  { name: 'Serif', file: 'serif-italic-500.ttf', weight: 500, style: 'italic' },
+  { name: 'Cond', file: 'cond-600.ttf', weight: 600, style: 'normal' },
 ] as const;
 
-type Font = { name: string; data: ArrayBuffer; weight: 400 | 500 | 600 | 800; style: 'normal' | 'italic' };
+type Font = { name: string; data: Buffer; weight: 400 | 500 | 600 | 800; style: 'normal' | 'italic' };
 
-async function loadFonts(text: string): Promise<Font[]> {
-  const glyphs = encodeURIComponent([...new Set(`The DevAtlas MORNING EVENING No. ${SITE_URL} ${text}0123456789.,:;'’“”-–—!?()&/+▲ `)].join(''));
-  const fonts = await Promise.all(
-    FACES.map(async (face) => {
-      try {
-        const css = await (await fetch(`https://fonts.googleapis.com/css2?family=${face.family}&text=${glyphs}`)).text();
-        const src = css.match(/src: url\(([^)]+)\) format\('(?:truetype|opentype)'\)/)?.[1];
-        if (!src) return null;
-        return { name: face.name, data: await (await fetch(src)).arrayBuffer(), weight: face.weight, style: face.style } as Font;
-      } catch {
-        return null;
-      }
-    }),
+let fonts: Font[] | null = null;
+
+function loadFonts(): Font[] {
+  // The build runs from frontend/, the Docker image from /app; find the folder either way.
+  const dir = [path.join(process.cwd(), 'assets/og-fonts'), path.join(process.cwd(), 'frontend/assets/og-fonts')].find((d) =>
+    fs.existsSync(d),
   );
-  // With no network the cards still build, in the renderer's built-in face.
-  return fonts.filter((f): f is Font => f !== null);
+  if (!dir) throw new Error('Card fonts not found: expected frontend/assets/og-fonts');
+  fonts ??= FACES.map((f) => ({ name: f.name, data: fs.readFileSync(path.join(dir, f.file)), weight: f.weight, style: f.style }));
+  return fonts;
 }
 
 export const clip = (text: string, max: number) =>
@@ -150,7 +148,6 @@ export async function editionCard(e: Edition | null): Promise<ImageResponse> {
   const deck = blurb ? clip(blurb, roomy ? 92 : 150) : `From ${e.lead.source}, in the ${slotName(e.slot).toLowerCase()}.`;
   const also = roomy ? e.stories.slice(0, 3).map((s) => clip(s.title, 46)) : [];
   const stats = editionStats(e);
-  const text = `${longDate(e.date)} ${headline} ${deck} ${also.join(' ')} ${stats}`;
   return new ImageResponse(
     (
       <Frame paper={e} stats={stats}>
@@ -177,7 +174,7 @@ export async function editionCard(e: Edition | null): Promise<ImageResponse> {
         ) : null}
       </Frame>
     ),
-    { ...OG_SIZE, fonts: await loadFonts(text) },
+    { ...OG_SIZE, fonts: loadFonts() },
   );
 }
 
@@ -191,7 +188,7 @@ export async function siteCard(): Promise<ImageResponse> {
         <div style={{ display: 'flex', fontSize: 64, fontWeight: 800, lineHeight: 1.02, letterSpacing: '-0.02em' }}>{line}</div>
       </Frame>
     ),
-    { ...OG_SIZE, fonts: await loadFonts(`The DevAtlas Printed twice a day ${line} ${stats} ${SITE_URL}`) },
+    { ...OG_SIZE, fonts: loadFonts() },
   );
 }
 
@@ -208,7 +205,6 @@ export async function jobsCard(paper: Edition | null, d: JobsCardData): Promise<
   const title = 'Situations vacant';
   const sub = `${num(d.total)} developer jobs, ${num(d.direct)} straight from employers’ careers pages, ${num(d.india)} in India.`;
   const stats = 'Greenhouse, Lever, Ashby and SimplifyJobs, refreshed twice a day';
-  const adText = ads.map((a) => `${a.company} Now hiring ${a.roles} engineering roles, ${a.india} in India`).join(' ');
   return new ImageResponse(
     (
       <Frame paper={paper} stats={stats}>
@@ -236,7 +232,7 @@ export async function jobsCard(paper: Edition | null, d: JobsCardData): Promise<
         </div>
       </Frame>
     ),
-    { ...OG_SIZE, fonts: await loadFonts(`${title} ${sub} ${stats} ${adText} ${paper ? longDate(paper.date) : ''} MORNING EVENING No. ${paper?.number ?? ''} ${SITE_URL}`) },
+    { ...OG_SIZE, fonts: loadFonts() },
   );
 }
 
@@ -248,7 +244,6 @@ export async function reposCard(paper: Edition | null): Promise<ImageResponse> {
   const stats = 'Repositories under a month old with the most stars';
   const BAR = 250;
   const cell = { display: 'flex', flexShrink: 0, whiteSpace: 'nowrap', overflow: 'hidden' } as const;
-  const rowsText = repos.map((r, i) => `${i + 1} ${r.name} ${r.language} ${num(r.stars)}`).join(' ');
   return new ImageResponse(
     (
       <Frame paper={paper} stats={stats}>
@@ -271,7 +266,7 @@ export async function reposCard(paper: Edition | null): Promise<ImageResponse> {
         ))}
       </Frame>
     ),
-    { ...OG_SIZE, fonts: await loadFonts(`${title} ${stats} ${rowsText} ${paper ? longDate(paper.date) : ''} MORNING EVENING No. ${paper?.number ?? ''} ${SITE_URL}`) },
+    { ...OG_SIZE, fonts: loadFonts() },
   );
 }
 
@@ -287,6 +282,6 @@ export async function iconCard(size: number): Promise<ImageResponse> {
         <div style={{ height: 2 * s, width: '100%', background: INK }} />
       </div>
     ),
-    { width: size, height: size, fonts: await loadFonts('D') },
+    { width: size, height: size, fonts: loadFonts() },
   );
 }
