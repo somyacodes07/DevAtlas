@@ -102,7 +102,7 @@ export function SearchClient() {
       {result?.jobs.length ? (
         <section className="results">
           <h3 className="desk-name">Jobs</h3>
-          <ul className="classifieds classifieds-full">
+          <ul className="vacancies vacancies-full">
             {result.jobs.map((j) => (
               <Classified key={j.id} job={j} full />
             ))}

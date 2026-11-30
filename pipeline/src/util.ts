@@ -69,6 +69,16 @@ export function decodeEntities(text: string): string {
     .replace(/&([a-z]+);/gi, (m, name) => ENTITIES[name.toLowerCase()] ?? m);
 }
 
+/**
+ * Repair text that was UTF-8 but got read as Latin-1 somewhere upstream, which turns
+ * "–" into "â\u0080\u0093". Only applied when the repair decodes cleanly.
+ */
+export function fixMojibake(text: string): string {
+  if (!/[\u00c2-\u00f4][\u0080-\u00bf]/.test(text) || /[^\u0000-\u00ff]/.test(text)) return text;
+  const repaired = Buffer.from(text, 'latin1').toString('utf8');
+  return repaired.includes('\ufffd') ? text : repaired;
+}
+
 export function stripHtml(html: string | null | undefined): string {
   if (!html) return '';
   const text = html

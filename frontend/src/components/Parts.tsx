@@ -96,10 +96,10 @@ export function Notices({ advisories }: { advisories: Advisory[] }) {
 /** A boxed display ad for an employer with many open roles. */
 export function EmployerAd({ employer }: { employer: Edition['employers'][number] }) {
   return (
-    <Link href={`/jobs/?q=${encodeURIComponent(employer.company)}`} className="display-ad">
-      <p className="display-ad-kicker">Now hiring</p>
-      <p className="display-ad-name">{employer.company}</p>
-      <p className="display-ad-count">
+    <Link href={`/jobs/?q=${encodeURIComponent(employer.company)}`} className="hiring-box">
+      <p className="hiring-kicker">Now hiring</p>
+      <p className="hiring-name">{employer.company}</p>
+      <p className="hiring-count">
         {plural(employer.roles, 'engineering role')}
         {employer.india ? `, ${employer.india} in India` : ''}
       </p>
@@ -108,7 +108,7 @@ export function EmployerAd({ employer }: { employer: Edition['employers'][number
           <li key={t}>{t}</li>
         ))}
       </ul>
-      <p className="display-ad-cta">See the roles</p>
+      <p className="hiring-cta">See the roles</p>
     </Link>
   );
 }
@@ -128,21 +128,23 @@ export function Classified({ job, full = false }: { job: Job; full?: boolean }) 
     .join(', ');
   const posted = Number.isNaN(Date.parse(job.postedAt)) ? '' : POSTED.format(new Date(job.postedAt));
   return (
-    <li className="ad">
-      <a href={job.url} className="ad-title" target="_blank" rel="noopener noreferrer">
+    <li className="listing">
+      <a href={job.url} className="listing-title" target="_blank" rel="noopener noreferrer">
         {job.title}
       </a>{' '}
-      <span className="ad-company">{job.company}</span>, {place}.
+      <span className="listing-company">{job.company}</span>, {place}.
       {job.salary ? ` ${job.salary}.` : ''}
-      {full && job.blurb ? <span className="ad-blurb"> {job.blurb}</span> : null}
-      <span className="ad-foot">
-        <span className={`ad-proof ${job.direct ? 'ad-direct' : ''}`}>
+      {full && job.blurb ? <span className="listing-blurb"> {job.blurb}</span> : null}
+      <span className="listing-foot">
+        <span className={`listing-proof ${job.direct ? 'listing-direct' : ''}`}>
           {job.direct ? `Employer posting, ${job.via}` : `Listed on ${job.via}`}
           {posted ? `, posted ${posted}` : ''}
         </span>
-        <span className="ad-apply" aria-hidden="true">
+        {/* A second, visible link to the same posting. It is skipped by keyboard and screen
+            readers (the title already links there) but still works if the title is hidden. */}
+        <a href={job.url} className="listing-apply" target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
           {job.direct ? `Apply at ${job.company}` : `View on ${job.via}`}
-        </span>
+        </a>
       </span>
     </li>
   );
