@@ -162,7 +162,7 @@ export function JobsBoard({ initial }: { initial: JobsResponse }) {
 
       {data.items.length ? (
         <>
-          <ul className={`classifieds classifieds-full ${state === 'loading' ? 'is-stale' : ''}`}>
+          <ul className={`vacancies vacancies-full ${state === 'loading' ? 'is-stale' : ''}`}>
             {data.items.map((j) => (
               <Classified key={j.id} job={j} full />
             ))}

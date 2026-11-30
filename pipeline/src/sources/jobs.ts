@@ -1,5 +1,5 @@
 import type { Job, SourceReport } from '../types';
-import { canonicalUrl, clip, getJson, hashId, isHttpUrl, stripHtml, toIso } from '../util';
+import { canonicalUrl, clip, fixMojibake, getJson, hashId, isHttpUrl, stripHtml, toIso } from '../util';
 
 export type RawJob = Omit<Job, 'id' | 'firstSeen'>;
 
@@ -99,7 +99,7 @@ interface Posting {
 }
 
 function job(p: Posting): RawJob | null {
-  const title = stripHtml(String(p.title ?? ''));
+  const title = fixMojibake(stripHtml(String(p.title ?? '')));
   if (!title || !isHttpUrl(p.url)) return null;
   const location = stripHtml(String(p.location ?? '')) || 'Location not listed';
   const mode = modeFor(`${p.workplace ?? ''} ${location}`, p.remote);

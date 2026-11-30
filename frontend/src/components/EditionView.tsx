@@ -139,13 +139,13 @@ export function EditionView({ edition: e, latest = true }: { edition: Edition; l
             careers pages, and come off the board when the employer closes them.
           </p>
           {e.employers?.length ? (
-            <div className="display-ads">
+            <div className="hiring-board">
               {e.employers.map((emp) => (
                 <EmployerAd key={emp.company} employer={emp} />
               ))}
             </div>
           ) : null}
-          <ul className="classifieds">
+          <ul className="vacancies">
             {e.classifieds.map((j) => (
               <Classified key={j.id} job={j} />
             ))}

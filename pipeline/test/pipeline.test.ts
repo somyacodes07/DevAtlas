@@ -8,7 +8,7 @@ import { levelFor, mergeJobs, regionFor, selectForBoard, topEmployers, type RawJ
 import { parseFeed, type RawStory } from '../src/sources/news';
 import { readIndex, saveEdition } from '../src/store';
 import type { Edition } from '../src/types';
-import { canonicalUrl, clip, deskFor, stripHtml } from '../src/util';
+import { canonicalUrl, clip, deskFor, fixMojibake, stripHtml } from '../src/util';
 
 const now = new Date('2026-11-10T08:00:00Z');
 const raw = (over: Partial<RawStory>): RawStory => ({
@@ -202,4 +202,10 @@ test('toParagraphs keeps up to three real paragraphs and strips markdown', async
     'Second paragraph on open source and stars.',
     'Third paragraph about the jobs on the board today.',
   ]);
+});
+
+test('fixMojibake repairs UTF-8 read as Latin-1 and leaves good text alone', () => {
+  assert.equal(fixMojibake('Principal Backend Architect \u00e2\u0080\u0093 Rust'), 'Principal Backend Architect – Rust');
+  assert.equal(fixMojibake('Ingeniero de Software – Málaga'), 'Ingeniero de Software – Málaga');
+  assert.equal(fixMojibake('Café'), 'Café');
 });
