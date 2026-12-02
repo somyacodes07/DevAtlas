@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-01-pm",
+  "date": "2026-12-01",
+  "slot": "evening",
+  "number": 35,
+  "headline": "Warren Buffett has died",
+  "stories": 29,
+  "generatedAt": "2026-12-02T11:47:28.683Z"
+ },
+ {
   "id": "2026-12-01-am",
   "date": "2026-12-01",
   "slot": "morning",
