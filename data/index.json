@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-05-am",
+  "date": "2026-12-05",
+  "slot": "morning",
+  "number": 40,
+  "headline": "My OpenAI Dot made a discovery without me asking",
+  "stories": 29,
+  "generatedAt": "2026-12-05T08:59:59.626Z"
+ },
+ {
   "id": "2026-12-04-pm",
   "date": "2026-12-04",
   "slot": "evening",
