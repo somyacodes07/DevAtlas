@@ -1,5 +1,41 @@
 [
  {
+  "title": "Senior Partner Architect, AWS (Seattle)",
+  "company": "Neo4j",
+  "location": "Remote: West Coast US",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4734251006?gh_jid=4734251006",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:neo4j",
+  "postedAt": "2026-12-05T18:32:32.000Z",
+  "id": "79c2ee4a9a45",
+  "firstSeen": "2026-12-05T21:16:33.072Z"
+ },
+ {
+  "title": "Machine Learning Engineer Intern",
+  "company": "Seven Research",
+  "location": "NYC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "other",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-05T10:50:32.000Z",
+  "id": "20a44d2bae2f",
+  "firstSeen": "2026-12-05T21:16:33.072Z"
+ },
+ {
   "title": "Senior Network Engineer",
   "company": "Cloudflare",
   "location": "Hybrid",
@@ -51,6 +87,25 @@
   "postedAt": "2026-12-05T00:00:00.000Z",
   "id": "77118d9fc1a9",
   "firstSeen": "2026-12-05T08:59:59.626Z"
+ },
+ {
+  "title": "C/C++ GUI Developer",
+  "company": "Amentum",
+  "location": "Houston, TX",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-05T00:00:00.000Z",
+  "id": "1fa6ae43a5d1",
+  "firstSeen": "2026-12-05T21:16:33.072Z"
  },
  {
   "title": "Software Engineer Intern",
@@ -1799,6 +1854,25 @@
   "postedAt": "2026-12-04T13:42:21.000Z",
   "id": "96e439c003ad",
   "firstSeen": "2026-12-04T21:28:50.530Z"
+ },
+ {
+  "title": "Senior Staff Engineer",
+  "company": "Nagarro",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-04T13:40:04.000Z",
+  "id": "76cf741106d5",
+  "firstSeen": "2026-12-05T21:16:33.072Z"
  },
  {
   "title": "Application Security Engineer",
@@ -5038,25 +5112,6 @@
   "firstSeen": "2026-12-03T15:51:26.542Z"
  },
  {
-  "title": "AI/ML Research Intern - Autonomous Agents",
-  "company": "Qualcomm",
-  "location": "Markham, ON, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-03T00:03:39.000Z",
-  "id": "276d8207622a",
-  "firstSeen": "2026-12-03T15:51:26.542Z"
- },
- {
   "title": "Research Engineer - Simulation",
   "company": "Scout AI",
   "location": "Sunnyvale, CA",
@@ -5378,6 +5433,25 @@
   "postedAt": "2026-12-03T00:00:00.000Z",
   "id": "cd1fe20f797e",
   "firstSeen": "2026-12-04T21:28:50.530Z"
+ },
+ {
+  "title": "Data QA Specialist",
+  "company": "Spade",
+  "location": "Remote in USA",
+  "mode": "remote",
+  "level": "entry",
+  "region": "remote",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-03T00:00:00.000Z",
+  "id": "758bd5f8b353",
+  "firstSeen": "2026-12-05T21:16:33.072Z"
  },
  {
   "title": "Junior Data & AI Engineer",
@@ -5782,25 +5856,6 @@
   "firstSeen": "2026-12-02T22:42:46.112Z"
  },
  {
-  "title": "Generative AI Engineer",
-  "company": "Diversified Services Network",
-  "location": "Chillicothe, IL",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://apply.workable.com/dsn/j/3DCC791FCE/apply",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-02T20:41:38.000Z",
-  "id": "0e3656d713c9",
-  "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
   "title": "Principal Software Development Engineer",
   "company": "Zscaler",
   "location": "Santa Clara, California, USA",
@@ -5941,25 +5996,6 @@
   "postedAt": "2026-12-02T19:18:49.000Z",
   "id": "e051fc140ed0",
   "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
-  "title": "Software Engineer 1",
-  "company": "Garmin",
-  "location": "Olathe, KS",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-02T19:18:00.000Z",
-  "id": "b3bdf1e2aa75",
-  "firstSeen": "2026-12-03T15:51:26.542Z"
  },
  {
   "title": "Staff Machine Learning Engineer, AI Platform",
@@ -9404,40 +9440,6 @@
   "postedAt": "2026-11-24T20:41:18.018Z",
   "id": "eecbb6146596",
   "firstSeen": "2026-11-16T22:52:55.176Z"
- },
- {
-  "title": "Developer Experiences Manager",
-  "company": "Vercel",
-  "location": "Hybrid - London",
-  "mode": "hybrid",
-  "level": "senior",
-  "region": "europe",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:vercel",
-  "postedAt": "2026-11-24T19:49:15.000Z",
-  "id": "06681a358c6c",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
-  "title": "Software Engineer - Data Protection",
-  "company": "Rubrik",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:rubrik",
-  "postedAt": "2026-11-24T19:37:58.000Z",
-  "id": "7a950b96b5c0",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
  },
  {
   "title": "Sr. Staff Software Development Engineer",

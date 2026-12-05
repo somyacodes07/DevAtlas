@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-05-pm",
+  "date": "2026-12-05",
+  "slot": "evening",
+  "number": 41,
+  "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "stories": 29,
+  "generatedAt": "2026-12-05T21:16:33.072Z"
+ },
+ {
   "id": "2026-12-05-am",
   "date": "2026-12-05",
   "slot": "morning",
