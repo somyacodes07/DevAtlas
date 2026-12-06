@@ -1,5 +1,73 @@
 [
  {
+  "title": "Senior Deployment Engineer - Supply Chain",
+  "company": "Celonis",
+  "location": "Raleigh, US, North Carolina",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "americas",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8209130003?gh_jid=8209130003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:celonis",
+  "postedAt": "2026-12-06T20:03:05.000Z",
+  "id": "256b0d9e18f9",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Senior Network Engineer, Backbone/ Edge Network",
+  "company": "Roblox",
+  "location": "Ashburn, Virginia, United States",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://careers.roblox.com/jobs/8448466?gh_jid=8448466",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:roblox",
+  "postedAt": "2026-12-06T17:17:54.000Z",
+  "id": "06822308610f",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Senior Network Engineer, Backbone/ Edge Network",
+  "company": "Roblox",
+  "location": "San Mateo, CA, United States",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "americas",
+  "tags": [],
+  "blurb": "",
+  "url": "https://careers.roblox.com/jobs/8440678?gh_jid=8440678",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:roblox",
+  "postedAt": "2026-12-06T17:17:51.000Z",
+  "id": "6e738445ae2d",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Manager, Customer Engineering (China)",
+  "company": "Cloudflare",
+  "location": "Hybrid",
+  "mode": "hybrid",
+  "level": "senior",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:cloudflare",
+  "postedAt": "2026-12-06T14:12:00.000Z",
+  "id": "f8808dc5b687",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
   "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
   "company": "Perplexity",
   "location": "San Francisco, United States",
@@ -60,6 +128,25 @@
   "firstSeen": "2026-11-30T09:50:38.672Z"
  },
  {
+  "title": "GPU Compiler Engineer Intern",
+  "company": "Intel",
+  "location": "Hillsboro, OR; Folsom, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-06T00:00:00.000Z",
+  "id": "85d09cc2a8a2",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
   "title": "Senior Partner Architect, AWS",
   "company": "Neo4j",
   "location": "Remote: United States",
@@ -75,6 +162,140 @@
   "postedAt": "2026-12-05T21:48:37.000Z",
   "id": "7fde1b0122f3",
   "firstSeen": "2026-12-06T08:50:30.117Z"
+ },
+ {
+  "title": "QA Lead, AI Quality Engineering",
+  "company": "Urrly",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$125,000 to $155,000",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T15:40:04.000Z",
+  "id": "c64cae905abc",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Technology Operations Specialist",
+  "company": "How to Manage a Small Law Firm",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T15:00:04.000Z",
+  "id": "30ff740a8cbf",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Forward Deployed Engineer (Brisbane)",
+  "company": "Assignar",
+  "location": "Oceania",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T13:40:04.000Z",
+  "id": "4f8297a80756",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "LATAM - Jr Solutions Developer",
+  "company": "Ruvixx",
+  "location": "Latin America",
+  "mode": "remote",
+  "level": "entry",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T13:00:04.000Z",
+  "id": "c700f3450b3f",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Senior Back-End Java Engineer (CX domain)",
+  "company": "Miratech",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T12:20:04.000Z",
+  "id": "64500d6e755d",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Site Reliability Engineer (AWS & GCP)",
+  "company": "Miratech",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T12:00:04.000Z",
+  "id": "31752e687df6",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
+  "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+  "company": "Nagarro",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T11:20:04.000Z",
+  "id": "87d6ff2c5fba",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
  },
  {
   "title": "Machine Learning Engineer Intern",
@@ -1588,6 +1809,26 @@
   "firstSeen": "2026-12-05T08:59:59.626Z"
  },
  {
+  "title": "Freelance Writer",
+  "company": "IAPWE",
+  "location": "Worldwide",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$50-$75 /hour",
+  "tags": [
+   "REST"
+  ],
+  "blurb": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this…",
+  "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+  "via": "Remotive",
+  "direct": false,
+  "board": "remotive",
+  "postedAt": "2026-12-04T16:53:08.000Z",
+  "id": "b477aa56e5f7",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
+ },
+ {
   "title": "Software Engineer",
   "company": "Coinbase",
   "location": "Remote - USA",
@@ -3075,25 +3316,6 @@
   "firstSeen": "2026-12-05T08:59:59.626Z"
  },
  {
-  "title": "Computer Engineering Intern",
-  "company": "Parsons",
-  "location": "Remote in USA",
-  "mode": "remote",
-  "level": "internship",
-  "region": "remote",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-04T00:00:00.000Z",
-  "id": "789e715a52ec",
-  "firstSeen": "2026-12-05T08:59:59.626Z"
- },
- {
   "title": "Data Science Intern - Edge AI / Model Optimization - Master's/PhD",
   "company": "Bloom Energy",
   "location": "San Jose, CA",
@@ -4124,23 +4346,6 @@
   "board": "greenhouse:datadog",
   "postedAt": "2026-12-03T17:56:35.000Z",
   "id": "0a39385d38b6",
-  "firstSeen": "2026-12-04T01:58:54.429Z"
- },
- {
-  "title": "Zero Day Engineer",
-  "company": "Cloudflare",
-  "location": "Hybrid",
-  "mode": "hybrid",
-  "level": "mid",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:cloudflare",
-  "postedAt": "2026-12-03T17:56:27.000Z",
-  "id": "de508c887ab4",
   "firstSeen": "2026-12-04T01:58:54.429Z"
  },
  {
@@ -6174,23 +6379,6 @@
   "firstSeen": "2026-12-04T01:58:54.429Z"
  },
  {
-  "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
-  "company": "Celonis",
-  "location": "Madrid, Spain",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "europe",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-12-02T17:53:15.000Z",
-  "id": "9ad283f369cc",
-  "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
   "title": "Specialist, Risk Management & AI Enablement",
   "company": "Spotify",
   "location": "Stockholm",
@@ -6804,23 +6992,6 @@
   "postedAt": "2026-12-01T22:40:30.000Z",
   "id": "a64bedb21b69",
   "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
-  "title": "Principal Software Engineer - Game Engine Security",
-  "company": "Roblox",
-  "location": "San Mateo, CA, United States",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.roblox.com/jobs/8430757?gh_jid=8430757",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:roblox",
-  "postedAt": "2026-12-01T22:12:59.000Z",
-  "id": "c2563f5095c9",
-  "firstSeen": "2026-12-02T11:47:28.683Z"
  },
  {
   "title": "Machine Learning Engineer, DRV, Scenes",
@@ -7487,23 +7658,6 @@
   "board": "greenhouse:pinterest",
   "postedAt": "2026-11-30T19:20:36.000Z",
   "id": "a3a6430a52b2",
-  "firstSeen": "2026-12-01T03:49:46.548Z"
- },
- {
-  "title": "Senior Data Scientist, Ads Systems",
-  "company": "Roblox",
-  "location": "San Mateo, CA, United States",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.roblox.com/jobs/8412794?gh_jid=8412794",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:roblox",
-  "postedAt": "2026-11-30T19:13:41.000Z",
-  "id": "14e6118c9827",
   "firstSeen": "2026-12-01T03:49:46.548Z"
  },
  {
@@ -9147,44 +9301,6 @@
   "firstSeen": "2026-11-25T22:29:15.939Z"
  },
  {
-  "title": "Forward Deployed Engineer - Dubai",
-  "company": "Cognition",
-  "location": "Dubai, United Arab Emirates",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "Deployed Engineer"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/3e6e7519-b71a-45e9-a913-4a17d8741688",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-11-25T11:07:21.885Z",
-  "id": "417158d64f56",
-  "firstSeen": "2026-11-25T22:29:15.939Z"
- },
- {
-  "title": "Forward Deployed Engineer - Doha",
-  "company": "Cognition",
-  "location": "Doha, Qatar",
-  "mode": "on-site",
-  "level": "mid",
-  "region": "other",
-  "tags": [
-   "Deployed Engineer"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/9fe1f2b9-8fda-4ae2-98c2-afbd670fb90e",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-11-25T11:02:13.137Z",
-  "id": "5ff2c8aea992",
-  "firstSeen": "2026-11-25T22:29:15.939Z"
- },
- {
   "title": "Staff Production Engineer (SRE / Dev-Python)",
   "company": "Zscaler",
   "location": "Bangalore, IND",
@@ -9253,25 +9369,6 @@
   "firstSeen": "2026-11-25T22:29:15.939Z"
  },
  {
-  "title": "Knowledge Engineer",
-  "company": "Jobgether",
-  "location": "US Only",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "customer support"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-knowledge-engineer-jobgether-1138105",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-11-25T07:28:47.000Z",
-  "id": "e11a970218c0",
-  "firstSeen": "2026-11-26T09:29:33.848Z"
- },
- {
   "title": "Sr Product Manager - Payments Platform",
   "company": "Nium",
   "location": "Bangalore",
@@ -9288,23 +9385,6 @@
   "board": "lever:nium",
   "postedAt": "2026-11-25T07:08:29.409Z",
   "id": "b76fc4675484",
-  "firstSeen": "2026-11-25T09:51:06.786Z"
- },
- {
-  "title": "Technical Program Manager, LLM Infrastructure",
-  "company": "Glean",
-  "location": "Mountain View, CA",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:gleanwork",
-  "postedAt": "2026-11-25T06:50:19.000Z",
-  "id": "1c96ca64cbba",
   "firstSeen": "2026-11-25T09:51:06.786Z"
  },
  {
@@ -9340,78 +9420,6 @@
   "postedAt": "2026-11-25T05:50:22.000Z",
   "id": "b909703237be",
   "firstSeen": "2026-11-25T09:51:06.786Z"
- },
- {
-  "title": "Outcomes Architect",
-  "company": "Notion",
-  "location": "Singapore, Singapore",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [
-   "Outcomes Architect"
-  ],
-  "blurb": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're…",
-  "url": "https://jobs.ashbyhq.com/notion/63f3e6dc-d03b-4c7d-a016-e7909e3466a0",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:notion",
-  "postedAt": "2026-11-25T05:44:54.294Z",
-  "id": "97f7a4e64a7a",
-  "firstSeen": "2026-11-25T09:51:06.786Z"
- },
- {
-  "title": "Director, Engineering-Agentic Ads Business Platform",
-  "company": "Pinterest",
-  "location": "San Francisco, CA, US; Palo Alto, CA, US",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8376163",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:pinterest",
-  "postedAt": "2026-11-25T01:34:05.000Z",
-  "id": "87cc6e237d6c",
-  "firstSeen": "2026-11-25T09:51:06.786Z"
- },
- {
-  "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-  "company": "GitLab",
-  "location": "US Only",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-intermediate-security-engineer-security-incident-response-team-sirt-gitlab-1138104",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-11-25T00:20:28.000Z",
-  "id": "058c102c7185",
-  "firstSeen": "2026-11-26T09:29:33.848Z"
- },
- {
-  "title": "Lead Automation & Controls Engineer, Data Center Facilities",
-  "company": "xAI",
-  "location": "Memphis, TN",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:xai",
-  "postedAt": "2026-11-24T22:47:24.000Z",
-  "id": "90f43b657b9d",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
  },
  {
   "title": "Manager, Salesforce Revenue Cloud",
@@ -11024,23 +11032,6 @@
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
-  "title": "Staff Software Engineer",
-  "company": "Toast",
-  "location": "Bangalore, India",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8284248",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:toast",
-  "postedAt": "2026-11-04T07:24:40.000Z",
-  "id": "5cd475259d68",
-  "firstSeen": "2026-12-06T08:50:30.117Z"
- },
- {
   "title": "ServiceNow Platform Support",
   "company": "Pure Storage",
   "location": "Bangalore, India",
@@ -11353,6 +11344,23 @@
   "postedAt": "2026-10-28T16:00:07.000Z",
   "id": "5e01e341f08b",
   "firstSeen": "2026-11-10T09:59:31.843Z"
+ },
+ {
+  "title": "Software Engineer, New Grad",
+  "company": "Stripe",
+  "location": "Bangalore",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:stripe",
+  "postedAt": "2026-10-28T09:19:59.000Z",
+  "id": "80aa399b1d63",
+  "firstSeen": "2026-12-06T21:16:09.222Z"
  },
  {
   "title": "Senior Assigned Support Engineer-(Designated / Premier Support)",
