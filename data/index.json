@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-06-am",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "number": 42,
+  "headline": "The bitter lesson for agent memory",
+  "stories": 29,
+  "generatedAt": "2026-12-06T08:50:30.117Z"
+ },
+ {
   "id": "2026-12-05-pm",
   "date": "2026-12-05",
   "slot": "evening",

@@ -1,20 +1,80 @@
 [
  {
-  "title": "Senior Partner Architect, AWS (Seattle)",
+  "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+  "company": "Perplexity",
+  "location": "San Francisco, United States",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "other",
+  "salary": "$220K – $405K • Offers Equity",
+  "tags": [
+   "AI Research & Systems"
+  ],
+  "blurb": "Perplexity is seeking an intrepid Member of Technical Staff to take on one of the AI industry's most unique engineering roles. You'll work directly…",
+  "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:perplexity",
+  "postedAt": "2026-12-06T01:19:09.926Z",
+  "id": "29171727e0af",
+  "firstSeen": "2026-11-30T09:50:38.672Z"
+ },
+ {
+  "title": "Engineering Manager (Agent Engine)",
+  "company": "Perplexity",
+  "location": "San Francisco, United States",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "other",
+  "salary": "$300K – $485K • Offers Equity",
+  "tags": [
+   "AI Research & Systems"
+  ],
+  "blurb": "Perplexity is seeking an Engineering Manager to lead and grow our highly driven Agent Engine team. The Agent Engine team designs and builds powerful…",
+  "url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:perplexity",
+  "postedAt": "2026-12-06T01:18:57.868Z",
+  "id": "849923cfa985",
+  "firstSeen": "2026-11-30T09:50:38.672Z"
+ },
+ {
+  "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+  "company": "Perplexity",
+  "location": "San Francisco, United States",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "other",
+  "salary": "$250K – $405K • Offers Equity",
+  "tags": [
+   "AI Research & Systems"
+  ],
+  "blurb": "Perplexity is seeking energetic engineers to join our highly driven Agent Engine team. The Agent Engine team designs and builds powerful agentic…",
+  "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:perplexity",
+  "postedAt": "2026-12-06T01:18:56.922Z",
+  "id": "7590dac4ebe5",
+  "firstSeen": "2026-11-30T09:50:38.672Z"
+ },
+ {
+  "title": "Senior Partner Architect, AWS",
   "company": "Neo4j",
-  "location": "Remote: West Coast US",
+  "location": "Remote: United States",
   "mode": "remote",
   "level": "staff",
   "region": "remote",
   "tags": [],
   "blurb": "",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4734251006?gh_jid=4734251006",
+  "url": "https://boards.greenhouse.io/neo4j/jobs/4734253006?gh_jid=4734253006",
   "via": "Greenhouse",
   "direct": true,
   "board": "greenhouse:neo4j",
-  "postedAt": "2026-12-05T18:32:32.000Z",
-  "id": "79c2ee4a9a45",
-  "firstSeen": "2026-12-05T21:16:33.072Z"
+  "postedAt": "2026-12-05T21:48:37.000Z",
+  "id": "7fde1b0122f3",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
  },
  {
   "title": "Machine Learning Engineer Intern",
@@ -34,6 +94,64 @@
   "postedAt": "2026-12-05T10:50:32.000Z",
   "id": "20a44d2bae2f",
   "firstSeen": "2026-12-05T21:16:33.072Z"
+ },
+ {
+  "title": "Manager, Solution Engineering (Acquisition)",
+  "company": "Snowflake",
+  "location": "Europe",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T08:20:03.000Z",
+  "id": "6a26164e3c9d",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
+ },
+ {
+  "title": "Security Lead (Remote - Europe)",
+  "company": "EverAI",
+  "location": "Europe",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$90,000 to $150,000",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T08:00:04.000Z",
+  "id": "d15cb5181ea3",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
+ },
+ {
+  "title": "Senior GRC & Customer Trust Engineer",
+  "company": "Lattice",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T04:20:05.000Z",
+  "id": "85012ad569ab",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
  },
  {
   "title": "Senior Network Engineer",
@@ -68,6 +186,28 @@
   "postedAt": "2026-12-05T00:11:31.000Z",
   "id": "c52424784fc9",
   "firstSeen": "2026-12-05T08:59:59.626Z"
+ },
+ {
+  "title": "Collaborative Physician Mississippi",
+  "company": "Advantmed",
+  "location": "Worldwide",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "infosec",
+   "consulting",
+   "c",
+   "mobile"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-collaborative-physician-mississippi-advantmed-1138582",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-05T00:00:07.000Z",
+  "id": "0f8187ae0b9b",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
  },
  {
   "title": "Researcher - AI for Science",
@@ -125,6 +265,25 @@
   "postedAt": "2026-12-05T00:00:00.000Z",
   "id": "6947e674ecaa",
   "firstSeen": "2026-12-05T08:59:59.626Z"
+ },
+ {
+  "title": "Software Engineer Intern",
+  "company": "KLA",
+  "location": "Milpitas, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-05T00:00:00.000Z",
+  "id": "32912e610b85",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
  },
  {
   "title": "Offensive Hardware Security Engineer, Platform Security",
@@ -5000,25 +5159,6 @@
   "firstSeen": "2026-12-04T01:58:54.429Z"
  },
  {
-  "title": "Software Engineer Intern",
-  "company": "GoFundMe",
-  "location": "SF",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-03T01:24:49.000Z",
-  "id": "370213f44ee7",
-  "firstSeen": "2026-12-03T15:51:26.542Z"
- },
- {
   "title": "Engineering Manager - Data API",
   "company": "Supabase",
   "location": "Remote, Global",
@@ -7697,66 +7837,6 @@
   "firstSeen": "2026-11-30T09:50:38.672Z"
  },
  {
-  "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
-  "company": "Perplexity",
-  "location": "San Francisco, United States",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "other",
-  "salary": "$220K – $405K • Offers Equity",
-  "tags": [
-   "AI Research & Systems"
-  ],
-  "blurb": "Perplexity is seeking an intrepid Member of Technical Staff to take on one of the AI industry's most unique engineering roles. You'll work directly…",
-  "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:perplexity",
-  "postedAt": "2026-11-30T05:52:36.333Z",
-  "id": "29171727e0af",
-  "firstSeen": "2026-11-30T09:50:38.672Z"
- },
- {
-  "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
-  "company": "Perplexity",
-  "location": "San Francisco, United States",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "other",
-  "salary": "$250K – $405K • Offers Equity",
-  "tags": [
-   "AI Research & Systems"
-  ],
-  "blurb": "Perplexity is seeking energetic engineers to join our highly driven Agent Engine team. The Agent Engine team designs and builds powerful agentic…",
-  "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:perplexity",
-  "postedAt": "2026-11-30T05:51:33.472Z",
-  "id": "7590dac4ebe5",
-  "firstSeen": "2026-11-30T09:50:38.672Z"
- },
- {
-  "title": "Engineering Manager (Agent Engine)",
-  "company": "Perplexity",
-  "location": "San Francisco, United States",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "other",
-  "salary": "$300K – $485K • Offers Equity",
-  "tags": [
-   "AI Research & Systems"
-  ],
-  "blurb": "Perplexity is seeking an Engineering Manager to lead and grow our highly driven Agent Engine team. The Agent Engine team designs and builds powerful…",
-  "url": "https://jobs.ashbyhq.com/Perplexity/9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:perplexity",
-  "postedAt": "2026-11-30T05:51:10.561Z",
-  "id": "849923cfa985",
-  "firstSeen": "2026-11-30T09:50:38.672Z"
- },
- {
   "title": "Security Software Engineer, Detection & Response",
   "company": "Vercel",
   "location": "Remote - United States",
@@ -9334,60 +9414,6 @@
   "firstSeen": "2026-11-24T23:00:05.136Z"
  },
  {
-  "title": "Lead Automation & Controls Engineer, Data Center Facilities",
-  "company": "xAI",
-  "location": "Memphis, TN",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5301426007",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:xai",
-  "postedAt": "2026-11-24T22:23:01.000Z",
-  "id": "4d14910d8243",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
-  "title": "Senior Manager, Supply Tech Platform Management",
-  "company": "Airbnb",
-  "location": "United States",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.airbnb.com/positions/8393522?gh_jid=8393522",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:airbnb",
-  "postedAt": "2026-11-24T22:17:18.000Z",
-  "id": "e08670e55d24",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
-  "title": "GTM Systems Engineer",
-  "company": "LangChain",
-  "location": "San Francisco, CA, United States",
-  "mode": "on-site",
-  "level": "mid",
-  "region": "americas",
-  "salary": "$170K – $190K • Offers Equity",
-  "tags": [
-   "Revenue Operations"
-  ],
-  "blurb": "ABOUT US At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and…",
-  "url": "https://jobs.ashbyhq.com/langchain/c6e10cdd-b387-40fa-afd9-61067066c8e4",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:langchain",
-  "postedAt": "2026-11-24T21:48:31.066Z",
-  "id": "b4ae5750df18",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
   "title": "Manager, Salesforce Revenue Cloud",
   "company": "Elastic",
   "location": "India",
@@ -9403,43 +9429,6 @@
   "postedAt": "2026-11-24T21:24:01.000Z",
   "id": "be167756528f",
   "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
-  "title": "Forward Deployed Engineer",
-  "company": "Tailscale",
-  "location": "Remote (United Kingdom)",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754872005",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:tailscale",
-  "postedAt": "2026-11-24T21:20:01.000Z",
-  "id": "d7f8e3515f31",
-  "firstSeen": "2026-11-24T23:00:05.136Z"
- },
- {
-  "title": "Staff Software Engineer, Enterprise",
-  "company": "Replit",
-  "location": "Foster City, CA, USA",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "salary": "$180K – $320K • Offers Equity",
-  "tags": [
-   "Product Engineering"
-  ],
-  "blurb": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide…",
-  "url": "https://jobs.ashbyhq.com/replit/b7f12834-78d2-424d-bf83-0c942815fbf7",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:replit",
-  "postedAt": "2026-11-24T20:41:18.018Z",
-  "id": "eecbb6146596",
-  "firstSeen": "2026-11-16T22:52:55.176Z"
  },
  {
   "title": "Sr. Staff Software Development Engineer",
@@ -11033,6 +11022,23 @@
   "postedAt": "2026-11-04T08:31:57.000Z",
   "id": "be03f5f38c5e",
   "firstSeen": "2026-11-10T09:59:31.843Z"
+ },
+ {
+  "title": "Staff Software Engineer",
+  "company": "Toast",
+  "location": "Bangalore, India",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8284248",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:toast",
+  "postedAt": "2026-11-04T07:24:40.000Z",
+  "id": "5cd475259d68",
+  "firstSeen": "2026-12-06T08:50:30.117Z"
  },
  {
   "title": "ServiceNow Platform Support",
