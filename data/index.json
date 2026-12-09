@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-09-am",
+  "date": "2026-12-09",
+  "slot": "morning",
+  "number": 48,
+  "headline": "Anneal – Formal verification for Rust programs in Lean 4",
+  "stories": 29,
+  "generatedAt": "2026-12-09T12:44:42.492Z"
+ },
+ {
   "id": "2026-12-08-pm",
   "date": "2026-12-08",
   "slot": "evening",
