@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-10-pm",
+  "date": "2026-12-10",
+  "slot": "evening",
+  "number": 51,
+  "headline": "GitLab pushes a prompt injection to every instance",
+  "stories": 29,
+  "generatedAt": "2026-12-11T06:35:07.868Z"
+ },
+ {
   "id": "2026-12-10-am",
   "date": "2026-12-10",
   "slot": "morning",
@@ -439,14 +448,5 @@
   "headline": "FAA issues national ground stop – lifted 4.5 hours later",
   "stories": 29,
   "generatedAt": "2026-11-14T07:39:26.608Z"
- },
- {
-  "id": "2026-11-10-pm",
-  "date": "2026-11-10",
-  "slot": "evening",
-  "number": 1,
-  "headline": "USPS now offers official ZIP Code boundary polygons",
-  "stories": 29,
-  "generatedAt": "2026-11-10T12:48:46.240Z"
  }
 ]
