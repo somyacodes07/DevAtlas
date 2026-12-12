@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-11-pm",
+  "date": "2026-12-11",
+  "slot": "evening",
+  "number": 53,
+  "headline": "GPT-6.3 Astra",
+  "stories": 29,
+  "generatedAt": "2026-12-12T06:32:15.184Z"
+ },
+ {
   "id": "2026-12-11-am",
   "date": "2026-12-11",
   "slot": "morning",
