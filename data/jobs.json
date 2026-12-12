@@ -1,5 +1,60 @@
 [
  {
+  "title": "Machine Learning Engineer L2",
+  "company": "Twilio",
+  "location": "Remote - US",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:twilio",
+  "postedAt": "2026-12-12T15:27:33.000Z",
+  "id": "e987a51c6dd0",
+  "firstSeen": "2026-12-12T15:34:56.615Z"
+ },
+ {
+  "title": "Platform Software Engineer Intern",
+  "company": "Oracle",
+  "location": "United States",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-12T07:49:35.000Z",
+  "id": "badabfe177f1",
+  "firstSeen": "2026-12-12T15:34:56.615Z"
+ },
+ {
+  "title": "Application Software Engineer New Grad Intern",
+  "company": "Oracle",
+  "location": "United States",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-12T07:49:35.000Z",
+  "id": "b218916b6f66",
+  "firstSeen": "2026-12-12T15:34:56.615Z"
+ },
+ {
   "title": "Software Engineer - Core Infrastructure",
   "company": "Oracle",
   "location": "Nashville, TN",
@@ -2425,6 +2480,29 @@
   "postedAt": "2026-12-11T00:58:22.000Z",
   "id": "b5e066df0313",
   "firstSeen": "2026-12-11T06:35:07.868Z"
+ },
+ {
+  "title": "Customer Service Representative",
+  "company": "ShyftOff",
+  "location": "USA",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$14 - $20/hour",
+  "tags": [
+   "video",
+   "healthcare",
+   "retail",
+   "onboarding"
+  ],
+  "blurb": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a…",
+  "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+  "via": "Remotive",
+  "direct": false,
+  "board": "remotive",
+  "postedAt": "2026-12-11T00:45:48.000Z",
+  "id": "2f1d86d6f670",
+  "firstSeen": "2026-12-12T15:34:56.615Z"
  },
  {
   "title": "Sr. Staff Technical Program Manager, Infrastructure",
@@ -5262,23 +5340,6 @@
   "firstSeen": "2026-12-10T04:07:32.876Z"
  },
  {
-  "title": "Software Development Engineer 3",
-  "company": "Twilio",
-  "location": "Remote - US",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:twilio",
-  "postedAt": "2026-12-09T21:03:14.000Z",
-  "id": "6d08bacf8a8a",
-  "firstSeen": "2026-12-12T06:32:15.184Z"
- },
- {
   "title": "Associate Software Engineer - AWS Platform",
   "company": "Ncino",
   "location": "North Carolina",
@@ -5634,44 +5695,6 @@
   "board": "lever:sonarsource",
   "postedAt": "2026-12-09T15:52:12.371Z",
   "id": "45445c484b3a",
-  "firstSeen": "2026-12-10T04:07:32.876Z"
- },
- {
-  "title": "Full-Stack Software Engineer",
-  "company": "Intelliguard",
-  "location": "Columbus, OH",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-09T15:31:46.000Z",
-  "id": "79330b4f442e",
-  "firstSeen": "2026-12-10T04:07:32.876Z"
- },
- {
-  "title": "Front-End Developer",
-  "company": "Intelliguard",
-  "location": "Columbus, OH",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-09T15:31:46.000Z",
-  "id": "d051a6268200",
   "firstSeen": "2026-12-10T04:07:32.876Z"
  },
  {
@@ -9547,23 +9570,6 @@
   "postedAt": "2026-12-02T16:44:39.036Z",
   "id": "e9824ee21550",
   "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
-  "title": "Web Designer: AI-Native (Mid or Senior)",
-  "company": "ZoomInfo",
-  "location": "Remote",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.zoominfo.com/careers?gh_jid=8948645002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:zoominfo",
-  "postedAt": "2026-12-02T16:03:48.000Z",
-  "id": "69fd755ce053",
-  "firstSeen": "2026-12-10T04:07:32.876Z"
  },
  {
   "title": "Manager, Applied AI Architects (India)",
