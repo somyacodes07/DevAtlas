@@ -1,5 +1,39 @@
 [
  {
+  "title": "Software Engineer (L2)",
+  "company": "Twilio",
+  "location": "Remote - US",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:twilio",
+  "postedAt": "2026-12-12T15:43:56.000Z",
+  "id": "5c9602888287",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
+ },
+ {
+  "title": "Machine Learning Engineer L3",
+  "company": "Twilio",
+  "location": "Remote - US",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:twilio",
+  "postedAt": "2026-12-12T15:38:35.000Z",
+  "id": "36e6a7e2cd52",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
+ },
+ {
   "title": "Machine Learning Engineer L2",
   "company": "Twilio",
   "location": "Remote - US",
@@ -53,6 +87,26 @@
   "postedAt": "2026-12-12T07:49:35.000Z",
   "id": "b218916b6f66",
   "firstSeen": "2026-12-12T15:34:56.615Z"
+ },
+ {
+  "title": "Staff Software Engineer, Blockchain",
+  "company": "Paxos",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "salary": "$240,000 to $274,950",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-12T03:20:08.000Z",
+  "id": "3302efcbc941",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
  },
  {
   "title": "Software Engineer - Core Infrastructure",
@@ -602,6 +656,26 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
+  "title": "Senior Mechanical Engineer - US Remote",
+  "company": "AECOM",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$135,000 to $155,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-11T22:00:08.000Z",
+  "id": "8ecd2be70d45",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
+ },
+ {
   "title": "Security Engineer, Infrastructure",
   "company": "Coinbase",
   "location": "Remote - USA",
@@ -961,6 +1035,26 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
+  "title": "Staff Engineer - Contact Center Call Routing Engineer",
+  "company": "BETSOL",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "salary": "$120,000 to $140,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-11T19:00:10.000Z",
+  "id": "fbd041b5d305",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
+ },
+ {
   "title": "Entry Level Software Engineer - NC State Spring 2027",
   "company": "DMC Engineering",
   "location": "United States",
@@ -997,6 +1091,26 @@
   "postedAt": "2026-12-11T18:42:06.000Z",
   "id": "b973dba517dc",
   "firstSeen": "2026-12-12T06:32:15.184Z"
+ },
+ {
+  "title": "Senior Software Engineer (Backend, C#/.NET)",
+  "company": "Climavision",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$115,000 to $160,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-11T18:40:08.000Z",
+  "id": "a9fbf6e330b2",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
  },
  {
   "title": "Senior Software Engineer - Account Authentication",
@@ -1427,6 +1541,26 @@
   "postedAt": "2026-12-11T16:27:55.000Z",
   "id": "184d4f0e2e9f",
   "firstSeen": "2026-12-12T06:32:15.184Z"
+ },
+ {
+  "title": "Client Success Engineer",
+  "company": "Lucidworks",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$110,000 to $150,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-client-success-engineer-lucidworks-1138876",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-11T16:20:11.000Z",
+  "id": "fd43859a09c6",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
  },
  {
   "title": "Senior Manager, Systems & Technology - Global Safety & Security",
@@ -2444,25 +2578,6 @@
   "postedAt": "2026-12-11T01:20:20.000Z",
   "id": "bd3e637be649",
   "firstSeen": "2026-12-12T06:32:15.184Z"
- },
- {
-  "title": "Software Engineer Intern - Enterprise AI",
-  "company": "Planet Labs",
-  "location": "SF",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-11T01:14:30.000Z",
-  "id": "73ec7b051b8b",
-  "firstSeen": "2026-12-11T06:35:07.868Z"
  },
  {
   "title": "[2027] Data Scientist - PhD Early Career - Economy",
@@ -3682,23 +3797,6 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
-  "title": "Senior Manager, Software Engineering, Ola",
-  "company": "Twilio",
-  "location": "Remote - US",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8385595",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:twilio",
-  "postedAt": "2026-12-10T21:41:06.000Z",
-  "id": "0089fe48ffa9",
-  "firstSeen": "2026-12-11T06:35:07.868Z"
- },
- {
   "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
   "company": "Celonis",
   "location": "New York, US, New York",
@@ -4016,23 +4114,6 @@
   "postedAt": "2026-12-10T17:55:16.605Z",
   "id": "278124d00ece",
   "firstSeen": "2026-12-12T06:32:15.184Z"
- },
- {
-  "title": "Staff Platform Engineer",
-  "company": "Twilio",
-  "location": "Remote - US",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:twilio",
-  "postedAt": "2026-12-10T17:18:14.000Z",
-  "id": "8a5a32cba01c",
-  "firstSeen": "2026-12-11T06:35:07.868Z"
  },
  {
   "title": "Engineering Manager, API Platform",
@@ -4960,25 +5041,6 @@
   "firstSeen": "2026-12-11T06:35:07.868Z"
  },
  {
-  "title": "Software Developer 1",
-  "company": "Liberty University",
-  "location": "Remote in USA",
-  "mode": "remote",
-  "level": "entry",
-  "region": "remote",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-10T00:00:00.000Z",
-  "id": "b2a58beac567",
-  "firstSeen": "2026-12-11T06:35:07.868Z"
- },
- {
   "title": "Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer",
   "company": "Amentum",
   "location": "Huntsville, AL",
@@ -5034,6 +5096,25 @@
   "postedAt": "2026-12-10T00:00:00.000Z",
   "id": "fa1c99094516",
   "firstSeen": "2026-12-11T06:35:07.868Z"
+ },
+ {
+  "title": "Edge AI / Smart Sensors Intern",
+  "company": "KLA",
+  "location": "Ann Arbor, MI",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-10T00:00:00.000Z",
+  "id": "05195f6e059d",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
  },
  {
   "title": "Staff Data Scientist, MaaS Risk",
@@ -5696,6 +5777,25 @@
   "postedAt": "2026-12-09T15:52:12.371Z",
   "id": "45445c484b3a",
   "firstSeen": "2026-12-10T04:07:32.876Z"
+ },
+ {
+  "title": "Full-Stack Software Engineer",
+  "company": "Intelliguard",
+  "location": "Columbus, OH",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-09T15:31:46.000Z",
+  "id": "79330b4f442e",
+  "firstSeen": "2026-12-13T05:12:52.633Z"
  },
  {
   "title": "JavaScript Engineer (Open Source Team)",
@@ -9479,96 +9579,6 @@
   "board": "greenhouse:wizinc",
   "postedAt": "2026-12-02T19:18:49.000Z",
   "id": "e051fc140ed0",
-  "firstSeen": "2026-12-02T22:42:46.112Z"
- },
- {
-  "title": "Commercial Solutions Architect - France",
-  "company": "ClickHouse",
-  "location": "Europe",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [
-   "customer support"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-02T18:00:24.000Z",
-  "id": "d224dfa6530b",
-  "firstSeen": "2026-12-04T01:58:54.429Z"
- },
- {
-  "title": "Principal Security Architect",
-  "company": "Mozilla",
-  "location": "Remote Belgium",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436191",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:mozilla",
-  "postedAt": "2026-12-02T17:08:01.000Z",
-  "id": "65feedf4becd",
-  "firstSeen": "2026-12-09T00:04:17.076Z"
- },
- {
-  "title": "Principal Security Architect",
-  "company": "Mozilla",
-  "location": "Remote Sweden",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:mozilla",
-  "postedAt": "2026-12-02T17:07:58.000Z",
-  "id": "1f16dfaf0931",
-  "firstSeen": "2026-12-09T00:04:17.076Z"
- },
- {
-  "title": "Principal Security Architect",
-  "company": "Mozilla",
-  "location": "Remote Finland",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:mozilla",
-  "postedAt": "2026-12-02T17:07:54.000Z",
-  "id": "94549d7ee94f",
-  "firstSeen": "2026-12-09T00:04:17.076Z"
- },
- {
-  "title": "Senior Frontend Engineer, Enterprise Readiness & Identity",
-  "company": "LangChain",
-  "location": "New York, NY, United States",
-  "mode": "on-site",
-  "level": "senior",
-  "region": "americas",
-  "salary": "$175K – $240K • Offers Equity",
-  "tags": [
-   "Engineering"
-  ],
-  "blurb": "ABOUT US At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and…",
-  "url": "https://jobs.ashbyhq.com/langchain/1c297289-0fab-442e-8382-ecb30241a2e2",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:langchain",
-  "postedAt": "2026-12-02T16:44:39.036Z",
-  "id": "e9824ee21550",
   "firstSeen": "2026-12-02T22:42:46.112Z"
  },
  {
