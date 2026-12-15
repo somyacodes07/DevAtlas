@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-14-pm",
+  "date": "2026-12-14",
+  "slot": "evening",
+  "number": 59,
+  "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "stories": 29,
+  "generatedAt": "2026-12-15T10:47:44.666Z"
+ },
+ {
   "id": "2026-12-14-am",
   "date": "2026-12-14",
   "slot": "morning",
@@ -502,14 +511,5 @@
   "headline": "SpaceX catches the Starship to end Flight 15",
   "stories": 29,
   "generatedAt": "2026-11-15T07:55:52.970Z"
- },
- {
-  "id": "2026-11-14-am",
-  "date": "2026-11-14",
-  "slot": "morning",
-  "number": 2,
-  "headline": "FAA issues national ground stop – lifted 4.5 hours later",
-  "stories": 29,
-  "generatedAt": "2026-11-14T07:39:26.608Z"
  }
 ]
