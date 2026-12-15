@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-15-am",
+  "date": "2026-12-15",
+  "slot": "morning",
+  "number": 60,
+  "headline": "Researcher releases iOS zero-day after no response from Apple",
+  "stories": 29,
+  "generatedAt": "2026-12-15T20:18:50.090Z"
+ },
+ {
   "id": "2026-12-14-pm",
   "date": "2026-12-14",
   "slot": "evening",

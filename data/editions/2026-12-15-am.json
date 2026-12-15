@@ -1,0 +1,1239 @@
+{
+ "id": "2026-12-15-am",
+ "date": "2026-12-15",
+ "slot": "morning",
+ "number": 60,
+ "generatedAt": "2026-12-15T20:18:50.090Z",
+ "lead": {
+  "id": "f5e94a339d7a",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "domain": "github.com",
+  "blurb": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+  "source": "Hacker News",
+  "discussionUrl": "https://news.ycombinator.com/item?id=50906571",
+  "points": 1142,
+  "comments": 539,
+  "author": "edent",
+  "publishedAt": "2026-12-15T16:03:32.000Z",
+  "desk": "security",
+  "score": 92
+ },
+ "stories": [
+  {
+   "id": "448d59bce58d",
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering",
+   "domain": "jonathannen.com",
+   "blurb": "Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50903585",
+   "points": 452,
+   "comments": 303,
+   "author": "goatley",
+   "publishedAt": "2026-12-15T11:35:41.000Z",
+   "desk": "general",
+   "score": 75,
+   "image": "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg"
+  },
+  {
+   "id": "9a14ba09816f",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "domain": "news.ycombinator.com",
+   "blurb": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find…",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906074",
+   "points": 383,
+   "comments": 295,
+   "author": "akapadia4",
+   "publishedAt": "2026-12-15T15:26:14.000Z",
+   "desk": "general",
+   "score": 74
+  },
+  {
+   "id": "62bc1422dee0",
+   "title": "MNT Research: AI Policy",
+   "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+   "domain": "mntre.com",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
+   "points": 59,
+   "comments": 25,
+   "author": "dgv",
+   "publishedAt": "2026-12-15T13:21:48.154Z",
+   "desk": "ai",
+   "score": 64
+  },
+  {
+   "id": "0dbc683bfcce",
+   "title": "📚 Year-End Book Exchange: Share the Books You Love!",
+   "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+   "domain": "dev.to",
+   "blurb": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤️ What's ONE book...",
+   "source": "DEV Community",
+   "points": 70,
+   "comments": 28,
+   "author": "Hemapriya Kanagala",
+   "publishedAt": "2026-12-15T15:40:19.000Z",
+   "desk": "general",
+   "score": 48
+  },
+  {
+   "id": "46f3dfddcaf4",
+   "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+   "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+   "domain": "dev.to",
+   "blurb": "Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the...",
+   "source": "DEV Community",
+   "points": 56,
+   "comments": 48,
+   "author": "CatNight A",
+   "publishedAt": "2026-12-15T10:40:00.000Z",
+   "desk": "ai",
+   "score": 45
+  },
+  {
+   "id": "1bbb71a45beb",
+   "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+   "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "domain": "twitter.com",
+   "blurb": "UPDATE: A Spanish court has now ordered Proton to comply with LaLiga's request and block all of the entries requested by them. The court admits that \"these lists may contain errors\", and ordered us to block them anyway. We are appealing this decision. 🧵 1/",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906352",
+   "points": 144,
+   "comments": 95,
+   "author": "akyuu",
+   "publishedAt": "2026-12-15T15:46:38.000Z",
+   "desk": "general",
+   "score": 41,
+   "image": "https://pbs.twimg.com/profile_images/2077732752133156864/BUqXyE7U_400x400.png"
+  },
+  {
+   "id": "a3dc6a4cd0c5",
+   "title": "Top 7 Featured DEV Posts of the Week",
+   "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+   "domain": "dev.to",
+   "blurb": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+   "source": "DEV Community",
+   "points": 63,
+   "comments": 14,
+   "author": "Jem",
+   "publishedAt": "2026-12-15T13:00:00.000Z",
+   "desk": "general",
+   "score": 41
+  },
+  {
+   "id": "9665f5212c75",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0",
+   "domain": "blog.comma.ai",
+   "blurb": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50909348",
+   "points": 134,
+   "comments": 31,
+   "author": "aghuang",
+   "publishedAt": "2026-12-15T19:14:36.000Z",
+   "desk": "general",
+   "score": 40,
+   "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg"
+  },
+  {
+   "id": "ee80c8b267d0",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "domain": "go.dev",
+   "blurb": "Expectations of and policy for LLM-generated contributions to Go.",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+   "points": 99,
+   "comments": 29,
+   "author": "op",
+   "publishedAt": "2026-12-15T02:56:49.280Z",
+   "desk": "ai",
+   "score": 39,
+   "carried": true,
+   "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "domain": "help.openai.com",
+   "blurb": "Review the latest updates and release notes for ChatGPT.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
+   "points": 101,
+   "comments": 69,
+   "author": "polyrand",
+   "publishedAt": "2026-12-15T16:30:49.000Z",
+   "desk": "general",
+   "score": 37,
+   "image": "https://help.openai.com/og-image.png"
+  },
+  {
+   "id": "fb3a44555b3f",
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "url": "https://github.com/tenderlove/zruby",
+   "domain": "github.com",
+   "blurb": "A Ruby implementation in Zig. Contribute to tenderlove/zruby development by creating an account on GitHub.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906148",
+   "points": 126,
+   "comments": 23,
+   "author": "ksec",
+   "publishedAt": "2026-12-15T15:31:05.000Z",
+   "desk": "systems",
+   "score": 36
+  },
+  {
+   "id": "9ac42ff3e212",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "domain": "news.ycombinator.com",
+   "blurb": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using…",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50908326",
+   "points": 80,
+   "comments": 61,
+   "author": "ex-aws-dude",
+   "publishedAt": "2026-12-15T18:02:09.000Z",
+   "desk": "general",
+   "score": 35
+  },
+  {
+   "id": "8929de08e238",
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk",
+   "domain": "jo3-l.dev",
+   "blurb": "A rant about software engineering, plus some details about Go dead-code elimination",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
+   "points": 105,
+   "comments": 42,
+   "author": "jo3_l",
+   "publishedAt": "2026-12-15T16:19:24.000Z",
+   "desk": "ai",
+   "score": 35
+  },
+  {
+   "id": "3a55f32dfb49",
+   "title": "The Apparent End Of The Road For Oracle VirtualBox",
+   "url": "https://phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+   "domain": "phoronix.com",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
+   "points": 79,
+   "comments": 25,
+   "author": "muirrum",
+   "publishedAt": "2026-12-15T04:13:52.135Z",
+   "desk": "general",
+   "score": 35,
+   "carried": true
+  },
+  {
+   "id": "c0864afd3bca",
+   "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+   "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+   "domain": "dev.to",
+   "blurb": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+   "source": "DEV Community",
+   "points": 95,
+   "comments": 59,
+   "author": "xulingfeng",
+   "publishedAt": "2026-12-14T11:19:51.000Z",
+   "desk": "ai",
+   "score": 35
+  },
+  {
+   "id": "edc8c6642e9c",
+   "title": "A Language For Nobody",
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
+   "domain": "lucumr.pocoo.org",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/byrvks/language_for_nobody",
+   "points": 68,
+   "comments": 19,
+   "author": "arcatan",
+   "publishedAt": "2026-12-14T06:21:04.264Z",
+   "desk": "ai",
+   "score": 35
+  },
+  {
+   "id": "9a048984816e",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "domain": "github.com",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50907779",
+   "points": 90,
+   "comments": 23,
+   "author": "rfgplk",
+   "publishedAt": "2026-12-15T17:26:23.000Z",
+   "desk": "systems",
+   "score": 34
+  },
+  {
+   "id": "fad694a05740",
+   "title": "building a query system",
+   "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
+   "domain": "bal-e.org",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/yoxodf/building_query_system",
+   "points": 16,
+   "comments": 0,
+   "author": "mrnossiom",
+   "publishedAt": "2026-12-15T17:05:19.472Z",
+   "desk": "systems",
+   "score": 34
+  },
+  {
+   "id": "66e7b70f0312",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+   "domain": "blog.github.com",
+   "blurb": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "source": "The GitHub Blog",
+   "author": "Paull Young",
+   "publishedAt": "2026-12-15T16:00:00.000Z",
+   "desk": "ai",
+   "score": 33
+  },
+  {
+   "id": "b6d78612078b",
+   "title": "Sprites 2",
+   "url": "https://docs.fly.io/sprites/sprites-2/overview",
+   "domain": "docs.fly.io",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50906969",
+   "points": 68,
+   "comments": 34,
+   "author": "tosh",
+   "publishedAt": "2026-12-15T16:32:53.000Z",
+   "desk": "general",
+   "score": 32
+  },
+  {
+   "id": "862067767f7a",
+   "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+   "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+   "domain": "dev.to",
+   "blurb": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
+   "source": "DEV Community",
+   "points": 20,
+   "comments": 21,
+   "author": "Sarvar Nadaf",
+   "publishedAt": "2026-12-15T13:09:15.000Z",
+   "desk": "security",
+   "score": 32
+  },
+  {
+   "id": "d939505b8ba2",
+   "title": "apfmt: A Pretty Expressive Rust formatter",
+   "url": "https://spirali.github.io/blog/apfmt",
+   "domain": "spirali.github.io",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+   "points": 28,
+   "comments": 5,
+   "author": "epidemian",
+   "publishedAt": "2026-12-15T02:49:59.857Z",
+   "desk": "systems",
+   "score": 32
+  },
+  {
+   "id": "30941bf49c3a",
+   "title": "Perplexity: The Browser in the Agent API",
+   "url": "https://perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "domain": "perplexity.ai",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=50905922",
+   "points": 72,
+   "comments": 40,
+   "author": "gmays",
+   "publishedAt": "2026-12-15T15:13:59.000Z",
+   "desk": "ai",
+   "score": 31
+  },
+  {
+   "id": "4bbe5c32adef",
+   "title": "FreeBSD 15.2",
+   "url": "https://freebsd.org/releases/15.2R/relnotes",
+   "domain": "freebsd.org",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/1djqez/freebsd_15_2",
+   "points": 15,
+   "comments": 0,
+   "author": "dgv",
+   "publishedAt": "2026-12-15T13:41:36.281Z",
+   "desk": "general",
+   "score": 31
+  },
+  {
+   "id": "aa43a266bd52",
+   "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+   "url": "https://youtube.com/watch?v=1Lka-hNXP74",
+   "domain": "youtube.com",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
+   "points": 16,
+   "comments": 3,
+   "author": "juliethefoxcoon",
+   "publishedAt": "2026-12-15T09:34:54.291Z",
+   "desk": "systems",
+   "score": 30
+  },
+  {
+   "id": "4dc39c9a9544",
+   "title": "music monday",
+   "url": "https://dev.to/necoz/music-monday-3ifp",
+   "domain": "dev.to",
+   "blurb": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
+   "source": "DEV Community",
+   "points": 63,
+   "comments": 37,
+   "author": "Sᴛᴀʀ⭐",
+   "publishedAt": "2026-12-14T14:06:30.000Z",
+   "desk": "general",
+   "score": 29
+  },
+  {
+   "id": "4dafd64aa6fa",
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home",
+   "domain": "ethanmarcotte.com",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/ov9kqg/no_home",
+   "points": 129,
+   "comments": 32,
+   "author": "FedericoSchonborn",
+   "publishedAt": "2026-12-14T13:24:54.193Z",
+   "desk": "general",
+   "score": 29,
+   "carried": true
+  },
+  {
+   "id": "c7ffe4f9f486",
+   "title": "T+973 by p01",
+   "url": "http://p01.org/T%2B973",
+   "domain": "p01.org",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/dm2el7/t_973_by_p01",
+   "points": 6,
+   "comments": 1,
+   "author": "HugoDaniel",
+   "publishedAt": "2026-12-15T18:09:15.437Z",
+   "desk": "web",
+   "score": 28
+  }
+ ],
+ "repos": [
+  {
+   "name": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "language": "Rust",
+   "stars": 28093,
+   "forks": 2170,
+   "createdAt": "2026-12-02T18:09:07.000Z",
+   "gain": 828
+  },
+  {
+   "name": "erkamyaman/rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#…",
+   "language": "Rust",
+   "stars": 16902,
+   "forks": 1439,
+   "createdAt": "2026-11-16T12:10:36.000Z",
+   "gain": 66
+  },
+  {
+   "name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Open an app. You're in iOS.",
+   "language": "C++",
+   "stars": 13875,
+   "forks": 1524,
+   "createdAt": "2026-12-09T12:52:57.000Z",
+   "gain": 357
+  },
+  {
+   "name": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word…",
+   "language": "Python",
+   "stars": 12227,
+   "forks": 975,
+   "createdAt": "2026-11-17T09:07:41.000Z",
+   "gain": 200
+  },
+  {
+   "name": "skuza-oss/vodka",
+   "url": "https://github.com/skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "language": "HLSL",
+   "stars": 11263,
+   "forks": 1199,
+   "createdAt": "2026-12-06T21:12:44.000Z",
+   "gain": 669
+  },
+  {
+   "name": "rokartur/rscode",
+   "url": "https://github.com/rokartur/rscode",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "language": "Rust",
+   "stars": 10646,
+   "forks": 603,
+   "createdAt": "2026-11-25T10:08:13.000Z",
+   "gain": 727
+  },
+  {
+   "name": "4lwayz/portwatch-vi",
+   "url": "https://github.com/4lwayz/portwatch-vi",
+   "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "language": "JavaScript",
+   "stars": 9225,
+   "forks": 308,
+   "createdAt": "2026-11-21T23:16:41.000Z",
+   "gain": -3
+  },
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "language": "Python",
+   "stars": 9081,
+   "forks": 702,
+   "createdAt": "2026-11-26T17:53:07.000Z",
+   "gain": 848
+  },
+  {
+   "name": "nvdriver/nvdriver",
+   "url": "https://github.com/nvdriver/nvdriver",
+   "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+   "language": "Rust",
+   "stars": 8796,
+   "forks": 1102,
+   "createdAt": "2026-11-27T20:42:34.000Z",
+   "gain": 37
+  },
+  {
+   "name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150…",
+   "language": "Assembly",
+   "stars": 8517,
+   "forks": 1265,
+   "createdAt": "2026-11-25T07:28:51.000Z",
+   "gain": 106
+  },
+  {
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "stars": 7725,
+   "forks": 732,
+   "createdAt": "2026-12-06T05:12:35.000Z",
+   "gain": 129
+  },
+  {
+   "name": "EL4CTEO/fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and…",
+   "language": "Rust",
+   "stars": 7630,
+   "forks": 601,
+   "createdAt": "2026-11-21T14:40:27.000Z",
+   "gain": 23
+  },
+  {
+   "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed…",
+   "language": "C++",
+   "stars": 7538,
+   "forks": 621,
+   "createdAt": "2026-11-16T19:28:29.000Z",
+   "gain": 28
+  },
+  {
+   "name": "mxhm11cr/WSM",
+   "url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the…",
+   "language": "C++",
+   "stars": 7528,
+   "forks": 487,
+   "createdAt": "2026-12-02T08:36:55.000Z",
+   "gain": 31
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "language": "JavaScript",
+   "stars": 7310,
+   "forks": 534,
+   "createdAt": "2026-11-23T11:06:07.000Z",
+   "gain": 119
+  },
+  {
+   "name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix…",
+   "language": "TypeScript",
+   "stars": 6980,
+   "forks": 1041,
+   "createdAt": "2026-11-25T10:35:45.000Z",
+   "gain": 24
+  },
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline…",
+   "language": "Python",
+   "stars": 6970,
+   "forks": 715,
+   "createdAt": "2026-12-10T16:25:28.000Z",
+   "gain": 145
+  },
+  {
+   "name": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "language": "C",
+   "stars": 6870,
+   "forks": 565,
+   "createdAt": "2026-12-02T11:33:28.000Z",
+   "gain": 834
+  },
+  {
+   "name": "WhiteBr1ck/agy-powertools",
+   "url": "https://github.com/WhiteBr1ck/agy-powertools",
+   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+   "language": "JavaScript",
+   "stars": 6587,
+   "forks": 365,
+   "createdAt": "2026-11-16T21:35:31.000Z",
+   "gain": 41
+  },
+  {
+   "name": "AFK-surf/xnulinux",
+   "url": "https://github.com/AFK-surf/xnulinux",
+   "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+   "language": "C",
+   "stars": 6572,
+   "forks": 398,
+   "createdAt": "2026-11-20T10:18:31.000Z",
+   "gain": 15
+  },
+  {
+   "name": "INK-Q/agy-fast",
+   "url": "https://github.com/INK-Q/agy-fast",
+   "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without…",
+   "language": "TypeScript",
+   "stars": 5741,
+   "forks": 281,
+   "createdAt": "2026-11-19T04:58:46.000Z",
+   "gain": 44
+  },
+  {
+   "name": "RMvdesi/obsidian-prism",
+   "url": "https://github.com/RMvdesi/obsidian-prism",
+   "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+   "language": "JavaScript",
+   "stars": 5713,
+   "forks": 267,
+   "createdAt": "2026-11-17T02:50:21.000Z",
+   "gain": 35
+  },
+  {
+   "name": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "language": "Swift",
+   "stars": 5515,
+   "forks": 1636,
+   "createdAt": "2026-11-25T17:29:48.000Z",
+   "gain": 14
+  },
+  {
+   "name": "Lemxy/WinRust",
+   "url": "https://github.com/Lemxy/WinRust",
+   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+   "language": "Rust",
+   "stars": 5414,
+   "forks": 360,
+   "createdAt": "2026-11-17T14:27:06.000Z",
+   "gain": null
+  }
+ ],
+ "advisories": [
+  {
+   "id": "GHSA-v5f6-vr9p-5pr6",
+   "summary": "Convex Auth v1: Account takeover with phone sign-in",
+   "severity": "critical",
+   "packages": [
+    "@convex-dev/auth (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+   "publishedAt": "2026-12-14T16:22:22.000Z"
+  },
+  {
+   "id": "GHSA-8294-qrgq-r2pw",
+   "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "severity": "critical",
+   "packages": [
+    "@convex-dev/auth (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+   "publishedAt": "2026-12-14T16:20:54.000Z"
+  },
+  {
+   "id": "GHSA-hmvv-g278-4x95",
+   "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+   "severity": "critical",
+   "packages": [
+    "@convex-dev/auth (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+   "publishedAt": "2026-12-12T00:16:36.000Z"
+  },
+  {
+   "id": "GHSA-c59h-fq4p-r36r",
+   "cve": "CVE-2026-56810",
+   "summary": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+   "severity": "high",
+   "packages": [
+    "mint (erlang)"
+   ],
+   "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
+   "publishedAt": "2026-12-15T19:43:57.000Z"
+  },
+  {
+   "id": "GHSA-vp5h-xh25-44wf",
+   "summary": "MPP EVM payment proofs can be replayed across challenges",
+   "severity": "high",
+   "packages": [
+    "mpp (erlang)"
+   ],
+   "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
+   "publishedAt": "2026-12-15T16:57:31.000Z"
+  },
+  {
+   "id": "GHSA-3jf7-33vc-hgf4",
+   "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+   "severity": "high",
+   "packages": [
+    "network-ai (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+   "publishedAt": "2026-12-15T16:30:33.000Z"
+  },
+  {
+   "id": "GHSA-jj2p-32j7-whj2",
+   "cve": "CVE-2026-58226",
+   "summary": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+   "severity": "high",
+   "packages": [
+    "hpax (erlang)"
+   ],
+   "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
+   "publishedAt": "2026-12-15T16:22:06.000Z"
+  },
+  {
+   "id": "GHSA-2mw9-3rwf-qwcg",
+   "cve": "CVE-2026-150442",
+   "summary": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "severity": "high",
+   "packages": [
+    "tedious (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+   "publishedAt": "2026-12-14T22:07:23.000Z"
+  }
+ ],
+ "classifieds": [
+  {
+   "title": "Senior Product Designer, AI",
+   "company": "Okta",
+   "location": "Bengaluru",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:okta",
+   "postedAt": "2026-12-15T14:23:34.000Z",
+   "id": "f6a7d54b130c",
+   "firstSeen": "2026-12-15T20:18:50.090Z"
+  },
+  {
+   "title": "Lead Software Development Engineer",
+   "company": "Razorpay",
+   "location": "Bengaluru",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:razorpaysoftwareprivatelimited",
+   "postedAt": "2026-12-15T13:37:39.000Z",
+   "id": "d7cf8f8d5174",
+   "firstSeen": "2026-12-15T20:18:50.090Z"
+  },
+  {
+   "title": "Staff SDET",
+   "company": "Yugabyte",
+   "location": "India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4733962006",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:yugabyte",
+   "postedAt": "2026-12-15T12:41:10.000Z",
+   "id": "b5bac8335e78",
+   "firstSeen": "2026-12-15T20:18:50.090Z"
+  },
+  {
+   "title": "Staff Integration Engineer (Security Platform and Data Pipelines)",
+   "company": "Zscaler",
+   "location": "Bangalore, IND",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267233007",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:zscaler",
+   "postedAt": "2026-12-15T12:04:25.000Z",
+   "id": "415ed1770d8f",
+   "firstSeen": "2026-12-15T20:18:50.090Z"
+  },
+  {
+   "title": "Senior Architect",
+   "company": "HighRadius",
+   "location": "Hyderabad, Telangana, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8196365003",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:highradius",
+   "postedAt": "2026-12-15T07:26:32.000Z",
+   "id": "5d31988d5696",
+   "firstSeen": "2026-12-15T10:47:44.666Z"
+  },
+  {
+   "title": "Sr. Solutions Engineer - North India",
+   "company": "Wiz",
+   "location": "Delhi, India",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.wiz.io/careers/job/4736123006/:title?gh_jid=4736123006",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:wizinc",
+   "postedAt": "2026-12-15T03:24:09.000Z",
+   "id": "bab9caf7aea0",
+   "firstSeen": "2026-12-15T10:47:44.666Z"
+  },
+  {
+   "title": "Technical Support Engineer 2",
+   "company": "Twilio",
+   "location": "Remote - India",
+   "mode": "remote",
+   "level": "mid",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:twilio",
+   "postedAt": "2026-12-14T14:39:19.000Z",
+   "id": "3ee5b4fbb901",
+   "firstSeen": "2026-12-14T15:38:46.588Z"
+  },
+  {
+   "title": "Senior Software Engineer, Frontend (React)",
+   "company": "Plane",
+   "location": "Hyderabad, India, India",
+   "mode": "on-site",
+   "level": "senior",
+   "region": "india",
+   "tags": [
+    "Engineering"
+   ],
+   "blurb": "ABOUT PLANE Plane's mission is to build the infrastructure the world's work runs on. Every organization runs on three things: the projects it's…",
+   "url": "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+   "via": "Ashby",
+   "direct": true,
+   "board": "ashby:plane",
+   "postedAt": "2026-12-14T12:50:49.877Z",
+   "id": "57eeb69f77ee",
+   "firstSeen": "2026-12-14T15:38:46.588Z"
+  },
+  {
+   "title": "Manager/Senior Manager, Forward Deployed Engineering",
+   "company": "Databricks",
+   "location": "Remote - India",
+   "mode": "remote",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:databricks",
+   "postedAt": "2026-12-14T11:01:16.000Z",
+   "id": "e812e5537f17",
+   "firstSeen": "2026-12-14T15:38:46.588Z"
+  },
+  {
+   "title": "Senior Solutions Architect",
+   "company": "MongoDB",
+   "location": "Bengaluru",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:mongodb",
+   "postedAt": "2026-12-14T10:05:51.000Z",
+   "id": "4bc1d8d837cd",
+   "firstSeen": "2026-12-14T15:38:46.588Z"
+  },
+  {
+   "title": "Applied AI Architect, Cybersecurity",
+   "company": "Anthropic",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:anthropic",
+   "postedAt": "2026-12-11T14:26:03.000Z",
+   "id": "cd81bc3966eb",
+   "firstSeen": "2026-12-11T16:22:47.286Z"
+  },
+  {
+   "title": "Cloud Native Architect, India",
+   "company": "Pure Storage",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8439952",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:purestorage",
+   "postedAt": "2026-12-11T13:56:53.000Z",
+   "id": "a8cbe22a4757",
+   "firstSeen": "2026-12-11T16:22:47.286Z"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "TechGrove by Banyan Software",
+   "location": "Bengaluru, India",
+   "mode": "unspecified",
+   "level": "mid",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/techgrovebybanyansoftware/jobs/5321629007",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:techgrovebybanyansoftware",
+   "postedAt": "2026-12-11T07:13:18.000Z",
+   "id": "115a36dbd8c9",
+   "firstSeen": "2026-12-15T10:47:44.666Z"
+  },
+  {
+   "title": "Product Manager II - Voice AI",
+   "company": "Meesho",
+   "location": "Bangalore, Karnataka",
+   "mode": "on-site",
+   "level": "senior",
+   "region": "india",
+   "tags": [
+    "Product"
+   ],
+   "blurb": "About the Team Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve…",
+   "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+   "via": "Lever",
+   "direct": true,
+   "board": "lever:meesho",
+   "postedAt": "2026-12-10T07:12:10.597Z",
+   "id": "fba5826cd75b",
+   "firstSeen": "2026-12-10T15:22:14.633Z"
+  },
+  {
+   "title": "Senior Staff Software Engineer (Distributed Filesystem)",
+   "company": "Druva",
+   "location": "Pune",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.druva.com/why-druva/explore/careers/jobs/7775798002/?gh_jid=7775798002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:druva",
+   "postedAt": "2026-12-10T05:41:14.000Z",
+   "id": "6920e2e4f17d",
+   "firstSeen": "2026-12-10T15:22:14.633Z"
+  },
+  {
+   "title": "Quality Assurance Engineer",
+   "company": "GitLab",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "mid",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:gitlab",
+   "postedAt": "2026-12-09T10:42:50.000Z",
+   "id": "6e8fd7a0d02f",
+   "firstSeen": "2026-12-09T12:44:42.492Z"
+  }
+ ],
+ "employers": [
+  {
+   "company": "Zscaler",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Staff Integration Engineer (Security Platform and Data Pipelines)",
+    "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)",
+    "Staff Software Development Engineer"
+   ]
+  },
+  {
+   "company": "Okta",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Senior Product Designer, AI",
+    "Staff Software Engineer, Backend",
+    "Staff Software Engineer, Windows"
+   ]
+  },
+  {
+   "company": "MongoDB",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Senior Solutions Architect",
+    "Solutions Architect",
+    "Application engineer"
+   ]
+  },
+  {
+   "company": "Databricks",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Manager/Senior Manager, Forward Deployed Engineering",
+    "AI Engineer, AI FDE",
+    "Evergreen - AI Engineer, AI FDE"
+   ]
+  },
+  {
+   "company": "Pure Storage",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Cloud Native Architect, India",
+    "Senior Engineering Manager, FlashArray Foundation",
+    "Member of Technical Staff - Site Reliability Engineering"
+   ]
+  },
+  {
+   "company": "Rubrik",
+   "roles": 21,
+   "india": 20,
+   "titles": [
+    "Senior Software Engineer - Systems Engineering",
+    "Software Engineer - Enterprise Apps",
+    "Software Engineer (UI) - Winter Intern"
+   ]
+  },
+  {
+   "company": "Sarvam AI",
+   "roles": 20,
+   "india": 20,
+   "titles": [
+    "Software Development Engineer 2",
+    "Deployment Engineer",
+    "Software Development Engineer 2, IT Security"
+   ]
+  },
+  {
+   "company": "Celonis",
+   "roles": 25,
+   "india": 19,
+   "titles": [
+    "Senior Data Scientist",
+    "Analytics Engineer",
+    "Staff Software Engineer"
+   ]
+  }
+ ],
+ "jobsDirect": 823,
+ "jobsTotal": 900,
+ "jobsNew": 96,
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "ok": true,
+   "count": 8,
+   "ms": 263
+  },
+  {
+   "name": "Ashby employer boards (24 of 25)",
+   "ok": true,
+   "count": 180,
+   "ms": 1848,
+   "error": "No answer from Cursor"
+  },
+  {
+   "name": "Cloudflare Blog",
+   "ok": true,
+   "count": 8,
+   "ms": 210
+  },
+  {
+   "name": "DEV Community",
+   "ok": true,
+   "count": 20,
+   "ms": 207
+  },
+  {
+   "name": "GitHub advisories",
+   "ok": true,
+   "count": 8,
+   "ms": 877
+  },
+  {
+   "name": "GitHub repositories",
+   "ok": true,
+   "count": 24,
+   "ms": 1547
+  },
+  {
+   "name": "Greenhouse employer boards (54 of 55)",
+   "ok": true,
+   "count": 597,
+   "ms": 1058,
+   "error": "No answer from xAI"
+  },
+  {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 30,
+   "ms": 374
+  },
+  {
+   "name": "InfoQ",
+   "ok": true,
+   "count": 8,
+   "ms": 544
+  },
+  {
+   "name": "Lever employer boards (12 of 12)",
+   "ok": true,
+   "count": 103,
+   "ms": 2204
+  },
+  {
+   "name": "Lobsters",
+   "ok": true,
+   "count": 25,
+   "ms": 207
+  },
+  {
+   "name": "Remote OK",
+   "ok": true,
+   "count": 26,
+   "ms": 1228
+  },
+  {
+   "name": "Remotive",
+   "ok": true,
+   "count": 11,
+   "ms": 782
+  },
+  {
+   "name": "SimplifyJobs New-Grad-Positions",
+   "ok": true,
+   "count": 70,
+   "ms": 1215
+  },
+  {
+   "name": "SimplifyJobs Summer2027-Internships",
+   "ok": true,
+   "count": 70,
+   "ms": 1292
+  },
+  {
+   "name": "The GitHub Blog",
+   "ok": true,
+   "count": 8,
+   "ms": 821
+  }
+ ],
+ "briefing": [
+  "Good morning. Today on Hacker News, a researcher has released an iOS zero-day following no response from Apple. In legal developments, a Spanish court has ordered Proton to comply with LaLiga's request to block sites, admitting the lists may contain errors while Proton appeals. Meanwhile, openpilot version 1.0 has arrived ten years after the launch of the openpilot alpha, bringing steering, gas, and brakes from a single end-to-end driving model.",
+  "Among trending GitHub repositories, wrong-nebula slash sculta gained 828 stars, and rokartur slash rscode added 727 stars. Security advisories include critical warnings for Convex Auth version 1 regarding account takeover and password brute force issues.",
+  "On the jobs front, there are 900 open positions with 96 new listings available for developers today."
+ ],
+ "briefingBy": "gemini-3.5-flash-lite"
+}
