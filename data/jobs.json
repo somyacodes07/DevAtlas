@@ -1,5 +1,130 @@
 [
  {
+  "title": "Software Engineer, ProServ Operations",
+  "company": "Stripe",
+  "location": "Dublin",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "europe",
+  "tags": [],
+  "blurb": "",
+  "url": "https://stripe.com/jobs/search?gh_jid=8468513",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:stripe",
+  "postedAt": "2026-12-16T11:53:19.000Z",
+  "id": "bc266e58d7fc",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Security Researcher",
+  "company": "Cohere",
+  "location": "Prague, Czech Republic",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "europe",
+  "tags": [
+   "Sovereign AI "
+  ],
+  "blurb": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are…",
+  "url": "https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:cohere",
+  "postedAt": "2026-12-16T11:13:25.058Z",
+  "id": "e5241107007a",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Entry Level Web Developer (WordPress) - WordPress",
+  "company": "ProfileTree",
+  "location": "Belfast, UK",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "europe",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://profiletree.bamboohr.com/careers/92/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-16T11:12:41.000Z",
+  "id": "b2e16d0872a3",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "mode": "remote",
+  "level": "mid",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:twilio",
+  "postedAt": "2026-12-16T10:43:24.000Z",
+  "id": "e541034b5de9",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Manager, Forward Deployed Engineering - UAE",
+  "company": "OpenAI",
+  "location": "Abu Dhabi, UAE",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "Forward Deployed Engineering"
+  ],
+  "blurb": "About the Team OpenAI’s Forward Deployed Engineering (FDE) team partners with our customers to turn research breakthroughs into production systems…",
+  "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:openai",
+  "postedAt": "2026-12-16T10:40:54.050Z",
+  "id": "e1ce33eb651c",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Observability Architect | France | Remote",
+  "company": "Grafana Labs",
+  "location": "France (Remote)",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295332004",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:grafanalabs",
+  "postedAt": "2026-12-16T09:38:32.000Z",
+  "id": "43a0390fb159",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Vulnerability Research Engineer",
+  "company": "Wiz",
+  "location": "Tel Aviv",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "europe",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:wizinc",
+  "postedAt": "2026-12-16T08:25:52.000Z",
+  "id": "4333aecbcd13",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
   "title": "Staff Software Engineer - Infra & Database",
   "company": "Okta",
   "location": "Bengaluru",
@@ -17,7 +142,7 @@
   "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
-  "title": "Systems Engineer, Service Provider - Tokyo (Onsite work)",
+  "title": "Systems Engineer, Service Provider, Japan",
   "company": "Pure Storage",
   "location": "Tokyo, Japan",
   "mode": "unspecified",
@@ -473,6 +598,25 @@
   "postedAt": "2026-12-16T00:00:00.000Z",
   "id": "2a94640d5f5b",
   "firstSeen": "2026-12-16T06:32:23.848Z"
+ },
+ {
+  "title": "Research Engineer Intern",
+  "company": "HUD",
+  "location": "SF; Singapore",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "asia-pacific",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-16T00:00:00.000Z",
+  "id": "adfb88af1171",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
  },
  {
   "title": "Machine Learning Resident",
@@ -1356,25 +1500,6 @@
   "board": "simplify:Summer2027-Internships",
   "postedAt": "2026-12-15T20:03:50.000Z",
   "id": "caaa592055b3",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
-  "title": "Digital Systems Engineer",
-  "company": "Stuller",
-  "location": "Lafayette, LA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-15T20:03:16.000Z",
-  "id": "c35ec3911334",
   "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
@@ -2517,6 +2642,44 @@
   "firstSeen": "2026-12-15T20:18:50.090Z"
  },
  {
+  "title": "Senior Applied Research Scientist – Computational Geometry and Meshing",
+  "company": "NVIDIA",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-15T09:00:22.000Z",
+  "id": "ea7999f13c87",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
+  "title": "Senior Reliability Engineer, DGX Cloud",
+  "company": "NVIDIA",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-15T08:40:21.000Z",
+  "id": "401138aff6a7",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
   "title": "Solutions Architect, UK",
   "company": "Cohere",
   "location": "United Kingdom, United Kingdom",
@@ -2536,42 +2699,23 @@
   "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
-  "title": "Partner Solutions Architect, UAE",
-  "company": "Cohere",
-  "location": "Dubai, United Arab Emirates",
+  "title": "Senior Forward Deployed Engineer, Post-Training",
+  "company": "NVIDIA",
+  "location": "UK Only",
   "mode": "remote",
-  "level": "staff",
+  "level": "senior",
   "region": "remote",
   "tags": [
-   "Solutions Architecture"
-  ],
-  "blurb": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are…",
-  "url": "https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cohere",
-  "postedAt": "2026-12-15T08:32:09.810Z",
-  "id": "8a8074bcf014",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
- },
- {
-  "title": "Junior Developer",
-  "company": "Triple Point",
-  "location": "London, UK",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "europe",
-  "tags": [
-   "Software"
+   "programming"
   ],
   "blurb": "",
-  "url": "https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5073624101",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-15T08:22:20.000Z",
-  "id": "2ac69fa3dc49",
-  "firstSeen": "2026-12-15T20:18:50.090Z"
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-15T08:20:21.000Z",
+  "id": "2775a224de81",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
  },
  {
   "title": "Senior Machine Learning Platform Engineer",
@@ -2673,25 +2817,6 @@
   "board": "greenhouse:zscaler",
   "postedAt": "2026-12-15T07:13:34.000Z",
   "id": "ff1b0e3fa02d",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
- },
- {
-  "title": "Manager, Applied AI Architects",
-  "company": "OpenAI",
-  "location": "Seoul, South Korea, South Korea",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [
-   "Technical Success"
-  ],
-  "blurb": "About the Team The Applied AI Architect team partners with organisations to turn OpenAI’s most capable models into meaningful, real-world impact. We…",
-  "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:openai",
-  "postedAt": "2026-12-15T07:10:37.730Z",
-  "id": "f7ce6a5e5e30",
   "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
@@ -4591,23 +4716,27 @@
   "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
-  "title": "Technology Intern - iOS Mobile Engineering",
-  "company": "Foot Locker",
-  "location": "NYC",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
+  "title": "Tech Lead Full-Stack Rails Engineer",
+  "company": "Mitre Media",
+  "location": "USA, Canada, USA timezones",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$170k - $200k",
   "tags": [
-   "Software"
+   "api",
+   "CSS",
+   "docker",
+   "elasticsearch"
   ],
-  "blurb": "",
-  "url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-14T20:40:00.000Z",
-  "id": "e7edb309d33d",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
+  "blurb": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com…",
+  "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+  "via": "Remotive",
+  "direct": false,
+  "board": "remotive",
+  "postedAt": "2026-12-14T20:34:41.000Z",
+  "id": "c94b774e64a3",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
  },
  {
   "title": "Software Engineer, Tech Lead Manager, Card Platform",
@@ -5241,11 +5370,11 @@
   "firstSeen": "2026-12-14T15:38:46.588Z"
  },
  {
-  "title": "Senior Product Manager - AI Agents",
+  "title": "Senior Staff Product Manager - AI Agents",
   "company": "Sonar",
   "location": "Geneva",
   "mode": "on-site",
-  "level": "senior",
+  "level": "staff",
   "region": "europe",
   "tags": [
    "Product Management"
@@ -5720,6 +5849,25 @@
   "postedAt": "2026-12-14T00:00:00.000Z",
   "id": "aa1669208a55",
   "firstSeen": "2026-12-15T10:47:44.666Z"
+ },
+ {
+  "title": "Software Engineer 1 - Session Replay - Infrastructure",
+  "company": "Amplitude",
+  "location": "Vancouver, BC, Canada",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-14T00:00:00.000Z",
+  "id": "ea380d7bf1d3",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
  },
  {
   "title": "Member of Technical Staff (Application Security Engineer)",
@@ -6225,23 +6373,6 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
-  "title": "Staff Software Engineer, Core Infrastructure",
-  "company": "Stripe",
-  "location": "Seattle, San Francisco, New York",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://stripe.com/jobs/search?gh_jid=8477185",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:stripe",
-  "postedAt": "2026-12-11T18:02:22.000Z",
-  "id": "bbe683df65f7",
-  "firstSeen": "2026-12-12T06:32:15.184Z"
- },
- {
   "title": "Engineering Manager (Agent Engine)",
   "company": "Perplexity",
   "location": "San Francisco, United States",
@@ -6561,23 +6692,6 @@
   "postedAt": "2026-12-11T08:38:52.000Z",
   "id": "c5bfa73919bb",
   "firstSeen": "2026-12-12T06:32:15.184Z"
- },
- {
-  "title": "AI Engineer",
-  "company": "TechGrove by Banyan Software",
-  "location": "Bengaluru, India",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/techgrovebybanyansoftware/jobs/5321629007",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:techgrovebybanyansoftware",
-  "postedAt": "2026-12-11T07:13:18.000Z",
-  "id": "115a36dbd8c9",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
   "title": "AI Engineer, AI FDE",
@@ -7824,40 +7938,6 @@
   "postedAt": "2026-12-09T11:23:23.000Z",
   "id": "9addc2d0062f",
   "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
-  "title": "AI Staff Application Security Engineer | Ireland | Remote",
-  "company": "Grafana Labs",
-  "location": "Republic of Ireland (Remote)",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:grafanalabs",
-  "postedAt": "2026-12-09T11:17:18.000Z",
-  "id": "2d2a8a06070a",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
-  "title": "Senior Solutions Engineer EMEA, GraphAware",
-  "company": "Neo4j",
-  "location": "Prague, Czechia",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "europe",
-  "tags": [],
-  "blurb": "",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4734655006?gh_jid=4734655006",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:neo4j",
-  "postedAt": "2026-12-09T10:47:30.000Z",
-  "id": "3cfd223b7900",
-  "firstSeen": "2026-12-15T20:18:50.090Z"
  },
  {
   "title": "Quality Assurance Engineer",
@@ -9680,25 +9760,6 @@
   "firstSeen": "2026-12-06T21:16:09.222Z"
  },
  {
-  "title": "Manager, Solution Engineering (Acquisition)",
-  "company": "Snowflake",
-  "location": "Europe",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-05T08:20:03.000Z",
-  "id": "6a26164e3c9d",
-  "firstSeen": "2026-12-06T08:50:30.117Z"
- },
- {
   "title": "Senior Software Engineer - Systems Engineering",
   "company": "Rubrik",
   "location": "Bengaluru, India",
@@ -11353,23 +11414,6 @@
   "firstSeen": "2026-11-13T20:31:05.952Z"
  },
  {
-  "title": "Director, Engineering",
-  "company": "ZoomInfo",
-  "location": "Bengaluru, Karnataka, India",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.zoominfo.com/careers?gh_jid=8935562002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:zoominfo",
-  "postedAt": "2026-11-13T07:45:06.000Z",
-  "id": "5d22ad67f547",
-  "firstSeen": "2026-11-24T10:54:45.739Z"
- },
- {
   "title": "Solutions Architect",
   "company": "Celonis",
   "location": "Bangalore, India",
@@ -11805,6 +11849,23 @@
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
+  "title": "Member Of Technical Staff, Datapath Engineering (C,C++)",
+  "company": "Pure Storage",
+  "location": "Bangalore, India",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8345505",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:purestorage",
+  "postedAt": "2026-11-02T14:55:44.000Z",
+  "id": "4cf3cae2bfbc",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
+ },
+ {
   "title": "Technical Support Engineer - 3",
   "company": "Observe.AI",
   "location": "Bengaluru",
@@ -12175,6 +12236,23 @@
   "postedAt": "2026-10-26T16:50:32.000Z",
   "id": "8d9c3e477de4",
   "firstSeen": "2026-11-13T20:31:05.952Z"
+ },
+ {
+  "title": "Staff Software Engineer",
+  "company": "Toast",
+  "location": "Bengaluru , Karnataka , India",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8311988",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:toast",
+  "postedAt": "2026-10-26T12:07:27.000Z",
+  "id": "c45e3bd516c7",
+  "firstSeen": "2026-12-16T12:21:00.572Z"
  },
  {
   "title": "AI Native Builder/Architect",
@@ -12639,23 +12717,6 @@
   "postedAt": "2026-10-13T06:55:12.000Z",
   "id": "7b4513971641",
   "firstSeen": "2026-11-10T09:59:31.843Z"
- },
- {
-  "title": "Senior Security Operations Engineer",
-  "company": "Pure Storage",
-  "location": "Bangalore, India",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/purestorage/jobs/8179437",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:purestorage",
-  "postedAt": "2026-10-13T04:49:54.000Z",
-  "id": "669f213f75c4",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
   "title": "Lead Product Manager(SaaS + AI)",
@@ -13313,23 +13374,6 @@
   "postedAt": "2026-09-18T15:15:19.703Z",
   "id": "e5ecb1b57928",
   "firstSeen": "2026-11-17T21:45:21.931Z"
- },
- {
-  "title": "Principal Applications Security Architect",
-  "company": "ZoomInfo",
-  "location": "Bengaluru, Karnataka, India",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.zoominfo.com/careers?gh_jid=8813850002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:zoominfo",
-  "postedAt": "2026-09-18T09:09:56.000Z",
-  "id": "7dc824d05b84",
-  "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
   "title": "AI Platform Engineer",
@@ -14926,23 +14970,6 @@
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
-  "title": "Senior Data Analyst- Scaled Moderation",
-  "company": "Roblox",
-  "location": "Gurugram, Haryana, India",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.roblox.com/jobs/7856888?gh_jid=7856888",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:roblox",
-  "postedAt": "2026-04-27T17:40:57.000Z",
-  "id": "39f3e933b664",
-  "firstSeen": "2026-11-10T09:59:31.843Z"
- },
- {
   "title": "Software Engineer, Frontend (React)",
   "company": "Plane",
   "location": "India",
@@ -15172,23 +15199,6 @@
   "postedAt": "2026-03-18T06:54:14.000Z",
   "id": "26f6cdca21a6",
   "firstSeen": "2026-12-01T03:49:46.548Z"
- },
- {
-  "title": "Cloud Operations Engineer",
-  "company": "Neo4j",
-  "location": "Remote: India",
-  "mode": "remote",
-  "level": "mid",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://boards.greenhouse.io/neo4j/jobs/4662175006?gh_jid=4662175006",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:neo4j",
-  "postedAt": "2026-03-11T10:22:54.000Z",
-  "id": "defb7ad77d7e",
-  "firstSeen": "2026-11-13T20:31:05.952Z"
  },
  {
   "title": "Technical Support Engineer (Inference) - India Weekends",
