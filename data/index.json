@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-15-pm",
+  "date": "2026-12-15",
+  "slot": "evening",
+  "number": 61,
+  "headline": "We call upon Congress to protect open source and open-weight A.I.",
+  "stories": 29,
+  "generatedAt": "2026-12-16T06:32:23.848Z"
+ },
+ {
   "id": "2026-12-15-am",
   "date": "2026-12-15",
   "slot": "morning",
@@ -511,14 +520,5 @@
   "headline": "Qwen4-Max",
   "stories": 29,
   "generatedAt": "2026-11-16T08:03:42.726Z"
- },
- {
-  "id": "2026-11-15-am",
-  "date": "2026-11-15",
-  "slot": "morning",
-  "number": 3,
-  "headline": "SpaceX catches the Starship to end Flight 15",
-  "stories": 29,
-  "generatedAt": "2026-11-15T07:55:52.970Z"
  }
 ]
