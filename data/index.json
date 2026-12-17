@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-17-am",
+  "date": "2026-12-17",
+  "slot": "morning",
+  "number": 64,
+  "headline": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "stories": 29,
+  "generatedAt": "2026-12-17T07:15:34.216Z"
+ },
+ {
   "id": "2026-12-16-pm",
   "date": "2026-12-16",
   "slot": "evening",
@@ -520,23 +529,5 @@
   "headline": "Windows 11 is collecting data on which coding agents and developer tools you use",
   "stories": 29,
   "generatedAt": "2026-11-17T09:12:19.568Z"
- },
- {
-  "id": "2026-11-16-pm",
-  "date": "2026-11-16",
-  "slot": "evening",
-  "number": 5,
-  "headline": "Technical issue at JPMorgan Chase triggers online banking delays for US banks",
-  "stories": 29,
-  "generatedAt": "2026-11-16T22:52:55.176Z"
- },
- {
-  "id": "2026-11-16-am",
-  "date": "2026-11-16",
-  "slot": "morning",
-  "number": 4,
-  "headline": "Qwen4-Max",
-  "stories": 29,
-  "generatedAt": "2026-11-16T08:03:42.726Z"
  }
 ]
