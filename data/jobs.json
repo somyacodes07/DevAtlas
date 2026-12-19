@@ -1,5 +1,43 @@
 [
  {
+  "title": "Physical Systems & AI Intern - Austin",
+  "company": "Exowatt",
+  "location": "Austin, TX; Miami, FL",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-19T15:20:31.000Z",
+  "id": "3ba14f221287",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
+ },
+ {
+  "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+  "company": "Tesla",
+  "location": "Palo Alto, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://www.tesla.com/careers/search/job/293527",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-19T10:13:22.000Z",
+  "id": "98a9bd9834bc",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
+ },
+ {
   "title": "Research Operations, Security Labs",
   "company": "Anthropic",
   "location": "San Francisco, CA",
@@ -104,6 +142,25 @@
   "postedAt": "2026-12-19T01:04:06.000Z",
   "id": "317403b89e3e",
   "firstSeen": "2026-12-19T06:10:12.388Z"
+ },
+ {
+  "title": "AI Engineer Associate",
+  "company": "General Dynamics Information Technology",
+  "location": "Falls Church, VA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-19T00:00:00.000Z",
+  "id": "9696b4d33c77",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Software Development Engineer 1 - Multiple Teams",
@@ -2292,6 +2349,25 @@
   "firstSeen": "2026-12-18T18:05:52.612Z"
  },
  {
+  "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+  "company": "CrowdStrike",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-18T14:00:12.000Z",
+  "id": "06060f5731b0",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
+ },
+ {
   "title": "Senior Manager, Application Security",
   "company": "Toast",
   "location": "Remote, US",
@@ -2307,6 +2383,25 @@
   "postedAt": "2026-12-18T13:57:02.000Z",
   "id": "172b949564ca",
   "firstSeen": "2026-12-18T18:05:52.612Z"
+ },
+ {
+  "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+  "company": "Motorola Solutions",
+  "location": "Latin America",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-18T13:40:09.000Z",
+  "id": "6239f82bed8a",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Applied AI & Analytics New Grad",
@@ -2343,6 +2438,44 @@
   "postedAt": "2026-12-18T13:07:35.000Z",
   "id": "b08a363fa983",
   "firstSeen": "2026-12-18T18:05:52.612Z"
+ },
+ {
+  "title": "Developer Relations Manager - WDK",
+  "company": "Tether Operations Limited",
+  "location": "UK Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-18T12:40:07.000Z",
+  "id": "a3aed961d9d1",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
+ },
+ {
+  "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+  "company": "CDW",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-18T12:20:07.000Z",
+  "id": "7ae84c308255",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
@@ -2675,6 +2808,25 @@
   "postedAt": "2026-12-18T08:54:56.780Z",
   "id": "cd1d7839a9be",
   "firstSeen": "2026-12-18T18:05:52.612Z"
+ },
+ {
+  "title": "Director of AI Operations",
+  "company": "AppGate Cybersecurity, Inc.",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-18T07:40:06.000Z",
+  "id": "063fe90580a1",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Solutions Architect",
@@ -3725,25 +3877,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Software Engineer Intern",
-  "company": "Proofpoint",
-  "location": "Sunnyvale, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "d0b10a047ad1",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
   "title": "Head of Machine Learning - Perception and Detections",
   "company": "Samsara",
   "location": "Remote - SF Bay Area",
@@ -3758,25 +3891,6 @@
   "board": "greenhouse:samsara",
   "postedAt": "2026-12-17T23:44:38.000Z",
   "id": "b87e417a93bd",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
- },
- {
-  "title": "Data Platform Engineer Intern",
-  "company": "Dominion Energy",
-  "location": "Richmond, VA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-17T23:42:42.000Z",
-  "id": "194ceaf81844",
   "firstSeen": "2026-12-18T06:32:24.975Z"
  },
  {
@@ -3798,6 +3912,25 @@
   "postedAt": "2026-12-17T23:25:44.675Z",
   "id": "8e003e740eec",
   "firstSeen": "2026-12-18T06:32:24.975Z"
+ },
+ {
+  "title": "AI Language Evaluators - French",
+  "company": "RWS",
+  "location": "Saint-Jean-sur-Richelieu, QC, Canada; Drummondville, QC, Canada",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://jobs.lever.co/rws/a204dc3e-b7e6-4c44-958e-a372a4f9d78e/apply",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-17T23:23:03.000Z",
+  "id": "16283ffeacb2",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Software Engineer 1",
@@ -5564,44 +5697,6 @@
   "postedAt": "2026-12-17T00:00:00.000Z",
   "id": "46bf549ae647",
   "firstSeen": "2026-12-17T18:25:03.942Z"
- },
- {
-  "title": "Data Engineer",
-  "company": "Triumph Labs",
-  "location": "SF",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "other",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-17T00:00:00.000Z",
-  "id": "1e241127ba88",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
- },
- {
-  "title": "Junior AI Engineers",
-  "company": "Lloyd's",
-  "location": "London, UK",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "europe",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://lloyds.wd3.myworkdayjobs.com/Lloyds-of-London/job/Lloyds-UK-London/Junior-AI-Engineer-2_R5367",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-17T00:00:00.000Z",
-  "id": "1ee320042961",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
  },
  {
   "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
@@ -9740,83 +9835,6 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
-  "title": "DevOps Engineer - Voice",
-  "company": "Intermedia",
-  "location": "UK Only",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-08T08:20:09.000Z",
-  "id": "bd8a9a92cf3b",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
-  "title": "Team Lead, DevOps Engineer (Unite Services)",
-  "company": "Intermedia",
-  "location": "Europe",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-08T08:00:10.000Z",
-  "id": "d9bb8cd88f2b",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
-  "title": "DevOps Engineer (Deployment)",
-  "company": "Intermedia",
-  "location": "Europe",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-08T07:40:09.000Z",
-  "id": "8273c70cfd9f",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
-  "title": "Senior FIPS Security Evaluator",
-  "company": "SGS",
-  "location": "US Only",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "salary": "$110,000 to $150,000",
-  "tags": [
-   "devops"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-08T07:00:09.000Z",
-  "id": "16c578f26b20",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
- },
- {
   "title": "Technical Services Engineer",
   "company": "MongoDB",
   "location": "Gurugram",
@@ -9851,26 +9869,6 @@
   "firstSeen": "2026-12-08T11:51:18.073Z"
  },
  {
-  "title": "Applied AI Engineer",
-  "company": "Baseten",
-  "location": "London, United Kingdom",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "salary": "£155,250 – £222,250 • Offers Equity",
-  "tags": [
-   "Forward Deployed Engineering"
-  ],
-  "blurb": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale…",
-  "url": "https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:baseten",
-  "postedAt": "2026-12-08T06:04:23.176Z",
-  "id": "71d92f15f5ee",
-  "firstSeen": "2026-12-05T08:59:59.626Z"
- },
- {
   "title": "Software Development Engineer 2",
   "company": "Sarvam AI",
   "location": "Delhi, India",
@@ -9888,25 +9886,6 @@
   "postedAt": "2026-12-08T05:09:14.709Z",
   "id": "22da20b71194",
   "firstSeen": "2026-12-08T11:51:18.073Z"
- },
- {
-  "title": "Engineering Manager – Backend",
-  "company": "Jitterbit",
-  "location": "US Only",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [
-   "programming"
-  ],
-  "blurb": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
-  "via": "Remote OK",
-  "direct": false,
-  "board": "remoteok",
-  "postedAt": "2026-12-08T05:00:16.000Z",
-  "id": "af6d131387a0",
-  "firstSeen": "2026-12-09T12:44:42.492Z"
  },
  {
   "title": "Senior Engineering Manager, Atlas Agent Engine",
@@ -11028,6 +11007,23 @@
   "firstSeen": "2026-11-21T20:05:06.749Z"
  },
  {
+  "title": "Senior software engineer",
+  "company": "Okta",
+  "location": "Bengaluru, India",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:okta",
+  "postedAt": "2026-11-20T10:44:25.000Z",
+  "id": "7c5520263dc6",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
+ },
+ {
   "title": "Member of Technical staff, Backend (Product Security)",
   "company": "Pure Storage",
   "location": "Bangalore, India",
@@ -11060,23 +11056,6 @@
   "postedAt": "2026-11-20T06:37:04.000Z",
   "id": "686a6cdd3139",
   "firstSeen": "2026-11-20T08:30:16.723Z"
- },
- {
-  "title": "Senior Software Engineer - Advanced Threat Protection",
-  "company": "Okta",
-  "location": "Bengaluru",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:okta",
-  "postedAt": "2026-11-20T04:47:27.000Z",
-  "id": "df39e232e0ac",
-  "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
   "title": "Member of Technical Staff - Senior DevOps Engineer",
@@ -15074,6 +15053,23 @@
   "postedAt": "2026-04-09T09:04:14.000Z",
   "id": "22aa4ed01a30",
   "firstSeen": "2026-11-10T09:59:31.843Z"
+ },
+ {
+  "title": "Engineering Manager, SSCS: Supply Chain",
+  "company": "GitLab",
+  "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland…",
+  "mode": "remote",
+  "level": "senior",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:gitlab",
+  "postedAt": "2026-03-27T20:29:49.000Z",
+  "id": "203633a4576e",
+  "firstSeen": "2026-12-19T17:36:18.914Z"
  },
  {
   "title": "Staff Software Engineer",
