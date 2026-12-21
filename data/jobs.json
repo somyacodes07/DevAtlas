@@ -1,5 +1,79 @@
 [
  {
+  "title": "Manager, Engineering",
+  "company": "Okta",
+  "location": "Bengaluru",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:okta",
+  "postedAt": "2026-12-21T05:18:22.000Z",
+  "id": "d60c4dba94f2",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+  "company": "AbbVie",
+  "location": "North Chicago, IL",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-20T21:33:57.000Z",
+  "id": "07bcccab7855",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Applied Research Engineer New Grad",
+  "company": "Actively AI",
+  "location": "NYC",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "other",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-20T20:13:23.000Z",
+  "id": "3fe4708306ae",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Data Analyst 1/2 - Supply Chain Analytics",
+  "company": "FirstEnergy",
+  "location": "Akron, OH",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-20T19:50:34.000Z",
+  "id": "15a2c48e8493",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
   "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
   "company": "Oracle",
   "location": "Nashville, TN",
@@ -17,6 +91,101 @@
   "postedAt": "2026-12-20T15:54:42.000Z",
   "id": "d0802a89d046",
   "firstSeen": "2026-12-20T17:43:21.745Z"
+ },
+ {
+  "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+  "company": "NVIDIA",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-20T04:00:08.000Z",
+  "id": "ece3002c81ab",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Backend Engineer III, User Safety",
+  "company": "Reddit",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-20T01:20:07.000Z",
+  "id": "cc894a0ce0b3",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Engineering Manager - Performance & Reliability",
+  "company": "Feedzai",
+  "location": "UK Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-20T01:00:12.000Z",
+  "id": "2974ac8a2371",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Senior Engineering Manager, GitLab Delivery",
+  "company": "GitLab",
+  "location": "North America",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-20T00:20:06.000Z",
+  "id": "8d90dc974094",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
+  "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+  "company": "GitLab",
+  "location": "North America",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-20T00:00:08.000Z",
+  "id": "871f775a92d0",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
  },
  {
   "title": "Forward Deployed Engineer",
@@ -4073,25 +4242,6 @@
   "firstSeen": "2026-12-20T17:43:21.745Z"
  },
  {
-  "title": "Early Career Engineering Intern",
-  "company": "Invesco",
-  "location": "Atlanta, GA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "c34c3ff2316e",
-  "firstSeen": "2026-12-20T17:43:21.745Z"
- },
- {
   "title": "Head of Machine Learning - Perception and Detections",
   "company": "Samsara",
   "location": "Remote - SF Bay Area",
@@ -5819,44 +5969,6 @@
   "firstSeen": "2026-12-17T18:25:03.942Z"
  },
  {
-  "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
-  "company": "Genentech",
-  "location": "NYC",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "other",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-17T00:00:00.000Z",
-  "id": "3a409e7d7edc",
-  "firstSeen": "2026-12-17T18:25:03.942Z"
- },
- {
-  "title": "Data Analytics and Applied Statistics Lead Engineer",
-  "company": "GE Aerospace",
-  "location": "Cheltenham, UK",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "europe",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Cheltenham/Data-Analytics-and-Applied-Statistics-Lead-Engineer_R5044800-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-17T00:00:00.000Z",
-  "id": "8e1a239980f0",
-  "firstSeen": "2026-12-17T18:25:03.942Z"
- },
- {
   "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
   "company": "Coinbase",
   "location": "Remote - USA",
@@ -7248,23 +7360,6 @@
   "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
-  "title": "Cyber Security Engineer II",
-  "company": "HighRadius",
-  "location": "Hyderabad, Telangana, India",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.highradius.com/about/careers-list/?gh_jid=8026167003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:highradius",
-  "postedAt": "2026-12-15T07:20:52.000Z",
-  "id": "597c61935548",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
- },
- {
   "title": "Senior Architect",
   "company": "HighRadius",
   "location": "Hyderabad, Telangana, India",
@@ -7991,6 +8086,23 @@
   "postedAt": "2026-12-14T12:00:53.000Z",
   "id": "5beffe44d0f8",
   "firstSeen": "2026-12-14T15:38:46.588Z"
+ },
+ {
+  "title": "Sr Manager - FDE (Forward Deployed Engineering)",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "mode": "remote",
+  "level": "senior",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:databricks",
+  "postedAt": "2026-12-14T11:01:16.000Z",
+  "id": "e812e5537f17",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
  },
  {
   "title": "Staff Software Engineer, Backend",
@@ -9684,23 +9796,6 @@
   "firstSeen": "2026-12-09T12:44:42.492Z"
  },
  {
-  "title": "Mobile Developer - React Native",
-  "company": "TechGrove by Banyan Software",
-  "location": "Bengaluru, India",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/techgrovebybanyansoftware/jobs/5319908007",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:techgrovebybanyansoftware",
-  "postedAt": "2026-12-09T07:10:38.000Z",
-  "id": "15ec209e5502",
-  "firstSeen": "2026-12-11T16:22:47.286Z"
- },
- {
   "title": "Core Systems Automation Engineer",
   "company": "Intermedia",
   "location": "US Only",
@@ -10471,23 +10566,6 @@
   "firstSeen": "2026-12-12T06:32:15.184Z"
  },
  {
-  "title": "Senior Software Engineer",
-  "company": "Fivetran",
-  "location": "Bengaluru, Karnataka, India, APAC",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.fivetran.com/careers/job?gh_jid=8215115003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:fivetran",
-  "postedAt": "2026-11-26T13:24:17.000Z",
-  "id": "1bbba302a9df",
-  "firstSeen": "2026-11-26T22:19:29.544Z"
- },
- {
   "title": "AI Native Builder - Frontend",
   "company": "Atlan",
   "location": "India, India",
@@ -10504,23 +10582,6 @@
   "board": "ashby:atlan",
   "postedAt": "2026-11-26T08:06:11.586Z",
   "id": "be049b20967b",
-  "firstSeen": "2026-11-26T09:29:33.848Z"
- },
- {
-  "title": "Senior Network Engineer - Global Network",
-  "company": "Rubrik",
-  "location": "Bangalore",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8405566?gh_jid=8405566",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:rubrik",
-  "postedAt": "2026-11-26T07:06:23.000Z",
-  "id": "e34c949109aa",
   "firstSeen": "2026-11-26T09:29:33.848Z"
  },
  {
@@ -11187,23 +11248,6 @@
   "firstSeen": "2026-11-19T08:46:55.987Z"
  },
  {
-  "title": "Principal Software Engineer - Backend, Identity Threat Protection",
-  "company": "Okta",
-  "location": "Bengaluru",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358102",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:okta",
-  "postedAt": "2026-11-19T03:56:49.000Z",
-  "id": "1abb3a43228d",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
   "title": "Site Reliability Engineer- II",
   "company": "Zeta",
   "location": "Bangalore",
@@ -11569,7 +11613,7 @@
   "firstSeen": "2026-11-13T20:31:05.952Z"
  },
  {
-  "title": "Systems Engineer II - R&D Business Systems",
+  "title": "Systems Engineer II, R&D Business Systems",
   "company": "Fivetran",
   "location": "Bengaluru, Karnataka, India, APAC",
   "mode": "unspecified",
@@ -11972,6 +12016,23 @@
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
+  "title": "QA Engineer II",
+  "company": "Toast",
+  "location": "Bengaluru, Karnataka ,India",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:toast",
+  "postedAt": "2026-11-01T19:59:07.000Z",
+  "id": "2b7cbb395367",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
+ },
+ {
   "title": "Software Engineer, DevOps",
   "company": "Plane",
   "location": "India",
@@ -11988,23 +12049,6 @@
   "board": "ashby:plane",
   "postedAt": "2026-10-30T12:12:43.774Z",
   "id": "0189a6b2457d",
-  "firstSeen": "2026-11-10T09:59:31.843Z"
- },
- {
-  "title": "Senior Corporate Security Engineer",
-  "company": "Toast",
-  "location": "Bengaluru, Karnataka, India",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://careers.toasttab.com/jobs?gh_jid=8219877",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:toast",
-  "postedAt": "2026-10-29T10:53:56.000Z",
-  "id": "b1c660f11503",
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
@@ -12042,23 +12086,6 @@
   "postedAt": "2026-10-28T16:00:07.000Z",
   "id": "5e01e341f08b",
   "firstSeen": "2026-11-10T09:59:31.843Z"
- },
- {
-  "title": "Software Engineer, New Grad",
-  "company": "Stripe",
-  "location": "Bangalore",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:stripe",
-  "postedAt": "2026-10-28T09:19:59.000Z",
-  "id": "80aa399b1d63",
-  "firstSeen": "2026-12-06T21:16:09.222Z"
  },
  {
   "title": "Staff Software Engineer - AI",
@@ -14614,23 +14641,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Specialist Solutions Architect - AI/ML",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:databricks",
-  "postedAt": "2026-06-16T05:56:24.000Z",
-  "id": "ed80929437da",
-  "firstSeen": "2026-12-20T17:43:21.745Z"
- },
- {
   "title": "Agent Developer Test III",
   "company": "HighRadius",
   "location": "Hyderabad, Telangana, India",
@@ -14969,23 +14979,6 @@
   "board": "ashby:plane",
   "postedAt": "2026-04-22T14:24:07.609Z",
   "id": "b5a0d0df5774",
-  "firstSeen": "2026-11-10T09:59:31.843Z"
- },
- {
-  "title": "Senior Applied Value Engineer-EAM - NAM",
-  "company": "Celonis",
-  "location": "Bangalore, India",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/7635314003?gh_jid=7635314003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-04-22T10:04:21.000Z",
-  "id": "a60c04d782d9",
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
@@ -15585,6 +15578,23 @@
   "postedAt": "2025-11-17T01:52:20.520Z",
   "id": "b9b618c23cf2",
   "firstSeen": "2026-11-10T09:59:31.843Z"
+ },
+ {
+  "title": "Principal Engineer",
+  "company": "Rubrik",
+  "location": "Bangalore",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.rubrik.com/company/careers/departments/job.7270376?gh_jid=7270376",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:rubrik",
+  "postedAt": "2025-10-30T05:58:10.000Z",
+  "id": "d4fb4376b00b",
+  "firstSeen": "2026-12-21T07:15:03.423Z"
  },
  {
   "title": "Staff Software Engineer - Platform and Infrastructure",
