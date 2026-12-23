@@ -1,5 +1,476 @@
 [
  {
+  "title": "Head of AI Transformation, APAC",
+  "company": "OpenAI",
+  "location": "Singapore, Singapore",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "Technical Success"
+  ],
+  "blurb": "ABOUT THE ROLE The largest companies across Asia-Pacific are deciding how AI will change the way they operate and redefine their industry. As Head…",
+  "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:openai",
+  "postedAt": "2026-12-23T05:23:11.330Z",
+  "id": "d66052078781",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Staff Software Engineer, APIs",
+  "company": "Asana",
+  "location": "Vancouver, BC",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "americas",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.asana.com/jobs/apply/7895699?gh_jid=7895699",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:asana",
+  "postedAt": "2026-12-23T04:47:29.000Z",
+  "id": "61d448f2243b",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Senior Solutions Architect (Modernization Specialist)",
+  "company": "MongoDB",
+  "location": "Singapore",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "asia-pacific",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8500971",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:mongodb",
+  "postedAt": "2026-12-23T04:25:00.000Z",
+  "id": "023edd0c9a6e",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Senior Systems Engineer",
+  "company": "Fivetran",
+  "location": "USA - New York",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.fivetran.com/careers/job?gh_jid=8237447003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:fivetran",
+  "postedAt": "2026-12-23T04:19:41.000Z",
+  "id": "992bd0b52f03",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer (L3)",
+  "company": "Twilio",
+  "location": "Remote - US",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:twilio",
+  "postedAt": "2026-12-23T00:56:08.000Z",
+  "id": "c6b4ff1bef85",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Senior IT Ops Engineer, Endpoints",
+  "company": "Discord",
+  "location": "San Francisco Bay Area",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8989106002",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:discord",
+  "postedAt": "2026-12-23T00:45:07.000Z",
+  "id": "64effb82031a",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI-First Fullstack Developer – Early Career",
+  "company": "Zendrop",
+  "location": "West Palm Beach, FL",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://zendrop.bamboohr.com/careers/53/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T23:59:48.000Z",
+  "id": "84734e604498",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer 1",
+  "company": "Tangram Flex",
+  "location": "Dayton, OH",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://tangramflex.bamboohr.com/careers/157/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T23:56:28.000Z",
+  "id": "ea4b8210ef72",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Agentic AI for Digital Implementation Intern",
+  "company": "Synopsys",
+  "location": "Sunnyvale, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T23:30:20.000Z",
+  "id": "f8ac3582a729",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI Intern",
+  "company": "Synopsys",
+  "location": "Sunnyvale, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T23:30:18.000Z",
+  "id": "54210a48428d",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Early-Career Health Data Analyst Using R",
+  "company": "Medicus Economics",
+  "location": "Boston, MA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://medicuseconomics.bamboohr.com/careers/66/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T23:28:18.000Z",
+  "id": "038d914fd25d",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Quantum Software Intern",
+  "company": "Infleqtion",
+  "location": "Chicago, IL",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T23:27:50.000Z",
+  "id": "3345645be1c1",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+  "company": "Tesla",
+  "location": "Palo Alto, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://www.tesla.com/careers/search/job/293429",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T23:11:43.000Z",
+  "id": "8e1e938c04e0",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Developer Co-op",
+  "company": "Encepta",
+  "location": "Burnaby, BC, Canada",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://encepta.bamboohr.com/careers/189/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T23:04:51.000Z",
+  "id": "fefdc4a464c2",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer Early Career - AWS Data Services",
+  "company": "Amazon",
+  "location": "Boston, MA; Seattle, WA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T23:03:39.000Z",
+  "id": "9b24c91edf19",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Analytics Engineer, Platforms Data Science",
+  "company": "Robinhood",
+  "location": "Menlo Park, CA",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "americas",
+  "tags": [],
+  "blurb": "",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:robinhood",
+  "postedAt": "2026-12-22T23:00:51.000Z",
+  "id": "fd8a6e9623c4",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Forward-Deployed AI Accelerator (FDA)",
+  "company": "Stripe",
+  "location": "Seattle, San Francisco, Remote",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://stripe.com/jobs/search?gh_jid=8506653",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:stripe",
+  "postedAt": "2026-12-22T22:46:23.000Z",
+  "id": "b00dd3ab4e08",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Contracts Specialist, Infrastructure Procurement",
+  "company": "Cloudflare",
+  "location": "Hybrid",
+  "mode": "hybrid",
+  "level": "mid",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:cloudflare",
+  "postedAt": "2026-12-22T22:42:45.000Z",
+  "id": "bcbbb7c17b77",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "GRC Security Analyst",
+  "company": "Sardine",
+  "location": "United States, United States",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$126K – $164K • Offers Equity • Multiple Ranges",
+  "tags": [
+   "Security and IT"
+  ],
+  "blurb": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to…",
+  "url": "https://jobs.ashbyhq.com/sardine/641082af-8e20-498d-a646-4ec115ac5e6a",
+  "via": "Ashby",
+  "direct": true,
+  "board": "ashby:sardine",
+  "postedAt": "2026-12-22T22:17:44.744Z",
+  "id": "d083bd5522ae",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Sr. Solutions Architect - Strat Media",
+  "company": "Databricks",
+  "location": "Northeast - United States",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994323002",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:databricks",
+  "postedAt": "2026-12-22T22:07:02.000Z",
+  "id": "578a0adc1a3c",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer Intern - Backend",
+  "company": "Tapestry",
+  "location": "NYC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T21:57:55.000Z",
+  "id": "df08582ae60a",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Junior Developer Intern",
+  "company": "CYLNDR Studios",
+  "location": "Durham, NC; NYC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T21:49:22.000Z",
+  "id": "67af5ee73218",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Senior Customer Engineer, Named - Northeast",
+  "company": "Cloudflare",
+  "location": "Distributed",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "other",
+  "tags": [],
+  "blurb": "",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8510090?gh_jid=8510090",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:cloudflare",
+  "postedAt": "2026-12-22T21:23:19.000Z",
+  "id": "4d0e6dd61088",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "US Public Sector Compliance, Security GRC",
+  "company": "Anthropic",
+  "location": "San Francisco, CA | New York City, NY",
+  "mode": "unspecified",
+  "level": "mid",
+  "region": "americas",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:anthropic",
+  "postedAt": "2026-12-22T20:17:51.000Z",
+  "id": "ad73ed429ae2",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Staff Network Engineer - IT Ops Engineering",
+  "company": "Coinbase",
+  "location": "Remote - USA",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:coinbase",
+  "postedAt": "2026-12-22T20:17:28.000Z",
+  "id": "31b357efd220",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Global Security Software Engineer ASPIRE Undergraduate Intern",
+  "company": "Savannah River National Laboratory",
+  "location": "Aiken, SC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T19:28:44.000Z",
+  "id": "f8ab3346f5b1",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Technical Program Manager, AI Delivery for Public Sector & Defence, Canada",
   "company": "Cohere",
   "location": "Ottawa, Canada",
@@ -107,6 +578,25 @@
   "postedAt": "2026-12-22T19:06:02.000Z",
   "id": "4fd200bc7d12",
   "firstSeen": "2026-12-22T19:54:30.724Z"
+ },
+ {
+  "title": "AI PhD Resident - Research Scientist",
+  "company": "Tapestry",
+  "location": "Mountain View, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T18:55:08.000Z",
+  "id": "2546bbf27281",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Applied AI Architect, Financial Institutions (FSI)",
@@ -294,6 +784,25 @@
   "postedAt": "2026-12-22T16:25:36.000Z",
   "id": "9340e0ed9044",
   "firstSeen": "2026-12-22T19:54:30.724Z"
+ },
+ {
+  "title": "Computer Vision Software Engineer Intern",
+  "company": "Intuitive Surgical",
+  "location": "Sunnyvale, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T16:22:57.000Z",
+  "id": "50937b4ccc01",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Senior Software Engineer, Native Mobile",
@@ -684,23 +1193,6 @@
   "firstSeen": "2026-12-22T19:54:30.724Z"
  },
  {
-  "title": "Sr. Solutions Architect",
-  "company": "Databricks",
-  "location": "London, United Kingdom",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "europe",
-  "tags": [],
-  "blurb": "",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:databricks",
-  "postedAt": "2026-12-22T08:40:37.000Z",
-  "id": "b15cb8b564e3",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
   "title": "Member of Technical Staff - Quality engineer",
   "company": "Pure Storage",
   "location": "Bangalore, India",
@@ -772,6 +1264,25 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
+  "title": "Principal Product Manager, AI Systems (Remote)",
+  "company": "CrowdStrike",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "product"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T04:20:08.000Z",
+  "id": "845e06f20664",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Staff+ Security Engineer, Strategic Initiatives",
   "company": "Anthropic",
   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
@@ -787,6 +1298,44 @@
   "postedAt": "2026-12-22T04:09:24.000Z",
   "id": "7075dd763a39",
   "firstSeen": "2026-12-22T07:30:37.303Z"
+ },
+ {
+  "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+  "company": "CrowdStrike",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T04:00:09.000Z",
+  "id": "3f82fced1cbe",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Senior Software Platform Safety Architect - Autonomous Vehicles",
+  "company": "NVIDIA",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T03:40:08.000Z",
+  "id": "4e77dfb24bcb",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Software Engineer Intern - Integration Tools",
@@ -1074,7 +1623,7 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
-  "title": "Director, Site Reliability Engineering",
+  "title": "Director, Platform Infrastructure (Foundations)",
   "company": "MongoDB",
   "location": "United States",
   "mode": "unspecified",
@@ -1089,6 +1638,63 @@
   "postedAt": "2026-12-22T01:39:57.000Z",
   "id": "d668df2bcc44",
   "firstSeen": "2026-12-22T07:30:37.303Z"
+ },
+ {
+  "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+  "company": "GitLab",
+  "location": "Europe",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T01:20:07.000Z",
+  "id": "395fb3c04968",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Staff Software Engineer - Procurement Integrations",
+  "company": "agiloft",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "product"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T01:00:07.000Z",
+  "id": "eef8912a64ef",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Product Solutions Architect - Events Management",
+  "company": "Veeva Systems",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "product"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T00:40:07.000Z",
+  "id": "416a2d53e6b0",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Distinguished Engineer, Pinner Journeys",
@@ -1106,6 +1712,26 @@
   "postedAt": "2026-12-22T00:24:15.000Z",
   "id": "64a501f05abe",
   "firstSeen": "2026-12-22T07:30:37.303Z"
+ },
+ {
+  "title": "Incident and Security Operations Lead",
+  "company": "Xsolla",
+  "location": "Canada Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$110,000 to $130,000",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-22T00:20:06.000Z",
+  "id": "2615d5bbd5d1",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "AI/ML: Foundation Models Intern",
@@ -1256,6 +1882,139 @@
   "firstSeen": "2026-12-22T19:54:30.724Z"
  },
  {
+  "title": "Chemical Engineering Research Assistant",
+  "company": "Pennsylvania State University",
+  "location": "University Park, State College, PA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-time-Chemical-Engineering-Research-Assistant_REQ_0000085248-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "8b3c945f260c",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer Associate - Multiple Teams",
+  "company": "PNC Financial Services",
+  "location": "Pittsburgh, PA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "d7769cc2957d",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Junior Software Engineer",
+  "company": "Cast & Crew",
+  "location": "California",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "53ba63ea05c6",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI Research & Development Trainee",
+  "company": "Centific",
+  "location": "Redmond, WA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "95121b45c036",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Data Analyst 1 Healthcare Analytics",
+  "company": "Centene",
+  "location": "Florida; Remote in USA",
+  "mode": "remote",
+  "level": "entry",
+  "region": "remote",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "7922e1d8edda",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer New Grad - Full Stack",
+  "company": "NVIDIA",
+  "location": "United States",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "d1b6e1f25d47",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Developer 1",
+  "company": "Iowa State University",
+  "location": "Ames, IA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "2816b39c084c",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
   "company": "Genentech",
   "location": "South SF",
@@ -1292,6 +2051,234 @@
   "postedAt": "2026-12-22T00:00:00.000Z",
   "id": "0ab56285a815",
   "firstSeen": "2026-12-22T19:54:30.724Z"
+ },
+ {
+  "title": "Data Analyst Co-op - AI Analytics, Automation",
+  "company": "Royal Bank of Canada",
+  "location": "Toronto, ON, Canada",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "e018c90cdf39",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Data Engineer Intern",
+  "company": "Rio Tinto",
+  "location": "Superior, AZ",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "cf3454df1ce1",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Development Intern",
+  "company": "Illinois Tool Works",
+  "location": "Pennsylvania; Delaware",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "7cd503261480",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Data Analyst Intern",
+  "company": "Sun Life",
+  "location": "Montreal, QC, Canada; Toronto, ON, Canada",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "45c7e314387b",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI Pioneer Internship",
+  "company": "TD Synnex",
+  "location": "Greenville, SC; Gilbert, AZ",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "f389eaa804f0",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer Intern",
+  "company": "AeroVironment",
+  "location": "Simi Valley, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "cadc7ad1c8f1",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Data Engineering Intern",
+  "company": "Faith Technologies",
+  "location": "Menasha, WI",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "5ad723e5bf80",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI Engineer Intern",
+  "company": "Faith Technologies",
+  "location": "Menasha, WI",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "08711c9294f8",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Software Engineer Intern",
+  "company": "Amentum",
+  "location": "Huntsville, AL",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "d47d06b3ae2b",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "System Test Engineering Software Intern",
+  "company": "Bloom Energy",
+  "location": "Fremont, CA",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "99fba8a321c6",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "Data Engineer Intern",
+  "company": "Rio Tinto",
+  "location": "Montreal, QC, Canada; Labrador City, NL, Canada",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "61ea1a00f9af",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
+  "title": "AI Intern",
+  "company": "Sierra Nevada Corporation",
+  "location": "Lone Tree, CO",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-22T00:00:00.000Z",
+  "id": "232a6596a0b5",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Software Engineer, Motion Control",
@@ -1349,23 +2336,6 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
-  "title": "Senior Software Engineer",
-  "company": "Cloudflare",
-  "location": "Hybrid",
-  "mode": "hybrid",
-  "level": "senior",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8476153?gh_jid=8476153",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:cloudflare",
-  "postedAt": "2026-12-21T23:38:31.000Z",
-  "id": "a11eff487f58",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
   "title": "Machine Learning Resident",
   "company": "Amii",
   "location": "Edmonton, AB, Canada",
@@ -1385,23 +2355,6 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
-  "title": "Principal Software Engineer",
-  "company": "Cloudflare",
-  "location": "Hybrid",
-  "mode": "hybrid",
-  "level": "staff",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:cloudflare",
-  "postedAt": "2026-12-21T23:36:47.000Z",
-  "id": "9346b36eb495",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
   "title": "Software Engineer Intern",
   "company": "Bessemer Trust",
   "location": "Woodbridge Township, NJ",
@@ -1418,25 +2371,6 @@
   "board": "simplify:Summer2027-Internships",
   "postedAt": "2026-12-21T23:35:39.000Z",
   "id": "f55965b4923b",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
-  "title": "Junior Data Analyst",
-  "company": "Churchill Downs",
-  "location": "Louisville, KY",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-21T23:30:35.000Z",
-  "id": "a2d718957937",
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
@@ -1497,25 +2431,6 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
-  "title": "AI for Power and Ground Design Intern",
-  "company": "Synopsys",
-  "location": "Sunnyvale, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://synopsys.avature.net/careers/JobDetail/20154",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-21T23:05:28.000Z",
-  "id": "a9bab5429957",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
   "title": "Senior Staff Software Engineer, Services & Experiences",
   "company": "Airbnb",
   "location": "San Francisco, CA",
@@ -1569,6 +2484,25 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
+  "title": "DevOps Engineer (Remote Opportunity)",
+  "company": "Mind Computing",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-21T22:40:07.000Z",
+  "id": "dff894c91138",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Research Engineer Intern - Infrastructure, ML Evaluation",
   "company": "Motional",
   "location": "Boston, MA; Pittsburgh, PA",
@@ -1586,6 +2520,25 @@
   "postedAt": "2026-12-21T22:36:31.000Z",
   "id": "6bebbff764f8",
   "firstSeen": "2026-12-22T07:30:37.303Z"
+ },
+ {
+  "title": "AWS Developer (Remote Opportunity)",
+  "company": "Mind Computing",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-21T22:20:07.000Z",
+  "id": "6d52e8552782",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Senior Software Engineer, Fleet Optimization",
@@ -1744,6 +2697,26 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
+  "title": "Pega Developer (Remote Opportunity)",
+  "company": "Mind Computing",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$125,000 to $135,000",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-21T22:00:07.000Z",
+  "id": "4d390d3dedc2",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Associate AI Solutions Developer",
   "company": "UMRF Ventures Website",
   "location": "Memphis, TN",
@@ -1857,6 +2830,26 @@
   "firstSeen": "2026-12-21T21:39:43.217Z"
  },
  {
+  "title": "Quality Engineer II",
+  "company": "AllTrails",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "salary": "$110,000 to $135,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-21T21:20:16.000Z",
+  "id": "e1d826e8cc9c",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Applied AI Architect, Healthcare & Life Sciences",
   "company": "Anthropic",
   "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City…",
@@ -1872,6 +2865,26 @@
   "postedAt": "2026-12-21T21:10:49.000Z",
   "id": "43f1cad7a9e8",
   "firstSeen": "2026-12-21T21:39:43.217Z"
+ },
+ {
+  "title": "Software Delivery Manager",
+  "company": "Think Ahead",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$110,000 to $150,000",
+  "tags": [
+   "programming"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-21T21:00:07.000Z",
+  "id": "4185f8a59e56",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Staff Software Engineer, Services and Experiences",
@@ -2092,23 +3105,23 @@
   "firstSeen": "2026-12-22T07:30:37.303Z"
  },
  {
-  "title": "Junior Software Engineer",
-  "company": "tastytrade",
-  "location": "Chicago, IL",
+  "title": "PhD Resident - Machine Learning & Optimization",
+  "company": "Tapestry",
+  "location": "Mountain View, CA",
   "mode": "unspecified",
-  "level": "entry",
+  "level": "internship",
   "region": "americas",
   "tags": [
-   "Software"
+   "AI/ML/Data"
   ],
   "blurb": "",
-  "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+  "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002",
   "via": "SimplifyJobs",
   "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-21T19:34:34.000Z",
-  "id": "e11b3d69e967",
-  "firstSeen": "2026-12-21T21:39:43.217Z"
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-21T19:50:47.000Z",
+  "id": "f86b0f3d269b",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Associate Software Engineer",
@@ -2275,23 +3288,6 @@
   "board": "greenhouse:zscaler",
   "postedAt": "2026-12-21T18:55:43.000Z",
   "id": "0b554f0dc902",
-  "firstSeen": "2026-12-21T21:39:43.217Z"
- },
- {
-  "title": "Applied AI Architect, Public Sector (National Laboratories)",
-  "company": "Anthropic",
-  "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:anthropic",
-  "postedAt": "2026-12-21T18:31:28.000Z",
-  "id": "c445098a27b1",
   "firstSeen": "2026-12-21T21:39:43.217Z"
  },
  {
@@ -3091,25 +4087,6 @@
   "firstSeen": "2026-12-21T21:39:43.217Z"
  },
  {
-  "title": "Software Applications Developer 1",
-  "company": "Texas A&M University System",
-  "location": "College Station, TX",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-21T00:00:00.000Z",
-  "id": "e57308c2f038",
-  "firstSeen": "2026-12-21T21:39:43.217Z"
- },
- {
   "title": "Associate Data Engineer",
   "company": "Elliott Davis",
   "location": "Nashville, TN; Remote in USA",
@@ -3452,63 +4429,6 @@
   "firstSeen": "2026-12-21T21:39:43.217Z"
  },
  {
-  "title": "GenAI Engineer Co-op",
-  "company": "Royal Bank of Canada",
-  "location": "Toronto, ON, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-21T00:00:00.000Z",
-  "id": "1e9d1bd2c147",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
-  "title": "Treasury Accounting AI Solution Engineer Intern",
-  "company": "NVIDIA",
-  "location": "Santa Clara, CA; United States",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-21T00:00:00.000Z",
-  "id": "367799e81b9e",
-  "firstSeen": "2026-12-22T07:30:37.303Z"
- },
- {
-  "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
-  "company": "AbbVie",
-  "location": "North Chicago, IL",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-20T21:33:57.000Z",
-  "id": "07bcccab7855",
-  "firstSeen": "2026-12-21T07:15:03.423Z"
- },
- {
   "title": "Applied Research Engineer New Grad",
   "company": "Actively AI",
   "location": "NYC",
@@ -3775,25 +4695,6 @@
   "firstSeen": "2026-12-20T17:43:21.745Z"
  },
  {
-  "title": "Physical Systems & AI Intern - Austin",
-  "company": "Exowatt",
-  "location": "Austin, TX; Miami, FL",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-19T15:20:31.000Z",
-  "id": "3ba14f221287",
-  "firstSeen": "2026-12-19T17:36:18.914Z"
- },
- {
   "title": "Azure Cloud Engineer I",
   "company": "Rackspace",
   "location": "Asia",
@@ -3851,25 +4752,6 @@
   "firstSeen": "2026-12-20T17:43:21.745Z"
  },
  {
-  "title": "Data Engineer Intern - Fleet Data, Self-Driving",
-  "company": "Tesla",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://www.tesla.com/careers/search/job/293527",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-19T10:13:22.000Z",
-  "id": "98a9bd9834bc",
-  "firstSeen": "2026-12-19T17:36:18.914Z"
- },
- {
   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
   "company": "CrowdStrike",
   "location": "US Only",
@@ -3925,25 +4807,6 @@
   "postedAt": "2026-12-19T03:20:07.000Z",
   "id": "6645ab1f7af5",
   "firstSeen": "2026-12-20T06:16:01.039Z"
- },
- {
-  "title": "Software Engineer Intern",
-  "company": "Uber",
-  "location": "Seattle, WA; SF",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-19T03:01:03.000Z",
-  "id": "cae580bd349a",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
   "title": "Systems Software Engineer",
@@ -4021,6 +4884,25 @@
   "firstSeen": "2026-12-20T06:16:01.039Z"
  },
  {
+  "title": "AI Engineer Associate",
+  "company": "General Dynamics Information Technology",
+  "location": "Falls Church, VA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-19T00:00:00.000Z",
+  "id": "9696b4d33c77",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "title": "Software Development Engineer 1 - Multiple Teams",
   "company": "GM Financial",
   "location": "Irving, TX",
@@ -4040,101 +4922,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Junior Software Development Engineer Intern",
-  "company": "Amazon",
-  "location": "Tempe, AZ",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:57:01.000Z",
-  "id": "bbefe310ae11",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Austin, TX",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:57:01.000Z",
-  "id": "8e734dd57271",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern",
-  "company": "Amazon",
-  "location": "San Luis Obispo, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:57:01.000Z",
-  "id": "0b56ac28171c",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "NYC",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:57:01.000Z",
-  "id": "31c0cdeae7c4",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Santa Cruz, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:57:01.000Z",
-  "id": "426ef15bf8e5",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
   "title": "Associate Front-End Developer",
   "company": "TriNet",
   "location": "Remote in USA; Atlanta, GA",
@@ -4151,63 +4938,6 @@
   "board": "simplify:New-Grad-Positions",
   "postedAt": "2026-12-18T23:56:38.000Z",
   "id": "e3e302e43d0a",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Sunnyvale, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:56:18.000Z",
-  "id": "63c4fa664205",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Seattle, WA; Bellevue, WA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:56:18.000Z",
-  "id": "fad5ddf7df6e",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Arlington County, Arlington, VA; Herndon, VA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:56:17.000Z",
-  "id": "38d482f452e9",
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
@@ -4268,82 +4998,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Junior Software Development Engineer Intern",
-  "company": "Amazon",
-  "location": "San Diego, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:52:58.000Z",
-  "id": "e7a7c500b412",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Vancouver, BC, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:52:58.000Z",
-  "id": "d0558c0bfe55",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Junior Developer Program",
-  "company": "Amazon",
-  "location": "Detroit, MI",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:52:58.000Z",
-  "id": "13d6070629f8",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-  "company": "Amazon",
-  "location": "Portland, OR",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:52:58.000Z",
-  "id": "4a9a2dc13a05",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
   "title": "Software Development Engineer New Grad - Product Knowledge Store",
   "company": "Amazon",
   "location": "Seattle, WA",
@@ -4363,25 +5017,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Machine Learning Resident",
-  "company": "Amii",
-  "location": "Edmonton, AB, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://amii.bamboohr.com/careers/260/",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:52:33.000Z",
-  "id": "ef8020590426",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
   "title": "Software Engineer Early Career",
   "company": "Jack Henry",
   "location": "Monett, MO; Springfield, MO",
@@ -4398,82 +5033,6 @@
   "board": "simplify:New-Grad-Positions",
   "postedAt": "2026-12-18T23:41:17.000Z",
   "id": "24accc1e8f11",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Software Engineer Intern - Vehicle UI Development",
-  "company": "Tesla",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://www.tesla.com/careers/search/job/283995",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:12:43.000Z",
-  "id": "881ea28bf2d9",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Software Engineer Intern - Robotaxi Experience",
-  "company": "Tesla",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://www.tesla.com/careers/search/job/293427",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:11:35.000Z",
-  "id": "eefc265e6975",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Software Engineer Intern - Linux Update Systems",
-  "company": "Tesla",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://www.tesla.com/careers/search/job/293388",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:11:00.000Z",
-  "id": "f799295d244f",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Computer Vision Engineer Intern - Cell Qualification",
-  "company": "Tesla",
-  "location": "Palo Alto, CA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://www.tesla.com/careers/search/job/293236",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-18T23:10:55.000Z",
-  "id": "b94cfd0fa115",
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
@@ -4585,25 +5144,6 @@
   "board": "ashby:openai",
   "postedAt": "2026-12-18T21:59:17.872Z",
   "id": "cfd4e2f8e427",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "AI Support Engineer, Ads - Dublin (Weekend Shift)",
-  "company": "OpenAI",
-  "location": "Dublin, Ireland, Ireland",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "europe",
-  "tags": [
-   "Support Delivery"
-  ],
-  "blurb": "About the Team OpenAI’s User Operations team shepherds our customers’ adoption of AI and ensures that our customers' product experience is nothing…",
-  "url": "https://jobs.ashbyhq.com/openai/14494e4c-59a1-4d79-a757-2d203bb7e8e1",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:openai",
-  "postedAt": "2026-12-18T21:59:15.711Z",
-  "id": "2eedf4155596",
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
@@ -5192,40 +5732,6 @@
   "postedAt": "2026-12-18T18:36:10.000Z",
   "id": "3018ad1e75b2",
   "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Senior Technical Services Engineer, FedRamp Migration Factory",
-  "company": "MongoDB",
-  "location": "Austin; United States",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8429856",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:mongodb",
-  "postedAt": "2026-12-18T17:56:25.000Z",
-  "id": "053f9feb8d49",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
-  "title": "Staff Software Engineer, Transactional Databases",
-  "company": "Stripe",
-  "location": "Seattle",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://stripe.com/jobs/search?gh_jid=8501360",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:stripe",
-  "postedAt": "2026-12-18T17:50:50.000Z",
-  "id": "2418995d57f7",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
  },
  {
   "title": "Associate Applied AI - Rotational Program",
@@ -6031,25 +6537,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Developer Technology Engineer New Grad - AI",
-  "company": "NVIDIA",
-  "location": "Salt Lake City, UT; Austin, TX",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T02:30:35.000Z",
-  "id": "5f7d6c7c1b78",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
- },
- {
   "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
   "company": "Cohere",
   "location": "Canada, Canada",
@@ -6088,44 +6575,6 @@
   "postedAt": "2026-12-18T02:19:10.407Z",
   "id": "ac0fa70cf45c",
   "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
-  "title": "AI Tutor - Irish",
-  "company": "SpaceX",
-  "location": "Remote in UK",
-  "mode": "remote",
-  "level": "entry",
-  "region": "remote",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8991293002",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T02:11:22.000Z",
-  "id": "14b152da8884",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Data Analyst",
-  "company": "Good Apple",
-  "location": "NYC",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "other",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T02:04:42.000Z",
-  "id": "462601953a95",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
  },
  {
   "title": "Lead, Platform Engineer",
@@ -6186,120 +6635,6 @@
   "board": "remoteok",
   "postedAt": "2026-12-18T00:00:40.000Z",
   "id": "e3c9dd114877",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Associate Forward Deployed Engineer",
-  "company": "Trafigura",
-  "location": "Houston, TX",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "bad997a8ead5",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
-  "title": "Associate Forward Deployed Engineer",
-  "company": "Trafigura",
-  "location": "London, UK",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "europe",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/London---Greenergy-Traf-Office/Associate-Forward-Deployed-Engineer---London_R-019222",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "e236ef8eb714",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
-  "title": "Member of Technical Staff - Post-Training Infrastructure",
-  "company": "Inferact",
-  "location": "SF; Remote in USA",
-  "mode": "remote",
-  "level": "entry",
-  "region": "remote",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "60a9b521a4e5",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Applied AI Scientist - Investment Analytics",
-  "company": "Royal Bank of Canada",
-  "location": "Toronto, ON, Canada",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Applied-AI-Scientist--Investment-Analytics_R-0000194891-2",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "84a3166f54fa",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Data Engineer",
-  "company": "Procter & Gamble",
-  "location": "Cincinnati, OH",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "7f60d15f020f",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
-  "title": "Nextgen Software Engineer",
-  "company": "Johnson Controls",
-  "location": "Milwaukee, WI; Westford, MA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-18T00:00:00.000Z",
-  "id": "b230f591d28a",
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
@@ -6503,23 +6838,6 @@
   "firstSeen": "2026-12-18T06:32:24.975Z"
  },
  {
-  "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
-  "company": "Databricks",
-  "location": "Dubai, United Arab Emirates",
-  "mode": "unspecified",
-  "level": "staff",
-  "region": "asia-pacific",
-  "tags": [],
-  "blurb": "",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:databricks",
-  "postedAt": "2026-12-17T19:26:02.000Z",
-  "id": "abd47814e73a",
-  "firstSeen": "2026-12-18T06:32:24.975Z"
- },
- {
   "title": "Applied Product Manager, AI Agents",
   "company": "Samsara",
   "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
@@ -6673,21 +6991,21 @@
   "firstSeen": "2026-12-17T18:25:03.942Z"
  },
  {
-  "title": "Software Developer, Compute",
-  "company": "Robinhood",
-  "location": "Toronto, Canada",
+  "title": "Sr. Solutions Engineer",
+  "company": "Databricks",
+  "location": "Colorado; Mountain View, California; New York City, New York…",
   "mode": "unspecified",
-  "level": "mid",
+  "level": "senior",
   "region": "other",
   "tags": [],
   "blurb": "",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
   "via": "Greenhouse",
   "direct": true,
-  "board": "greenhouse:robinhood",
-  "postedAt": "2026-12-17T16:26:17.000Z",
-  "id": "81bbb8ef1c46",
-  "firstSeen": "2026-12-17T18:25:03.942Z"
+  "board": "greenhouse:databricks",
+  "postedAt": "2026-12-17T16:49:23.000Z",
+  "id": "e5a43be3ebf8",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Staff Software Development Engineer-Development, Security, and Operations (DevSecOps)",
@@ -7195,23 +7513,6 @@
   "firstSeen": "2026-12-17T07:15:34.216Z"
  },
  {
-  "title": "Forward Deployed Engineer",
-  "company": "Twilio",
-  "location": "Remote - Japan; Remote - Singapore",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:twilio",
-  "postedAt": "2026-12-17T00:44:15.000Z",
-  "id": "889413cb02b2",
-  "firstSeen": "2026-12-17T07:15:34.216Z"
- },
- {
   "title": "Developer Experience Program Manager",
   "company": "Fivetran",
   "location": "Remote, Any, United States, AMER",
@@ -7367,23 +7668,6 @@
   "board": "greenhouse:toast",
   "postedAt": "2026-12-16T19:16:48.000Z",
   "id": "3f421467032f",
-  "firstSeen": "2026-12-16T21:41:59.709Z"
- },
- {
-  "title": "Manager, Solutions Engineering (Commercial)",
-  "company": "Fivetran",
-  "location": "Denver, Colorado, United States, AMER",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.fivetran.com/careers/job?gh_jid=8236647003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:fivetran",
-  "postedAt": "2026-12-16T18:40:31.000Z",
-  "id": "1376893eb306",
   "firstSeen": "2026-12-16T21:41:59.709Z"
  },
  {
@@ -7752,23 +8036,6 @@
   "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
-  "title": "Software Engineer (Prime Spot)",
-  "company": "Coinbase",
-  "location": "Remote - USA",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:coinbase",
-  "postedAt": "2026-12-16T01:00:40.000Z",
-  "id": "fc8de6b4772c",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
   "title": "Senior Software Engineer, DOM LWS",
   "company": "Mozilla",
   "location": "Remote Sweden",
@@ -7907,40 +8174,6 @@
   "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
-  "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
-  "company": "Instacart",
-  "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://instacart.careers/job/?gh_jid=8488078",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:instacart",
-  "postedAt": "2026-12-15T21:49:21.000Z",
-  "id": "f2831263b449",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
-  "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
-  "company": "Instacart",
-  "location": "United States - Remote",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://instacart.careers/job/?gh_jid=8488077",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:instacart",
-  "postedAt": "2026-12-15T21:49:19.000Z",
-  "id": "bcc0190fff79",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
   "title": "Machine Learning Engineer, PhD Intern",
   "company": "Instacart",
   "location": "United States - Remote",
@@ -7991,23 +8224,6 @@
   "board": "ashby:notion",
   "postedAt": "2026-12-15T21:26:51.058Z",
   "id": "8b2cde25d812",
-  "firstSeen": "2026-12-16T06:32:23.848Z"
- },
- {
-  "title": "Senior Engineering Manager, CV Platform",
-  "company": "Instacart",
-  "location": "Israel - Remote",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://instacart.careers/job/?gh_jid=8488266",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:instacart",
-  "postedAt": "2026-12-15T21:00:01.000Z",
-  "id": "c89f101a1f9a",
   "firstSeen": "2026-12-16T06:32:23.848Z"
  },
  {
@@ -8838,23 +9054,6 @@
   "board": "ashby:harvey",
   "postedAt": "2026-12-14T17:33:07.241Z",
   "id": "1ac3fde9b691",
-  "firstSeen": "2026-12-15T10:47:44.666Z"
- },
- {
-  "title": "Senior Data Scientist",
-  "company": "Asana",
-  "location": "Vancouver, BC",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "americas",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.asana.com/jobs/apply/8316267?gh_jid=8316267",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:asana",
-  "postedAt": "2026-12-14T17:23:17.000Z",
-  "id": "48608c51a5af",
   "firstSeen": "2026-12-15T10:47:44.666Z"
  },
  {
@@ -9882,44 +10081,6 @@
   "firstSeen": "2026-12-11T16:22:47.286Z"
  },
  {
-  "title": "Software Engineer - Spark (APAC)",
-  "company": "Supabase",
-  "location": "Remote, APAC",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "Spark"
-  ],
-  "blurb": "ABOUT SUPABASE Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including…",
-  "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:supabase",
-  "postedAt": "2026-12-10T10:41:47.265Z",
-  "id": "c9844eb91aa0",
-  "firstSeen": "2026-12-10T15:22:14.633Z"
- },
- {
-  "title": "Senior Director - Product and Solutions Engineering",
-  "company": "Zeta",
-  "location": "East Coast",
-  "mode": "remote",
-  "level": "staff",
-  "region": "remote",
-  "tags": [
-   "Solution Engineering"
-  ],
-  "blurb": "About Zeta: Zeta is a globally recognized next-gen banking technology company. Our modern platforms enable financial institutions and fintechs to…",
-  "url": "https://jobs.lever.co/zeta/17bc3788-4101-4c32-b852-6a1650115b46",
-  "via": "Lever",
-  "direct": true,
-  "board": "lever:zeta",
-  "postedAt": "2026-12-10T09:29:55.905Z",
-  "id": "3b77bf7558af",
-  "firstSeen": "2026-12-10T15:22:14.633Z"
- },
- {
   "title": "Application engineer",
   "company": "MongoDB",
   "location": "Bengaluru",
@@ -9935,23 +10096,6 @@
   "postedAt": "2026-12-10T09:23:56.000Z",
   "id": "14b4901f3b19",
   "firstSeen": "2026-12-10T15:22:14.633Z"
- },
- {
-  "title": "Solutions Support Engineer, (Cloud Security & AI)",
-  "company": "Wiz",
-  "location": "Remote - Japan",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://www.wiz.io/careers/job/4734396006/:title?gh_jid=4734396006",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:wizinc",
-  "postedAt": "2026-12-10T09:14:18.000Z",
-  "id": "f482bb2edd3c",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
  },
  {
   "title": "Senior Workato Engineer",
@@ -9986,141 +10130,6 @@
   "postedAt": "2026-12-10T05:41:14.000Z",
   "id": "6920e2e4f17d",
   "firstSeen": "2026-12-10T15:22:14.633Z"
- },
- {
-  "title": "Software Engineer, International",
-  "company": "Ramp",
-  "location": "New York, NY (HQ), USA",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "salary": "$204K – $280K • Offers Equity • Offers Bonus",
-  "tags": [
-   "Backend"
-  ],
-  "blurb": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We…",
-  "url": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:ramp",
-  "postedAt": "2026-12-10T00:28:12.042Z",
-  "id": "6213b72863a8",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Research Engineer, Notion Labs",
-  "company": "Notion",
-  "location": "San Francisco, California, United States",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "Engineering"
-  ],
-  "blurb": "WHO WE ARE Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're…",
-  "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:notion",
-  "postedAt": "2026-12-09T21:42:33.618Z",
-  "id": "6ecb8e17e6ac",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Docs Engineer",
-  "company": "Baseten",
-  "location": "San Francisco, United States",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "salary": "$200K – $270K • Offers Equity",
-  "tags": [
-   "Dedicated Inference"
-  ],
-  "blurb": "ABOUT BASETEN Baseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale…",
-  "url": "https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:baseten",
-  "postedAt": "2026-12-09T20:04:46.997Z",
-  "id": "d398c1943288",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Solutions Engineer Lead - EMEA",
-  "company": "Cognition",
-  "location": "London, United Kingdom",
-  "mode": "on-site",
-  "level": "senior",
-  "region": "europe",
-  "tags": [
-   "Solutions Engineering"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/90a86a26-4037-42d7-bbdc-6e884680e131",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-12-09T19:52:57.006Z",
-  "id": "fc1a9e7fca40",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Solutions Engineer - EMEA",
-  "company": "Cognition",
-  "location": "London, United Kingdom",
-  "mode": "on-site",
-  "level": "mid",
-  "region": "europe",
-  "tags": [
-   "Solutions Engineering"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/4c0acd88-223f-4659-accd-d67728be096b",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-12-09T19:52:02.217Z",
-  "id": "75250cf57f43",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Solutions Engineer Lead - US",
-  "company": "Cognition",
-  "location": "San Francisco, United States",
-  "mode": "on-site",
-  "level": "senior",
-  "region": "other",
-  "tags": [
-   "Solutions Engineering"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-12-09T19:49:33.330Z",
-  "id": "e78d1920b9b5",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
- },
- {
-  "title": "Solutions Engineer",
-  "company": "Cognition",
-  "location": "San Francisco, United States",
-  "mode": "on-site",
-  "level": "mid",
-  "region": "other",
-  "tags": [
-   "Solutions Engineering"
-  ],
-  "blurb": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS. We're the makers of Devin, the first AI software engineer. Our team is extremely…",
-  "url": "https://jobs.ashbyhq.com/cognition/b4896944-4a0b-42d2-828f-8ac365745a8f",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:cognition",
-  "postedAt": "2026-12-09T19:49:07.111Z",
-  "id": "5050e9564839",
-  "firstSeen": "2026-12-22T19:54:30.724Z"
  },
  {
   "title": "Principal Data Platform Engineer",
@@ -12793,23 +12802,6 @@
   "firstSeen": "2026-11-10T09:59:31.843Z"
  },
  {
-  "title": "Forward Deployed Engineer (FDE)",
-  "company": "Databricks",
-  "location": "Remote - India",
-  "mode": "remote",
-  "level": "mid",
-  "region": "india",
-  "tags": [],
-  "blurb": "",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:databricks",
-  "postedAt": "2026-10-19T04:41:09.000Z",
-  "id": "db00ad9ea070",
-  "firstSeen": "2026-12-11T16:22:47.286Z"
- },
- {
   "title": "Senior Forward Deployed Engineer (Sr FDE)",
   "company": "Databricks",
   "location": "Remote - India",
@@ -14701,6 +14693,23 @@
   "postedAt": "2026-06-16T05:56:24.000Z",
   "id": "ed80929437da",
   "firstSeen": "2026-12-22T19:54:30.724Z"
+ },
+ {
+  "title": "Senior Solutions Architect (Lakebase)",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "mode": "unspecified",
+  "level": "staff",
+  "region": "india",
+  "tags": [],
+  "blurb": "",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:databricks",
+  "postedAt": "2026-06-12T02:26:42.000Z",
+  "id": "00998feb6208",
+  "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
   "title": "Agent Developer Test III",

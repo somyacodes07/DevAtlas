@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-23-am",
+  "date": "2026-12-23",
+  "slot": "morning",
+  "number": 76,
+  "headline": "Clint Eastwood has died",
+  "stories": 29,
+  "generatedAt": "2026-12-23T07:12:56.528Z"
+ },
+ {
   "id": "2026-12-22-pm",
   "date": "2026-12-22",
   "slot": "evening",
@@ -520,23 +529,5 @@
   "headline": "What Happened to Silicon Valley?",
   "stories": 29,
   "generatedAt": "2026-11-23T08:59:15.087Z"
- },
- {
-  "id": "2026-11-22-pm",
-  "date": "2026-11-22",
-  "slot": "evening",
-  "number": 17,
-  "headline": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-  "stories": 29,
-  "generatedAt": "2026-11-22T20:19:41.027Z"
- },
- {
-  "id": "2026-11-22-am",
-  "date": "2026-11-22",
-  "slot": "morning",
-  "number": 16,
-  "headline": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-  "stories": 29,
-  "generatedAt": "2026-11-22T07:58:56.123Z"
  }
 ]
