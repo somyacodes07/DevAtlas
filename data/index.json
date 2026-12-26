@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-26-am",
+  "date": "2026-12-26",
+  "slot": "morning",
+  "number": 82,
+  "headline": "Freenet 1.0",
+  "stories": 29,
+  "generatedAt": "2026-12-26T07:14:55.842Z"
+ },
+ {
   "id": "2026-12-25-pm",
   "date": "2026-12-25",
   "slot": "evening",
@@ -520,23 +529,5 @@
   "headline": "The New York Times warns photographers not to update Photoshop over AI features",
   "stories": 29,
   "generatedAt": "2026-11-26T09:29:33.848Z"
- },
- {
-  "id": "2026-11-25-pm",
-  "date": "2026-11-25",
-  "slot": "evening",
-  "number": 23,
-  "headline": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-  "stories": 29,
-  "generatedAt": "2026-11-25T22:29:15.939Z"
- },
- {
-  "id": "2026-11-25-am",
-  "date": "2026-11-25",
-  "slot": "morning",
-  "number": 22,
-  "headline": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-  "stories": 29,
-  "generatedAt": "2026-11-25T09:51:06.786Z"
  }
 ]
