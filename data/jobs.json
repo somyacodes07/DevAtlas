@@ -1,5 +1,147 @@
 [
  {
+  "title": "Senior Forward Deployed Data Scientist",
+  "company": "Intercom",
+  "location": "Sydney, Australia",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "asia-pacific",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8508889",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:intercom",
+  "postedAt": "2026-12-27T16:32:45.000Z",
+  "id": "096829a33289",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Junior Software Engineer - .NET/Angular",
+  "company": "Pioneering Evolution",
+  "location": "Arlington County, Arlington, VA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-27T15:21:42.000Z",
+  "id": "d53c01afd66c",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Senior Value Engineer - Public Sector",
+  "company": "Celonis",
+  "location": "Remote, Germany, Berlin",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8243589003?gh_jid=8243589003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:celonis",
+  "postedAt": "2026-12-27T14:35:48.000Z",
+  "id": "c847007c99e8",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Senior Value Engineer - Public Sector",
+  "company": "Celonis",
+  "location": "Munich, Germany",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "europe",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8243588003?gh_jid=8243588003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:celonis",
+  "postedAt": "2026-12-27T14:35:20.000Z",
+  "id": "a43cdc6a82eb",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+  "company": "Celonis",
+  "location": "Remote, Germany, Berlin",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8243584003?gh_jid=8243584003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:celonis",
+  "postedAt": "2026-12-27T14:30:51.000Z",
+  "id": "1c8a72f1a0e9",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+  "company": "Celonis",
+  "location": "Munich, Germany",
+  "mode": "unspecified",
+  "level": "senior",
+  "region": "europe",
+  "tags": [],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8243583003?gh_jid=8243583003",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:celonis",
+  "postedAt": "2026-12-27T14:30:49.000Z",
+  "id": "4756eb5d46a3",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Software Development & Quality Assurance Intern",
+  "company": "American Industrial Transport",
+  "location": "St Charles, MO",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-27T10:38:58.000Z",
+  "id": "f2fa6fab860d",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
+  "title": "Engineering Intern",
+  "company": "CLEAR",
+  "location": "NYC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "other",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-27T04:17:15.000Z",
+  "id": "c113a179731b",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
+ },
+ {
   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
   "company": "Scale AI",
   "location": "San Francisco, CA; New York, NY",
@@ -2070,44 +2212,6 @@
   "firstSeen": "2026-12-26T18:03:40.495Z"
  },
  {
-  "title": "Engineering Intern",
-  "company": "Canadian National Railway",
-  "location": "Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-26T10:39:02.000Z",
-  "id": "d3b0bf171f13",
-  "firstSeen": "2026-12-26T18:03:40.495Z"
- },
- {
-  "title": "Engineering Advanced Technology Intern - Advanced Technology Engineering",
-  "company": "Canadian National Railway",
-  "location": "Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-26T10:39:01.000Z",
-  "id": "f2be6cf153f1",
-  "firstSeen": "2026-12-26T18:03:40.495Z"
- },
- {
   "title": "Process Engineer 2",
   "company": "Lam Research",
   "location": "Tualatin, OR",
@@ -2182,6 +2286,25 @@
   "postedAt": "2026-12-26T10:23:27.000Z",
   "id": "8ce0932c9323",
   "firstSeen": "2026-12-26T18:03:40.495Z"
+ },
+ {
+  "title": "Data Analyst 1",
+  "company": "ENGIE",
+  "location": "Iowa City, IA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-26T10:16:53.000Z",
+  "id": "a8b07b28d349",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
  },
  {
   "title": "AI Forward Deployed Engineer",
@@ -2732,44 +2855,6 @@
   "board": "simplify:New-Grad-Positions",
   "postedAt": "2026-12-25T19:47:58.000Z",
   "id": "133783041f1d",
-  "firstSeen": "2026-12-26T07:14:55.842Z"
- },
- {
-  "title": "Junior Software Developer - C++",
-  "company": "VSolvit",
-  "location": "Norco, CA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-25T19:47:58.000Z",
-  "id": "579d410e539b",
-  "firstSeen": "2026-12-26T07:14:55.842Z"
- },
- {
-  "title": "Business Data Analyst 1",
-  "company": "VSolvit",
-  "location": "Norco, CA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206594335396_1&requisitionId=9206594335396_1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-25T19:47:55.000Z",
-  "id": "36125bb707f4",
   "firstSeen": "2026-12-26T07:14:55.842Z"
  },
  {
@@ -5911,40 +5996,6 @@
   "firstSeen": "2026-12-21T21:39:43.217Z"
  },
  {
-  "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-  "company": "Celonis",
-  "location": "Remote, Germany, Berlin",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-12-21T17:37:37.000Z",
-  "id": "1507dadc7331",
-  "firstSeen": "2026-12-21T21:39:43.217Z"
- },
- {
-  "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
-  "company": "Celonis",
-  "location": "Remote, Germany, Berlin",
-  "mode": "remote",
-  "level": "senior",
-  "region": "remote",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-12-21T17:37:34.000Z",
-  "id": "20888b2502cb",
-  "firstSeen": "2026-12-21T21:39:43.217Z"
- },
- {
   "title": "Product Security Engineer, North Security",
   "company": "Cohere",
   "location": "Toronto, Canada",
@@ -7144,23 +7195,6 @@
   "firstSeen": "2026-12-19T06:10:12.388Z"
  },
  {
-  "title": "Senior AI Deployment Consultant",
-  "company": "Intercom",
-  "location": "New York, New York",
-  "mode": "unspecified",
-  "level": "senior",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/intercom/jobs/8501626",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:intercom",
-  "postedAt": "2026-12-18T18:51:57.000Z",
-  "id": "1d3dbfa6ba11",
-  "firstSeen": "2026-12-19T06:10:12.388Z"
- },
- {
   "title": "Senior Analytics Engineer, Product Analytics",
   "company": "Toast",
   "location": "Remote, US",
@@ -8147,23 +8181,6 @@
   "firstSeen": "2026-12-18T06:32:24.975Z"
  },
  {
-  "title": "Information Security Analyst",
-  "company": "Celonis",
-  "location": "Pristina, Kosovo",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8198134003?gh_jid=8198134003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-12-17T17:33:10.000Z",
-  "id": "e1a4d2840df7",
-  "firstSeen": "2026-12-17T18:25:03.942Z"
- },
- {
   "title": "Senior Observability Architect | UK | Remote",
   "company": "Grafana Labs",
   "location": "United Kingdom (Remote)",
@@ -8297,23 +8314,6 @@
   "board": "greenhouse:fivetran",
   "postedAt": "2026-12-17T16:11:50.000Z",
   "id": "b55dd945a390",
-  "firstSeen": "2026-12-17T18:25:03.942Z"
- },
- {
-  "title": "Information Security Analyst - Audit & Compliance Engineering",
-  "company": "Celonis",
-  "location": "Pristina, Kosovo",
-  "mode": "unspecified",
-  "level": "mid",
-  "region": "other",
-  "tags": [],
-  "blurb": "",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8198110003?gh_jid=8198110003",
-  "via": "Greenhouse",
-  "direct": true,
-  "board": "greenhouse:celonis",
-  "postedAt": "2026-12-17T16:06:47.000Z",
-  "id": "6945d18b1429",
   "firstSeen": "2026-12-17T18:25:03.942Z"
  },
  {
@@ -9989,6 +9989,29 @@
   "postedAt": "2026-12-14T21:21:17.000Z",
   "id": "15bfa95e5a8e",
   "firstSeen": "2026-12-15T10:47:44.666Z"
+ },
+ {
+  "title": "Tech Lead Full-Stack Rails Engineer",
+  "company": "Mitre Media",
+  "location": "USA, Canada, USA timezones",
+  "mode": "remote",
+  "level": "senior",
+  "region": "remote",
+  "salary": "$170k - $200k",
+  "tags": [
+   "api",
+   "CSS",
+   "docker",
+   "elasticsearch"
+  ],
+  "blurb": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com…",
+  "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+  "via": "Remotive",
+  "direct": false,
+  "board": "remotive",
+  "postedAt": "2026-12-14T20:34:41.000Z",
+  "id": "c94b774e64a3",
+  "firstSeen": "2026-12-27T18:28:07.932Z"
  },
  {
   "title": "Technical Support Engineer 2",
@@ -11834,25 +11857,6 @@
   "postedAt": "2026-11-17T09:31:05.000Z",
   "id": "a98d5672b621",
   "firstSeen": "2026-11-17T21:45:21.931Z"
- },
- {
-  "title": "Area Collection Manager - Manager - Lending Collections ( Frontend)",
-  "company": "Paytm",
-  "location": "Hyderabad, Telangana",
-  "mode": "on-site",
-  "level": "senior",
-  "region": "india",
-  "tags": [
-   "Lending Collections"
-  ],
-  "blurb": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in…",
-  "url": "https://jobs.lever.co/paytm/8c290eb7-2f7a-40e3-9fae-f4e9b752dd85",
-  "via": "Lever",
-  "direct": true,
-  "board": "lever:paytm",
-  "postedAt": "2026-11-17T07:33:46.277Z",
-  "id": "e6e1548d4ed5",
-  "firstSeen": "2026-11-17T09:12:19.568Z"
  },
  {
   "title": "Staff Engineer",
