@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-28-pm",
+  "date": "2026-12-28",
+  "slot": "evening",
+  "number": 87,
+  "headline": "Time to DeClaude",
+  "stories": 29,
+  "generatedAt": "2026-12-28T23:20:56.772Z"
+ },
+ {
   "id": "2026-12-28-am",
   "date": "2026-12-28",
   "slot": "morning",
