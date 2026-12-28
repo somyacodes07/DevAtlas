@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-28-am",
+  "date": "2026-12-28",
+  "slot": "morning",
+  "number": 86,
+  "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "stories": 29,
+  "generatedAt": "2026-12-28T08:03:45.335Z"
+ },
+ {
   "id": "2026-12-27-pm",
   "date": "2026-12-27",
   "slot": "evening",
@@ -520,23 +529,5 @@
   "headline": "Michael Nielsen took down his book on neural nets",
   "stories": 29,
   "generatedAt": "2026-11-28T08:53:50.337Z"
- },
- {
-  "id": "2026-11-27-pm",
-  "date": "2026-11-27",
-  "slot": "evening",
-  "number": 27,
-  "headline": "Claude sabotaging ML research tasks?",
-  "stories": 29,
-  "generatedAt": "2026-11-27T21:56:54.751Z"
- },
- {
-  "id": "2026-11-27-am",
-  "date": "2026-11-27",
-  "slot": "morning",
-  "number": 26,
-  "headline": "AI made self-hosting fun again",
-  "stories": 29,
-  "generatedAt": "2026-11-27T09:39:43.775Z"
  }
 ]
