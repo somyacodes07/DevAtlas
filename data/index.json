@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-29-pm",
+  "date": "2026-12-29",
+  "slot": "evening",
+  "number": 89,
+  "headline": "I'm starting to feel like I need a lawyer present when talking to Claude",
+  "stories": 29,
+  "generatedAt": "2026-12-29T20:46:12.212Z"
+ },
+ {
   "id": "2026-12-29-am",
   "date": "2026-12-29",
   "slot": "morning",
