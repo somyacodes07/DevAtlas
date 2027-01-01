@@ -1,0 +1,1251 @@
+{
+ "id": "2027-01-01-am",
+ "date": "2027-01-01",
+ "slot": "morning",
+ "number": 94,
+ "generatedAt": "2027-01-01T08:13:19.197Z",
+ "lead": {
+  "id": "4c6ab9431c9c",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "url": "https://news.ycombinator.com/item?id=51139671",
+  "domain": "news.ycombinator.com",
+  "blurb": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md…",
+  "source": "Hacker News",
+  "discussionUrl": "https://news.ycombinator.com/item?id=51139671",
+  "points": 509,
+  "comments": 373,
+  "author": "matt3210",
+  "publishedAt": "2026-12-31T22:33:02.000Z",
+  "desk": "general",
+  "score": 81
+ },
+ "stories": [
+  {
+   "id": "bf63ea3e0bc6",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "domain": "spacexsi.com",
+   "blurb": "Our new frontier model for coding and knowledge work.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
+   "points": 932,
+   "comments": 651,
+   "author": "jdoliner",
+   "publishedAt": "2026-12-31T20:43:39.000Z",
+   "desk": "general",
+   "score": 79,
+   "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
+  },
+  {
+   "id": "a9aeabbf6af6",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "domain": "news.ycombinator.com",
+   "blurb": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever…",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
+   "points": 305,
+   "comments": 180,
+   "author": "Michelangelo11",
+   "publishedAt": "2026-12-31T22:05:00.000Z",
+   "desk": "ai",
+   "score": 55
+  },
+  {
+   "id": "89121f33ffdf",
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "url": "https://thelastshelf.org/",
+   "domain": "thelastshelf.org",
+   "blurb": "Find a book, download just that book, and help keep it alive. Free, open source, independent.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51137492",
+   "points": 355,
+   "comments": 71,
+   "author": "rzk",
+   "publishedAt": "2026-12-31T19:19:02.000Z",
+   "desk": "general",
+   "score": 51,
+   "image": "https://thelastshelf.org/social.jpg"
+  },
+  {
+   "id": "6de41a1c57da",
+   "title": "I Turned 102 DEV Posts Into an Interactive Chinese Handscroll. The Last Page Is Yours.",
+   "url": "https://dev.to/xulingfeng/i-turned-102-dev-posts-into-an-interactive-chinese-handscroll-the-last-page-is-yours-460b",
+   "domain": "dev.to",
+   "blurb": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+   "source": "DEV Community",
+   "points": 77,
+   "comments": 33,
+   "author": "xulingfeng",
+   "publishedAt": "2027-01-01T02:15:04.000Z",
+   "desk": "general",
+   "score": 50
+  },
+  {
+   "id": "5edd6562c4af",
+   "title": "The Mac I Want is Linux",
+   "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux",
+   "domain": "ignorethecode.net",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux",
+   "points": 34,
+   "comments": 10,
+   "author": "wezm",
+   "publishedAt": "2026-12-31T22:35:04.681Z",
+   "desk": "systems",
+   "score": 42
+  },
+  {
+   "id": "6a1ecda269e9",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "domain": "science.org",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
+   "points": 184,
+   "comments": 128,
+   "author": "EA-3167",
+   "publishedAt": "2026-12-31T22:05:10.000Z",
+   "desk": "ai",
+   "score": 42
+  },
+  {
+   "id": "90f724a692a3",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "domain": "river.ai",
+   "blurb": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51136885",
+   "points": 805,
+   "comments": 194,
+   "author": "jasondavies",
+   "publishedAt": "2026-12-31T18:35:42.000Z",
+   "desk": "general",
+   "score": 41,
+   "carried": true,
+   "image": "https://river.ai/assets/river-1-base-og.jpg?v=4"
+  },
+  {
+   "id": "30ad3e9051d1",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "domain": "github.com",
+   "blurb": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51134890",
+   "points": 865,
+   "comments": 606,
+   "author": "saaaaaam",
+   "publishedAt": "2026-12-31T16:22:24.000Z",
+   "desk": "ai",
+   "score": 40,
+   "carried": true
+  },
+  {
+   "id": "484ac36f9545",
+   "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+   "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
+   "domain": "gleam.run",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
+   "points": 100,
+   "comments": 16,
+   "author": "seafoamteal",
+   "publishedAt": "2026-12-30T13:00:26.295Z",
+   "desk": "general",
+   "score": 40,
+   "image": "https://gleam.run/images/preview/v1.20.png"
+  },
+  {
+   "id": "f0f5e73fa2f2",
+   "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+   "url": "https://gnu.org/philosophy/tentative-no-llm-code.html",
+   "domain": "gnu.org",
+   "blurb": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs…",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by",
+   "points": 48,
+   "comments": 22,
+   "author": "vu3rdd",
+   "publishedAt": "2026-12-31T07:19:44.707Z",
+   "desk": "ai",
+   "score": 39
+  },
+  {
+   "id": "0919f6cffa22",
+   "title": "Open Problems in History",
+   "url": "https://historyproblems.com/about",
+   "domain": "historyproblems.com",
+   "blurb": "The list is at https://historyproblems.com/",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51139625",
+   "points": 154,
+   "comments": 46,
+   "author": "whythismatters",
+   "publishedAt": "2026-12-31T22:28:34.000Z",
+   "desk": "general",
+   "score": 36,
+   "image": "https://historyproblems.com/og/index.jpg"
+  },
+  {
+   "id": "2ad7ffae0810",
+   "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+   "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+   "domain": "dev.to",
+   "blurb": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
+   "source": "DEV Community",
+   "points": 114,
+   "comments": 76,
+   "author": "nyaomaru",
+   "publishedAt": "2026-12-30T17:22:49.000Z",
+   "desk": "ai",
+   "score": 36
+  },
+  {
+   "id": "c5dbe76f7266",
+   "title": "Happy New Year 2027 ☕ A Thank You, a Story and a Request to The Startup Cafe",
+   "url": "https://dev.to/startupcafe/happy-new-year-2027-a-thank-you-a-story-and-a-request-to-the-startup-cafe-1idd",
+   "domain": "dev.to",
+   "blurb": "Happy New Year, everyone! 🎉 It's the last day of 2026, and I didn't want to close the year with a...",
+   "source": "DEV Community",
+   "points": 63,
+   "comments": 12,
+   "author": "Hanzla Baig",
+   "publishedAt": "2026-12-31T18:36:12.000Z",
+   "desk": "general",
+   "score": 35
+  },
+  {
+   "id": "ede25ddc6400",
+   "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+   "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+   "domain": "mstdn.ca",
+   "blurb": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3.",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is",
+   "points": 31,
+   "comments": 1,
+   "author": "nomadlogic",
+   "publishedAt": "2026-12-31T16:48:41.905Z",
+   "desk": "general",
+   "score": 34
+  },
+  {
+   "id": "e60b7534b921",
+   "title": "Home Assistant, beyond the light switch",
+   "url": "https://dr-knz.net/ha",
+   "domain": "dr-knz.net",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51133521",
+   "points": 159,
+   "comments": 83,
+   "author": "knz42",
+   "publishedAt": "2026-12-31T14:51:14.000Z",
+   "desk": "general",
+   "score": 32
+  },
+  {
+   "id": "e147d5792052",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana",
+   "domain": "floodlightnews.org",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51143406",
+   "points": 69,
+   "comments": 12,
+   "author": "Jimmc414",
+   "publishedAt": "2027-01-01T05:54:22.000Z",
+   "desk": "general",
+   "score": 31
+  },
+  {
+   "id": "81e0163d72d7",
+   "title": "Keeping SSH keys off my laptop",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop",
+   "domain": "gavin.carothers.name",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51141224",
+   "points": 88,
+   "comments": 26,
+   "author": "taubek",
+   "publishedAt": "2027-01-01T01:13:03.000Z",
+   "desk": "general",
+   "score": 31
+  },
+  {
+   "id": "ab17dd3bd91c",
+   "title": "The $25B Eigenvector (2006) [pdf]",
+   "url": "https://rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "domain": "rose-hulman.edu",
+   "blurb": "",
+   "source": "Hacker News",
+   "discussionUrl": "https://news.ycombinator.com/item?id=51140829",
+   "points": 88,
+   "comments": 31,
+   "author": "jxmorris12",
+   "publishedAt": "2027-01-01T00:33:49.000Z",
+   "desk": "general",
+   "score": 31
+  },
+  {
+   "id": "f2adfbbc3930",
+   "title": "permacomputing 101 (2025)",
+   "url": "https://100r.co/site/permacomputing_101.html",
+   "domain": "100r.co",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/ousfca/permacomputing_101_2025",
+   "points": 39,
+   "comments": 1,
+   "author": "binjip978",
+   "publishedAt": "2026-12-31T07:19:40.414Z",
+   "desk": "general",
+   "score": 31
+  },
+  {
+   "id": "c129ac26a6f6",
+   "title": "2026: The Year I Found My Identity. The Year That Changed Everything. ❤️",
+   "url": "https://dev.to/akhourianmolkumar/2026-the-year-i-found-my-identity-the-year-that-changed-everything-3ee9",
+   "domain": "dev.to",
+   "blurb": "December 31, 2026. And just like that, another year is coming to an end. Wait... WHAT? Didn't we...",
+   "source": "DEV Community",
+   "points": 83,
+   "comments": 222,
+   "author": "Akhouri Anmol Kumar",
+   "publishedAt": "2026-12-31T04:41:58.000Z",
+   "desk": "general",
+   "score": 31,
+   "carried": true
+  },
+  {
+   "id": "b3ebe3a343d8",
+   "title": "6 months in: thank you, DEV, and the over 10,000 of you",
+   "url": "https://dev.to/ndcodes/6-months-in-thank-you-dev-and-the-over-10000-of-you-34dn",
+   "domain": "dev.to",
+   "blurb": "Day 2 of my 100 Days of DevOps series still has zero reactions. So do Days 3, 4, 5, 6 and 8. I'm...",
+   "source": "DEV Community",
+   "points": 34,
+   "comments": 4,
+   "author": "Nnamdi Felix Ibe",
+   "publishedAt": "2026-12-31T22:41:25.000Z",
+   "desk": "general",
+   "score": 29
+  },
+  {
+   "id": "0e29e3bbd97e",
+   "title": "Open source got me 0 contributors. Going private got me 130 users",
+   "url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
+   "domain": "dev.to",
+   "blurb": "In November I made my repo public and asked for help in the most obvious place I could think of....",
+   "source": "DEV Community",
+   "points": 95,
+   "comments": 59,
+   "author": "Maame Afua A. P. Fordjour ",
+   "publishedAt": "2026-12-31T16:05:40.000Z",
+   "desk": "general",
+   "score": 28,
+   "carried": true
+  },
+  {
+   "id": "e466802c392d",
+   "title": "Lobsters Interview with Doug Moen",
+   "url": "https://alexalejandre.com/interviews/doug-moen",
+   "domain": "alexalejandre.com",
+   "blurb": "@doug-moen created [Curv](https://curv3d.org/) to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: - how computers could serve their users, like Alan Kay's STEPS sought…",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen",
+   "points": 25,
+   "comments": 6,
+   "author": "veqq",
+   "publishedAt": "2026-12-31T10:02:48.212Z",
+   "desk": "general",
+   "score": 28
+  },
+  {
+   "id": "9850b68c763e",
+   "title": "I just stole $960 from the lemmy.1095.me spambots",
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "domain": "fedia.io",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+   "points": 108,
+   "comments": 6,
+   "author": "FedericoSchonborn",
+   "publishedAt": "2026-12-31T00:07:36.455Z",
+   "desk": "security",
+   "score": 28,
+   "carried": true
+  },
+  {
+   "id": "c92d70efdcf8",
+   "title": "Meta: Should Lobsters allow LaTeX in comments?",
+   "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+   "domain": "lobste.rs",
+   "blurb": "I believe LaTeX in comments could elevate the presentation quality of discussion on Lobsters. For example, today I came across this comment by ~thasso: https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992#c_b54ybq It's a wonderful comment, and as a student studying math I can read LaTeX. Even…",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+   "points": 8,
+   "comments": 6,
+   "author": "slightknack",
+   "publishedAt": "2026-12-31T23:56:15.720Z",
+   "desk": "general",
+   "score": 27
+  },
+  {
+   "id": "af22d27fabb4",
+   "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+   "url": "https://zyghost.com/articles/expert-witness.html",
+   "domain": "zyghost.com",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
+   "points": 12,
+   "comments": 3,
+   "author": "schell",
+   "publishedAt": "2026-12-31T20:13:39.373Z",
+   "desk": "systems",
+   "score": 27
+  },
+  {
+   "id": "9cd7e99a3e00",
+   "title": "Cookies refreshed: RFC 10025",
+   "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025",
+   "domain": "daniel.haxx.se",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025",
+   "points": 8,
+   "comments": 0,
+   "author": "ndr",
+   "publishedAt": "2027-01-01T00:34:36.366Z",
+   "desk": "general",
+   "score": 26
+  },
+  {
+   "id": "fef83de27f25",
+   "title": "Supporting UTF-16/32 in ClickHouse",
+   "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+   "domain": "hp77-creator.github.io",
+   "blurb": "",
+   "source": "Lobsters",
+   "discussionUrl": "https://lobste.rs/s/4exoau/supporting_utf_16_32_clickhouse",
+   "points": 1,
+   "comments": 0,
+   "author": "hp77",
+   "publishedAt": "2027-01-01T06:57:35.729Z",
+   "desk": "systems",
+   "score": 25
+  }
+ ],
+ "repos": [
+  {
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "language": "Python",
+   "stars": 48418,
+   "forks": 7883,
+   "createdAt": "2026-12-15T00:03:35.000Z",
+   "gain": 183
+  },
+  {
+   "name": "anthropics/rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "description": "",
+   "language": "Rust",
+   "stars": 34771,
+   "forks": 2929,
+   "createdAt": "2026-12-17T15:10:54.000Z",
+   "gain": 44
+  },
+  {
+   "name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "description": "A stupidly fast language for building anything.",
+   "language": "C",
+   "stars": 33270,
+   "forks": 1697,
+   "createdAt": "2026-12-12T01:26:58.000Z",
+   "gain": 1212
+  },
+  {
+   "name": "the-shop/mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+   "language": "—",
+   "stars": 26705,
+   "forks": 778,
+   "createdAt": "2026-12-19T13:24:49.000Z",
+   "gain": 62
+  },
+  {
+   "name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+   "language": "C++",
+   "stars": 25111,
+   "forks": 2718,
+   "createdAt": "2026-12-09T12:52:57.000Z",
+   "gain": 313
+  },
+  {
+   "name": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "stars": 14428,
+   "forks": 1560,
+   "createdAt": "2026-12-24T22:29:12.000Z",
+   "gain": 250
+  },
+  {
+   "name": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes…",
+   "language": "C",
+   "stars": 12549,
+   "forks": 1719,
+   "createdAt": "2026-12-17T08:51:46.000Z",
+   "gain": 19
+  },
+  {
+   "name": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "language": "JavaScript",
+   "stars": 10234,
+   "forks": 1028,
+   "createdAt": "2026-12-06T05:12:35.000Z",
+   "gain": 43
+  },
+  {
+   "name": "saadkamal/opensky",
+   "url": "https://github.com/saadkamal/opensky",
+   "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run…",
+   "language": "JavaScript",
+   "stars": 10183,
+   "forks": 1540,
+   "createdAt": "2026-12-14T22:23:08.000Z",
+   "gain": 63
+  },
+  {
+   "name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline…",
+   "language": "Python",
+   "stars": 10016,
+   "forks": 1107,
+   "createdAt": "2026-12-10T16:25:28.000Z",
+   "gain": 38
+  },
+  {
+   "name": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "language": "JavaScript",
+   "stars": 9327,
+   "forks": 1358,
+   "createdAt": "2026-12-15T16:09:30.000Z",
+   "gain": 65
+  },
+  {
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX…",
+   "language": "JavaScript",
+   "stars": 9017,
+   "forks": 525,
+   "createdAt": "2026-12-11T04:21:45.000Z",
+   "gain": 252
+  },
+  {
+   "name": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "language": "C",
+   "stars": 8609,
+   "forks": 535,
+   "createdAt": "2026-12-25T22:13:37.000Z",
+   "gain": 215
+  },
+  {
+   "name": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "language": "Go",
+   "stars": 8518,
+   "forks": 1380,
+   "createdAt": "2026-12-24T12:09:19.000Z",
+   "gain": 51
+  },
+  {
+   "name": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "language": "TypeScript",
+   "stars": 8471,
+   "forks": 183,
+   "createdAt": "2026-12-10T07:24:56.000Z",
+   "gain": 35
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI…",
+   "language": "HTML",
+   "stars": 8361,
+   "forks": 1328,
+   "createdAt": "2026-12-06T11:32:02.000Z",
+   "gain": 104
+  },
+  {
+   "name": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+   "language": "Rust",
+   "stars": 7499,
+   "forks": 849,
+   "createdAt": "2026-12-15T09:45:49.000Z",
+   "gain": 46
+  },
+  {
+   "name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "language": "Rust",
+   "stars": 7492,
+   "forks": 959,
+   "createdAt": "2026-12-07T06:58:03.000Z",
+   "gain": 39
+  },
+  {
+   "name": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "language": "Python",
+   "stars": 6964,
+   "forks": 768,
+   "createdAt": "2026-12-21T06:15:06.000Z",
+   "gain": 77
+  },
+  {
+   "name": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "language": "JavaScript",
+   "stars": 6016,
+   "forks": 490,
+   "createdAt": "2026-12-25T22:36:33.000Z",
+   "gain": 160
+  },
+  {
+   "name": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+   "language": "Python",
+   "stars": 5463,
+   "forks": 526,
+   "createdAt": "2026-12-18T20:56:48.000Z",
+   "gain": 44
+  },
+  {
+   "name": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+   "language": "Python",
+   "stars": 4765,
+   "forks": 388,
+   "createdAt": "2026-12-04T16:03:58.000Z",
+   "gain": null
+  },
+  {
+   "name": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+   "language": "Rust",
+   "stars": 4668,
+   "forks": 494,
+   "createdAt": "2026-12-28T04:20:34.000Z",
+   "gain": null
+  },
+  {
+   "name": "everettjf/PocketNT",
+   "url": "https://github.com/everettjf/PocketNT",
+   "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+   "language": "C++",
+   "stars": 4652,
+   "forks": 343,
+   "createdAt": "2026-12-26T01:02:34.000Z",
+   "gain": null
+  }
+ ],
+ "advisories": [
+  {
+   "id": "GHSA-cpqq-22v3-2wfm",
+   "cve": "CVE-2026-15978",
+   "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+   "severity": "critical",
+   "packages": [
+    "sglang (pip)"
+   ],
+   "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+   "publishedAt": "2026-12-30T21:44:40.000Z"
+  },
+  {
+   "id": "GHSA-7r39-x8rp-x2hf",
+   "cve": "CVE-2026-162279",
+   "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+   "severity": "critical",
+   "packages": [
+    "debug (rubygems)"
+   ],
+   "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
+   "publishedAt": "2026-12-30T21:23:36.000Z"
+  },
+  {
+   "id": "GHSA-wg5r-4h8f-3w25",
+   "cve": "CVE-2026-162280",
+   "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+   "severity": "critical",
+   "packages": [
+    "debug (rubygems)"
+   ],
+   "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
+   "publishedAt": "2026-12-30T21:22:44.000Z"
+  },
+  {
+   "id": "GHSA-rc5x-vh5v-473f",
+   "cve": "CVE-2026-64625",
+   "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+   "severity": "critical",
+   "packages": [
+    "wwbn/avideo (composer)"
+   ],
+   "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
+   "publishedAt": "2026-12-30T19:18:29.000Z"
+  },
+  {
+   "id": "GHSA-8862-65x6-997w",
+   "cve": "CVE-2026-162250",
+   "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+   "severity": "high",
+   "packages": [
+    "ws (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+   "publishedAt": "2026-12-31T00:23:09.000Z"
+  },
+  {
+   "id": "GHSA-25qv-j4h4-x525",
+   "cve": "CVE-2026-162251",
+   "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+   "severity": "high",
+   "packages": [
+    "ws (npm)"
+   ],
+   "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+   "publishedAt": "2026-12-31T00:19:33.000Z"
+  },
+  {
+   "id": "GHSA-86xc-wrr9-xmmq",
+   "cve": "CVE-2026-162796",
+   "summary": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+   "severity": "high",
+   "packages": [
+    "puma (rubygems)"
+   ],
+   "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+   "publishedAt": "2026-12-31T00:14:48.000Z"
+  },
+  {
+   "id": "GHSA-r8xv-p3w3-58q4",
+   "cve": "CVE-2026-15977",
+   "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+   "severity": "high",
+   "packages": [
+    "sglang (pip)"
+   ],
+   "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+   "publishedAt": "2026-12-30T21:36:24.000Z"
+  }
+ ],
+ "classifieds": [
+  {
+   "title": "Manager - FDE (Forward Deployed Engineering)",
+   "company": "Databricks",
+   "location": "Remote - India",
+   "mode": "remote",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:databricks",
+   "postedAt": "2026-12-31T02:54:37.000Z",
+   "id": "ad6542cd4e0b",
+   "firstSeen": "2026-12-31T07:56:20.985Z"
+  },
+  {
+   "title": "Software Development Engineer 3, Enterprise Platform",
+   "company": "Sarvam AI",
+   "location": "Bengaluru, India",
+   "mode": "on-site",
+   "level": "mid",
+   "region": "india",
+   "tags": [
+    "Engineering"
+   ],
+   "blurb": "ABOUT SARVAM Sarvam is building a full-stack AI platform for India: our own models, the infrastructure they run on, and the products people use…",
+   "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8",
+   "via": "Ashby",
+   "direct": true,
+   "board": "ashby:sarvam",
+   "postedAt": "2026-12-30T09:26:33.727Z",
+   "id": "23dc266b9cb3",
+   "firstSeen": "2026-12-30T20:13:28.359Z"
+  },
+  {
+   "title": "Manager, Implementation Engineering - SecOps & Data Security",
+   "company": "Zscaler",
+   "location": "Bangalore, IND",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321993007",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:zscaler",
+   "postedAt": "2026-12-30T05:26:10.000Z",
+   "id": "bda7fd26d745",
+   "firstSeen": "2026-12-30T07:53:40.254Z"
+  },
+  {
+   "title": "Software Engineer 3, Enterprise Advanced",
+   "company": "MongoDB",
+   "location": "Gurugram",
+   "mode": "unspecified",
+   "level": "mid",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:mongodb",
+   "postedAt": "2026-12-28T15:53:50.000Z",
+   "id": "4b5dce9f5666",
+   "firstSeen": "2026-12-28T23:20:56.772Z"
+  },
+  {
+   "title": "Director, Information Security",
+   "company": "Druva",
+   "location": "Pune, Maharashtra, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:druva",
+   "postedAt": "2026-12-28T11:14:53.000Z",
+   "id": "ffdadddb5c31",
+   "firstSeen": "2026-12-28T23:20:56.772Z"
+  },
+  {
+   "title": "Lead Software Development Engineer",
+   "company": "Razorpay",
+   "location": "Bengaluru",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:razorpaysoftwareprivatelimited",
+   "postedAt": "2026-12-28T10:17:23.000Z",
+   "id": "5c6f4a55af30",
+   "firstSeen": "2026-12-28T23:20:56.772Z"
+  },
+  {
+   "title": "Product Support Engineer III",
+   "company": "Samsara",
+   "location": "Bengaluru - BLR2",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:samsara",
+   "postedAt": "2026-12-23T08:52:57.000Z",
+   "id": "fddc0df16628",
+   "firstSeen": "2026-12-23T19:34:59.376Z"
+  },
+  {
+   "title": "Member of Technical Staff - Quality engineer",
+   "company": "Pure Storage",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8190456",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:purestorage",
+   "postedAt": "2026-12-22T06:16:03.000Z",
+   "id": "0e677645187a",
+   "firstSeen": "2026-12-22T07:30:37.303Z"
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Okta",
+   "location": "Bengaluru",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:okta",
+   "postedAt": "2026-12-21T12:47:14.000Z",
+   "id": "a952027d75e5",
+   "firstSeen": "2026-12-21T21:39:43.217Z"
+  },
+  {
+   "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+   "company": "GitLab",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:gitlab",
+   "postedAt": "2026-12-21T12:18:37.000Z",
+   "id": "5606d4da00da",
+   "firstSeen": "2026-12-21T21:39:43.217Z"
+  },
+  {
+   "title": "Product Management - AI Product",
+   "company": "Paytm",
+   "location": "Noida, Uttar Pradesh",
+   "mode": "on-site",
+   "level": "mid",
+   "region": "india",
+   "tags": [
+    "Product Pool"
+   ],
+   "blurb": "About Us: Paytm is India’s leading mobile payments and financial services distribution company. A pioneer of the mobile QR payments revolution…",
+   "url": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+   "via": "Lever",
+   "direct": true,
+   "board": "lever:paytm",
+   "postedAt": "2026-12-18T08:54:56.780Z",
+   "id": "cd1d7839a9be",
+   "firstSeen": "2026-12-18T18:05:52.612Z"
+  },
+  {
+   "title": "Technical Support Engineer 2",
+   "company": "Twilio",
+   "location": "Remote - India",
+   "mode": "remote",
+   "level": "mid",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:twilio",
+   "postedAt": "2026-12-16T10:43:24.000Z",
+   "id": "e541034b5de9",
+   "firstSeen": "2026-12-16T12:21:00.572Z"
+  },
+  {
+   "title": "Staff SDET",
+   "company": "Yugabyte",
+   "location": "India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4733962006",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:yugabyte",
+   "postedAt": "2026-12-15T12:41:10.000Z",
+   "id": "b5bac8335e78",
+   "firstSeen": "2026-12-15T20:18:50.090Z"
+  },
+  {
+   "title": "Sr. Solutions Engineer - North India",
+   "company": "Wiz",
+   "location": "Delhi, India",
+   "mode": "unspecified",
+   "level": "senior",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://www.wiz.io/careers/job/4736123006/:title?gh_jid=4736123006",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:wizinc",
+   "postedAt": "2026-12-15T03:24:09.000Z",
+   "id": "bab9caf7aea0",
+   "firstSeen": "2026-12-15T10:47:44.666Z"
+  },
+  {
+   "title": "Senior Software Engineer, Frontend (React)",
+   "company": "Plane",
+   "location": "Hyderabad, India, India",
+   "mode": "on-site",
+   "level": "senior",
+   "region": "india",
+   "tags": [
+    "Engineering"
+   ],
+   "blurb": "ABOUT PLANE Plane's mission is to build the infrastructure the world's work runs on. Every organization runs on three things: the projects it's…",
+   "url": "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+   "via": "Ashby",
+   "direct": true,
+   "board": "ashby:plane",
+   "postedAt": "2026-12-14T12:50:49.877Z",
+   "id": "57eeb69f77ee",
+   "firstSeen": "2026-12-14T15:38:46.588Z"
+  },
+  {
+   "title": "Applied AI Architect, Cybersecurity",
+   "company": "Anthropic",
+   "location": "Bangalore, India",
+   "mode": "unspecified",
+   "level": "staff",
+   "region": "india",
+   "tags": [],
+   "blurb": "",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+   "via": "Greenhouse",
+   "direct": true,
+   "board": "greenhouse:anthropic",
+   "postedAt": "2026-12-11T14:26:03.000Z",
+   "id": "cd81bc3966eb",
+   "firstSeen": "2026-12-11T16:22:47.286Z"
+  }
+ ],
+ "employers": [
+  {
+   "company": "Zscaler",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Manager, Implementation Engineering - SecOps & Data Security",
+    "Implementation Engineer, SecOps (Exposure Management)",
+    "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)"
+   ]
+  },
+  {
+   "company": "Databricks",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Manager - FDE (Forward Deployed Engineering)",
+    "Solutions Architect",
+    "Workday Integration Developer"
+   ]
+  },
+  {
+   "company": "Pure Storage",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Member of Technical Staff - Quality engineer",
+    "Senior Analytics Platform Engineer (React)",
+    "SDET, Portworx"
+   ]
+  },
+  {
+   "company": "MongoDB",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Software Engineer 3, Enterprise Advanced",
+    "Associate Technical Services Engineer, Cloud",
+    "Senior Data Analyst"
+   ]
+  },
+  {
+   "company": "Okta",
+   "roles": 26,
+   "india": 20,
+   "titles": [
+    "Senior Software Engineer",
+    "Staff Software Engineer, Security Engineering",
+    "Senior Engineering Technical Program Manager"
+   ]
+  },
+  {
+   "company": "Sarvam AI",
+   "roles": 20,
+   "india": 20,
+   "titles": [
+    "Software Development Engineer 3, Enterprise Platform",
+    "Full Stack Engineer, Kivi",
+    "Senior iOS Engineer, Kivi"
+   ]
+  },
+  {
+   "company": "Rubrik",
+   "roles": 22,
+   "india": 19,
+   "titles": [
+    "Senior Software Engineer - Systems Engineering",
+    "Software Engineer - Enterprise Apps",
+    "Senior AI Engineer - Enterprise Agentic Systems"
+   ]
+  },
+  {
+   "company": "Celonis",
+   "roles": 23,
+   "india": 17,
+   "titles": [
+    "Senior Data Scientist",
+    "Analytics Engineer",
+    "Staff Software Engineer"
+   ]
+  }
+ ],
+ "jobsDirect": 791,
+ "jobsTotal": 900,
+ "jobsNew": 10,
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "ok": true,
+   "count": 8,
+   "ms": 239
+  },
+  {
+   "name": "Ashby employer boards (24 of 25)",
+   "ok": true,
+   "count": 178,
+   "ms": 1674,
+   "error": "No answer from Cursor"
+  },
+  {
+   "name": "Cloudflare Blog",
+   "ok": true,
+   "count": 8,
+   "ms": 148
+  },
+  {
+   "name": "DEV Community",
+   "ok": true,
+   "count": 20,
+   "ms": 134
+  },
+  {
+   "name": "GitHub advisories",
+   "ok": true,
+   "count": 8,
+   "ms": 809
+  },
+  {
+   "name": "GitHub repositories",
+   "ok": true,
+   "count": 24,
+   "ms": 1147
+  },
+  {
+   "name": "Greenhouse employer boards (54 of 55)",
+   "ok": true,
+   "count": 563,
+   "ms": 1072,
+   "error": "No answer from xAI"
+  },
+  {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 30,
+   "ms": 331
+  },
+  {
+   "name": "InfoQ",
+   "ok": true,
+   "count": 8,
+   "ms": 483
+  },
+  {
+   "name": "Lever employer boards (12 of 12)",
+   "ok": true,
+   "count": 92,
+   "ms": 3436
+  },
+  {
+   "name": "Lobsters",
+   "ok": true,
+   "count": 25,
+   "ms": 550
+  },
+  {
+   "name": "Remote OK",
+   "ok": true,
+   "count": 37,
+   "ms": 1122
+  },
+  {
+   "name": "Remotive",
+   "ok": true,
+   "count": 9,
+   "ms": 529
+  },
+  {
+   "name": "SimplifyJobs New-Grad-Positions",
+   "ok": true,
+   "count": 70,
+   "ms": 1179
+  },
+  {
+   "name": "SimplifyJobs Summer2027-Internships",
+   "ok": true,
+   "count": 70,
+   "ms": 1248
+  },
+  {
+   "name": "The GitHub Blog",
+   "ok": true,
+   "count": 8,
+   "ms": 596
+  }
+ ],
+ "briefing": [
+  "Good morning, developers. Today on Hacker News, users report that Opus 5.5 is aggressively checking licenses and refusing to violate terms, such as avoiding the minimax h3 code due to US restrictions. Meanwhile, developers are discussing Grok 5, a new frontier model for coding and knowledge work, alongside growing conversations about finding alternatives to Claude following these recent licensing restrictions and autonomous behavior changes.",
+  "In infrastructure and tooling news, a critical advisory has been issued regarding SGLang for unauthenticated model weight exfiltration and tampering through distributed weight transfer endpoints. Additionally, the open-weight foundation model River-1-Base has been released with 2.66 trillion parameters, natively supporting a one million context window and trained across over two thousand NVIDIA GPUs.",
+  "In other projects making waves across the communities, walidboulanouar gained 183 stars for freefall, an open-source alternative to OpenAI Skydive. On the Lobsters board, discussions have surfaced regarding the GNU project stance on LLM-generated code, alongside the Gleam v1.20.0 release aimed at banning ZeroVer and verifying Semantic Versioning."
+ ],
+ "briefingBy": "gemini-3.5-flash-lite"
+}

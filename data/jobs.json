@@ -1,5 +1,155 @@
 [
  {
+  "title": "Enterprise AI Engineer",
+  "company": "Siemens",
+  "location": "United Kingdom",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "europe",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/528856",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2027-01-01T01:03:35.000Z",
+  "id": "2c4333dbce72",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Software Developer 1",
+  "company": "Medical Mutual of Ohio",
+  "location": "Brooklyn, OH",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2027-01-01T00:12:35.000Z",
+  "id": "c61e982aef4e",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Early Careers: Applied AI Engineer",
+  "company": "Fortinet",
+  "location": "Sunnyvale, CA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-31T23:48:20.000Z",
+  "id": "4ccb8f767a9d",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "AI Native Hardware & Software Codesign Intern",
+  "company": "IBM",
+  "location": "San Jose, CA; Yorktown Heights, NY",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-31T23:41:37.000Z",
+  "id": "b1bd612c5869",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Junior Applications Development Engineer",
+  "company": "AMETEK",
+  "location": "Wayne, NJ",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://jobs.ametek.com/job/Wayne-Junior-Applications-Development-Engineer-NJ-07470/1462084900/?ats=successfactors",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-31T23:14:30.000Z",
+  "id": "1e12daee97e4",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Associate AI Engineer",
+  "company": "HMSA",
+  "location": "Honolulu, HI",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2026-12-31T23:10:33.000Z",
+  "id": "0a959590cfe5",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Infrastructure Software Engineer, Fleet Automation",
+  "company": "Dropbox",
+  "location": "Remote - US: Select locations",
+  "mode": "remote",
+  "level": "mid",
+  "region": "remote",
+  "tags": [],
+  "blurb": "",
+  "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+  "via": "Greenhouse",
+  "direct": true,
+  "board": "greenhouse:dropbox",
+  "postedAt": "2026-12-31T20:51:35.000Z",
+  "id": "4dc7b7fa2ceb",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
+  "title": "Computer Vision Intern - Computer Vision/AI",
+  "company": "Overwatch Imaging",
+  "location": "Hood River, OR",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-31T20:15:50.000Z",
+  "id": "67805c58b1b8",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
   "title": "Computational Pathology and AI Intern",
   "company": "Mayo Clinic",
   "location": "Rochester, MN",
@@ -72,6 +222,25 @@
   "postedAt": "2026-12-31T17:54:41.000Z",
   "id": "a095056d019c",
   "firstSeen": "2026-12-31T20:31:06.735Z"
+ },
+ {
+  "title": "Summer Intern - AI Wireless Research",
+  "company": "Samsung Research America",
+  "location": "Plano, TX",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2026-12-31T16:27:18.000Z",
+  "id": "6255638f4309",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
  },
  {
   "title": "Entry Level AI Engineer",
@@ -184,6 +353,25 @@
   "firstSeen": "2026-12-31T07:56:20.985Z"
  },
  {
+  "title": "Enterprise Account Director, Department of Defense",
+  "company": "Yubico Inc.",
+  "location": "US Only",
+  "mode": "remote",
+  "level": "staff",
+  "region": "remote",
+  "tags": [
+   "devops"
+  ],
+  "blurb": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
+  "via": "Remote OK",
+  "direct": false,
+  "board": "remoteok",
+  "postedAt": "2026-12-31T00:30:02.000Z",
+  "id": "ad5cc80f76dd",
+  "firstSeen": "2027-01-01T08:13:19.197Z"
+ },
+ {
   "title": "Data Scientist Intern",
   "company": "The Church of Jesus Christ of Latter-day Saints",
   "location": "Salt Lake City, UT",
@@ -201,25 +389,6 @@
   "postedAt": "2026-12-31T00:00:30.000Z",
   "id": "a00cd87c598b",
   "firstSeen": "2026-12-31T07:56:20.985Z"
- },
- {
-  "title": "Associate Data Scientist",
-  "company": "Manulife Financial",
-  "location": "Boston, MA; Toronto, ON, Canada",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-31T00:00:00.000Z",
-  "id": "9b0b236028ee",
-  "firstSeen": "2026-12-31T20:31:06.735Z"
  },
  {
   "title": "Data Scientist",
@@ -3332,63 +3501,6 @@
   "firstSeen": "2026-12-29T20:46:12.212Z"
  },
  {
-  "title": "Software Engineer Co-op",
-  "company": "OMERS",
-  "location": "Toronto, ON, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-29T00:00:00.000Z",
-  "id": "7dff87255ac9",
-  "firstSeen": "2026-12-29T20:46:12.212Z"
- },
- {
-  "title": "Software Engineering Intern",
-  "company": "Altis",
-  "location": "NYC",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "other",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-29T00:00:00.000Z",
-  "id": "c2b5cab1499c",
-  "firstSeen": "2026-12-29T20:46:12.212Z"
- },
- {
-  "title": "Data Analyst Co-op Intern",
-  "company": "Bank of Montreal",
-  "location": "Toronto, ON, Canada",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-29T00:00:00.000Z",
-  "id": "e42feffd8d5f",
-  "firstSeen": "2026-12-29T20:46:12.212Z"
- },
- {
   "title": "Junior Full Stack Developer",
   "company": "United Airlines",
   "location": "Chicago, IL",
@@ -3501,63 +3613,6 @@
   "firstSeen": "2026-12-28T23:20:56.772Z"
  },
  {
-  "title": "NextGen OneTech Program - AI & Data",
-  "company": "Southern Glazer's Wine & Spirits",
-  "location": "Miami, FL",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "AI/ML/Data"
-  ],
-  "blurb": "",
-  "url": "https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T20:10:55.000Z",
-  "id": "a86a6d96e7a6",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
-  "title": "Software Engineer",
-  "company": "Microsoft",
-  "location": "Redmond, WA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T19:55:54.000Z",
-  "id": "260a576faa34",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
-  "title": "Graduate Software Engineer",
-  "company": "UK Civil Aviation Authority",
-  "location": "Gatwick, UK",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "europe",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://careers.caa.co.uk/job/Gatwick-Graduate-Software-Engineering/1465200533/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T19:48:29.000Z",
-  "id": "d3050a5e639a",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
   "title": "Specialist Adoption Architect",
   "company": "Red Hat",
   "location": "US Only",
@@ -3591,25 +3646,6 @@
   "board": "greenhouse:togetherai",
   "postedAt": "2026-12-28T19:33:19.000Z",
   "id": "70ad0d95a7d8",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
-  "title": "Software Engineer 1/2 - Radar Software",
-  "company": "Leonardo DRS",
-  "location": "Germantown, MD",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T19:20:48.000Z",
-  "id": "da08e8b62cd1",
   "firstSeen": "2026-12-28T23:20:56.772Z"
  },
  {
@@ -8155,44 +8191,6 @@
   "board": "greenhouse:okta",
   "postedAt": "2026-12-18T15:11:19.000Z",
   "id": "b772f9dc0236",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
-  "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-  "company": "ElevenLabs",
-  "location": "Remote",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "Core Platform"
-  ],
-  "blurb": "ABOUT ELEVENLABS ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the…",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:elevenlabs",
-  "postedAt": "2026-12-18T14:30:58.551Z",
-  "id": "1c8c34151192",
-  "firstSeen": "2026-12-18T18:05:52.612Z"
- },
- {
-  "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-  "company": "ElevenLabs",
-  "location": "Remote",
-  "mode": "remote",
-  "level": "mid",
-  "region": "remote",
-  "tags": [
-   "Core Platform"
-  ],
-  "blurb": "ABOUT ELEVENLABS ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the…",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
-  "via": "Ashby",
-  "direct": true,
-  "board": "ashby:elevenlabs",
-  "postedAt": "2026-12-18T14:30:21.279Z",
-  "id": "ca9979f3049c",
   "firstSeen": "2026-12-18T18:05:52.612Z"
  },
  {
