@@ -1,5 +1,62 @@
 [
  {
+  "title": "Junior Full-Stack Software Engineer",
+  "company": "Flexi Software",
+  "location": "Atlanta, GA",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2027-01-02T02:20:11.000Z",
+  "id": "e49e6b94601e",
+  "firstSeen": "2027-01-02T07:42:30.521Z"
+ },
+ {
+  "title": "Full Stack Web Developer Intern",
+  "company": "WingSwept",
+  "location": "Garner, NC",
+  "mode": "unspecified",
+  "level": "internship",
+  "region": "americas",
+  "tags": [
+   "Software"
+  ],
+  "blurb": "",
+  "url": "https://wingswept.bamboohr.com/careers/10/",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:Summer2027-Internships",
+  "postedAt": "2027-01-02T00:07:22.000Z",
+  "id": "14c73e225efe",
+  "firstSeen": "2027-01-02T07:42:30.521Z"
+ },
+ {
+  "title": "Junior Data Analyst/Developer",
+  "company": "JANSON",
+  "location": "Fort Cavazos, TX",
+  "mode": "unspecified",
+  "level": "entry",
+  "region": "americas",
+  "tags": [
+   "AI/ML/Data"
+  ],
+  "blurb": "",
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768",
+  "via": "SimplifyJobs",
+  "direct": true,
+  "board": "simplify:New-Grad-Positions",
+  "postedAt": "2027-01-01T23:15:16.000Z",
+  "id": "aa5eca715d52",
+  "firstSeen": "2027-01-02T07:42:30.521Z"
+ },
+ {
   "title": "Software Engineer Technical Intern",
   "company": "The Church of Jesus Christ of Latter-day Saints",
   "location": "Riverton, UT; Lehi, UT",
@@ -1980,25 +2037,6 @@
   "firstSeen": "2026-12-30T07:53:40.254Z"
  },
  {
-  "title": "Software Engineering Co-op",
-  "company": "Teradyne",
-  "location": "North Reading, MA",
-  "mode": "unspecified",
-  "level": "internship",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:Summer2027-Internships",
-  "postedAt": "2026-12-29T23:03:50.000Z",
-  "id": "fd5536dcdab5",
-  "firstSeen": "2026-12-30T07:53:40.254Z"
- },
- {
   "title": "Senior Mechanical Engineer, High Voltage Infrastructure Design",
   "company": "Waymo",
   "location": "Mountain View, CA, US",
@@ -3612,44 +3650,6 @@
   "board": "ashby:elevenlabs",
   "postedAt": "2026-12-28T21:28:10.208Z",
   "id": "b405300782d2",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
-  "title": "Software Engineer",
-  "company": "Fiery",
-  "location": "Fremont, CA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T20:12:12.000Z",
-  "id": "d112a8fec871",
-  "firstSeen": "2026-12-28T23:20:56.772Z"
- },
- {
-  "title": "Software Engineer - Color, RIP & Imaging",
-  "company": "Fiery",
-  "location": "Fremont, CA",
-  "mode": "unspecified",
-  "level": "entry",
-  "region": "americas",
-  "tags": [
-   "Software"
-  ],
-  "blurb": "",
-  "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
-  "via": "SimplifyJobs",
-  "direct": true,
-  "board": "simplify:New-Grad-Positions",
-  "postedAt": "2026-12-28T20:12:12.000Z",
-  "id": "026cd7a8e6ce",
   "firstSeen": "2026-12-28T23:20:56.772Z"
  },
  {
@@ -5414,7 +5414,7 @@
   "firstSeen": "2026-12-23T07:12:56.528Z"
  },
  {
-  "title": "Senior Systems Engineer",
+  "title": "Senior Systems Engineer, People Systems - Payroll, Time & Absence",
   "company": "Fivetran",
   "location": "USA - New York",
   "mode": "unspecified",
